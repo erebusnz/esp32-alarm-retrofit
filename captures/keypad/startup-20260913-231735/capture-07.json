@@ -1,0 +1,1246 @@
+{
+  "started_utc": "2026-09-13T11:18:30.185875+00:00",
+  "sample_rate_hz": 20000,
+  "sample_count": 131072,
+  "duration_s": 6.5536,
+  "mapping": {
+    "IO1": "Clock",
+    "IO2": "Data"
+  },
+  "format": "chronological; byte per sample; bit n=IOn",
+  "state_observation": "Battery startup experiment; user timing to be correlated; no automatic MAINS label",
+  "analysis": {
+    "clock_rising_edges": 4920,
+    "within_burst_period_median_s": 0.0005,
+    "frame_counts": {
+      "FF E7 80": 51,
+      "FF C7 80": 51,
+      "FF C7 E0": 49,
+      "FF E7 E0": 50,
+      "FF C7 C0": 2
+    },
+    "pulse_counts": {
+      "24": 203
+    },
+    "frames": [
+      {
+        "start_s": 0.0421,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 0.0741,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 0.1061,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 0.1381,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 0.1701,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 0.20205,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 0.23405,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 0.26605,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 0.29805,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 0.33005,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 0.36205,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 0.39405,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 0.42605,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 0.45805,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 0.49005,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 0.52205,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 0.55405,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 0.58605,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 0.61805,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 0.65005,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 0.68205,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 0.71405,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 0.74605,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 0.778,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 0.81,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 0.842,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 0.874,
+        "pulses": 24,
+        "bits": "111111111100011111000000",
+        "hex_msb_first": "FF C7 C0"
+      },
+      {
+        "start_s": 0.906,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 0.938,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 0.97,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 1.002,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 1.034,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 1.066,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 1.098,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 1.13,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 1.162,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 1.194,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 1.226,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 1.258,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 1.29,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 1.322,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 1.354,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 1.38595,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 1.41795,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 1.44995,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 1.48195,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 1.51395,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 1.54595,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 1.57795,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 1.60995,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 1.64195,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 1.67395,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 1.70595,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 1.73795,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 1.76995,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 1.80195,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 1.83395,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 1.86595,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 1.89795,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 1.92995,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 1.9619,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 1.9939,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 2.0259,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 2.0579,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 2.0899,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 2.1219,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 2.1539,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 2.1859,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 2.2179,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 2.2499,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 2.2819,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 2.3139,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 2.3459,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 2.3779,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 2.4099,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 2.4419,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 2.4739,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 2.5059,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 2.5379,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 2.56985,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 2.60185,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 2.63385,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 2.66585,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 2.69785,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 2.72985,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 2.76185,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 2.79385,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 2.82585,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 2.85785,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 2.88985,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 2.92185,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 2.95385,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 2.98585,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 3.01785,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 3.04985,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 3.08185,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 3.11385,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 3.1458,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 3.1778,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 3.2098,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 3.2418,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 3.2738,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 3.3058,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 3.3378,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 3.3698,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 3.4018,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 3.4338,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 3.4658,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 3.4978,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 3.5298,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 3.5618,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 3.5938,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 3.6258,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 3.6578,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 3.6898,
+        "pulses": 24,
+        "bits": "111111111100011111000000",
+        "hex_msb_first": "FF C7 C0"
+      },
+      {
+        "start_s": 3.7218,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 3.75375,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 3.78575,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 3.81775,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 3.84975,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 3.88175,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 3.91375,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 3.94575,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 3.97775,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 4.00975,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 4.04175,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 4.07375,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 4.10575,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 4.13775,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 4.16975,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 4.20175,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 4.23375,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 4.26575,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 4.29775,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 4.32975,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 4.3617,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 4.3937,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 4.4257,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 4.4577,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 4.4897,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 4.5217,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 4.5537,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 4.5857,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 4.6177,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 4.6497,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 4.6817,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 4.7137,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 4.7457,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 4.7777,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 4.8097,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 4.8417,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 4.8737,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 4.9057,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 4.93765,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 4.96965,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 5.00165,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 5.03365,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 5.06565,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 5.09765,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 5.12965,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 5.16165,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 5.19365,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 5.22565,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 5.25765,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 5.28965,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 5.32165,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 5.35365,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 5.38565,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 5.41765,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 5.44965,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 5.48165,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 5.51365,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 5.5456,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 5.5776,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 5.6096,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 5.6416,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 5.6736,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 5.7056,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 5.7376,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 5.7696,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 5.8016,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 5.8336,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 5.8656,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 5.8976,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 5.9296,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 5.9616,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 5.9936,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 6.0256,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 6.0576,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 6.0896,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 6.12155,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 6.15355,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 6.18555,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 6.21755,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 6.24955,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 6.28155,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 6.31355,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 6.34555,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 6.37755,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      },
+      {
+        "start_s": 6.40955,
+        "pulses": 24,
+        "bits": "111111111110011111100000",
+        "hex_msb_first": "FF E7 E0"
+      },
+      {
+        "start_s": 6.44155,
+        "pulses": 24,
+        "bits": "111111111110011110000000",
+        "hex_msb_first": "FF E7 80"
+      },
+      {
+        "start_s": 6.47355,
+        "pulses": 24,
+        "bits": "111111111100011110000000",
+        "hex_msb_first": "FF C7 80"
+      },
+      {
+        "start_s": 6.50555,
+        "pulses": 24,
+        "bits": "111111111100011111100000",
+        "hex_msb_first": "FF C7 E0"
+      }
+    ]
+  }
+}

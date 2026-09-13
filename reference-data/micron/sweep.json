@@ -1,0 +1,853 @@
+{
+  "source_commit": "d83a84e0819f472d2f1bed6c33d221a95613b7b7",
+  "source_url": "https://github.com/muxa/esphome-micron-alarm/tree/d83a84e0819f472d2f1bed6c33d221a95613b7b7/components/micron",
+  "polarity": "inverted",
+  "result": {
+    "baseline": {
+      "command": "0x00",
+      "key": null,
+      "status": "0x381F",
+      "ignored_command_bit": 0,
+      "fields": {
+        "zone1": true,
+        "zone2": true,
+        "zone3": true,
+        "zone4": true,
+        "zone5": true,
+        "s1": false,
+        "beep3": false,
+        "beep2": false,
+        "beep1": false,
+        "s2": false,
+        "m": true
+      },
+      "unknown_status_bits": "0x1800",
+      "normalized_hex": "00 38 1F",
+      "wire_hex": "FF C7 E0",
+      "wire_bits": "111111111100011111100000"
+    },
+    "cases": [
+      {
+        "case": "zone1",
+        "change": "status XOR 0x0001",
+        "wire_xor": "00 00 01",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x381E",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": false,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 38 1E",
+          "wire_hex": "FF C7 E1",
+          "wire_bits": "111111111100011111100001"
+        }
+      },
+      {
+        "case": "zone2",
+        "change": "status XOR 0x0002",
+        "wire_xor": "00 00 02",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x381D",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": false,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 38 1D",
+          "wire_hex": "FF C7 E2",
+          "wire_bits": "111111111100011111100010"
+        }
+      },
+      {
+        "case": "zone3",
+        "change": "status XOR 0x0004",
+        "wire_xor": "00 00 04",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x381B",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": false,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 38 1B",
+          "wire_hex": "FF C7 E4",
+          "wire_bits": "111111111100011111100100"
+        }
+      },
+      {
+        "case": "zone4",
+        "change": "status XOR 0x0008",
+        "wire_xor": "00 00 08",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x3817",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": false,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 38 17",
+          "wire_hex": "FF C7 E8",
+          "wire_bits": "111111111100011111101000"
+        }
+      },
+      {
+        "case": "zone5",
+        "change": "status XOR 0x0010",
+        "wire_xor": "00 00 10",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x380F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": false,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 38 0F",
+          "wire_hex": "FF C7 F0",
+          "wire_bits": "111111111100011111110000"
+        }
+      },
+      {
+        "case": "unknown_bit_5",
+        "change": "status XOR 0x0020",
+        "wire_xor": "00 00 20",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x383F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1820",
+          "normalized_hex": "00 38 3F",
+          "wire_hex": "FF C7 C0",
+          "wire_bits": "111111111100011111000000"
+        }
+      },
+      {
+        "case": "s1",
+        "change": "status XOR 0x0040",
+        "wire_xor": "00 00 40",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x385F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": true,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 38 5F",
+          "wire_hex": "FF C7 A0",
+          "wire_bits": "111111111100011110100000"
+        }
+      },
+      {
+        "case": "beep3",
+        "change": "status XOR 0x0080",
+        "wire_xor": "00 00 80",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x389F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": true,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 38 9F",
+          "wire_hex": "FF C7 60",
+          "wire_bits": "111111111100011101100000"
+        }
+      },
+      {
+        "case": "beep2",
+        "change": "status XOR 0x0100",
+        "wire_xor": "00 01 00",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x391F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": true,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 39 1F",
+          "wire_hex": "FF C6 E0",
+          "wire_bits": "111111111100011011100000"
+        }
+      },
+      {
+        "case": "unknown_bit_9",
+        "change": "status XOR 0x0200",
+        "wire_xor": "00 02 00",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x3A1F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1A00",
+          "normalized_hex": "00 3A 1F",
+          "wire_hex": "FF C5 E0",
+          "wire_bits": "111111111100010111100000"
+        }
+      },
+      {
+        "case": "unknown_bit_10",
+        "change": "status XOR 0x0400",
+        "wire_xor": "00 04 00",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x3C1F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1C00",
+          "normalized_hex": "00 3C 1F",
+          "wire_hex": "FF C3 E0",
+          "wire_bits": "111111111100001111100000"
+        }
+      },
+      {
+        "case": "unknown_bit_11",
+        "change": "status XOR 0x0800",
+        "wire_xor": "00 08 00",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x301F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1000",
+          "normalized_hex": "00 30 1F",
+          "wire_hex": "FF CF E0",
+          "wire_bits": "111111111100111111100000"
+        }
+      },
+      {
+        "case": "unknown_bit_12",
+        "change": "status XOR 0x1000",
+        "wire_xor": "00 10 00",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x281F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x0800",
+          "normalized_hex": "00 28 1F",
+          "wire_hex": "FF D7 E0",
+          "wire_bits": "111111111101011111100000"
+        }
+      },
+      {
+        "case": "m",
+        "change": "status XOR 0x2000",
+        "wire_xor": "00 20 00",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x181F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": false
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 18 1F",
+          "wire_hex": "FF E7 E0",
+          "wire_bits": "111111111110011111100000"
+        }
+      },
+      {
+        "case": "s2",
+        "change": "status XOR 0x4000",
+        "wire_xor": "00 40 00",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x781F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": true,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 78 1F",
+          "wire_hex": "FF 87 E0",
+          "wire_bits": "111111111000011111100000"
+        }
+      },
+      {
+        "case": "beep1",
+        "change": "status XOR 0x8000",
+        "wire_xor": "00 80 00",
+        "reference": {
+          "command": "0x00",
+          "key": null,
+          "status": "0xB81F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": true,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 B8 1F",
+          "wire_hex": "FF 47 E0",
+          "wire_bits": "111111110100011111100000"
+        }
+      },
+      {
+        "case": "key_1",
+        "change": "key=1, status unchanged",
+        "wire_xor": "90 00 00",
+        "reference": {
+          "command": "0x48",
+          "key": "1",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "90 38 1F",
+          "wire_hex": "6F C7 E0",
+          "wire_bits": "011011111100011111100000"
+        },
+        "virtual_output_bits": "10010000",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_2",
+        "change": "key=2, status unchanged",
+        "wire_xor": "50 00 00",
+        "reference": {
+          "command": "0x28",
+          "key": "2",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "50 38 1F",
+          "wire_hex": "AF C7 E0",
+          "wire_bits": "101011111100011111100000"
+        },
+        "virtual_output_bits": "01010000",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_3",
+        "change": "key=3, status unchanged",
+        "wire_xor": "30 00 00",
+        "reference": {
+          "command": "0x18",
+          "key": "3",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "30 38 1F",
+          "wire_hex": "CF C7 E0",
+          "wire_bits": "110011111100011111100000"
+        },
+        "virtual_output_bits": "00110000",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_4",
+        "change": "key=4, status unchanged",
+        "wire_xor": "88 00 00",
+        "reference": {
+          "command": "0x44",
+          "key": "4",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "88 38 1F",
+          "wire_hex": "77 C7 E0",
+          "wire_bits": "011101111100011111100000"
+        },
+        "virtual_output_bits": "10001000",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_5",
+        "change": "key=5, status unchanged",
+        "wire_xor": "48 00 00",
+        "reference": {
+          "command": "0x24",
+          "key": "5",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "48 38 1F",
+          "wire_hex": "B7 C7 E0",
+          "wire_bits": "101101111100011111100000"
+        },
+        "virtual_output_bits": "01001000",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_6",
+        "change": "key=6, status unchanged",
+        "wire_xor": "28 00 00",
+        "reference": {
+          "command": "0x14",
+          "key": "6",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "28 38 1F",
+          "wire_hex": "D7 C7 E0",
+          "wire_bits": "110101111100011111100000"
+        },
+        "virtual_output_bits": "00101000",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_7",
+        "change": "key=7, status unchanged",
+        "wire_xor": "84 00 00",
+        "reference": {
+          "command": "0x42",
+          "key": "7",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "84 38 1F",
+          "wire_hex": "7B C7 E0",
+          "wire_bits": "011110111100011111100000"
+        },
+        "virtual_output_bits": "10000100",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_8",
+        "change": "key=8, status unchanged",
+        "wire_xor": "44 00 00",
+        "reference": {
+          "command": "0x22",
+          "key": "8",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "44 38 1F",
+          "wire_hex": "BB C7 E0",
+          "wire_bits": "101110111100011111100000"
+        },
+        "virtual_output_bits": "01000100",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_9",
+        "change": "key=9, status unchanged",
+        "wire_xor": "24 00 00",
+        "reference": {
+          "command": "0x12",
+          "key": "9",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "24 38 1F",
+          "wire_hex": "DB C7 E0",
+          "wire_bits": "110110111100011111100000"
+        },
+        "virtual_output_bits": "00100100",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_*",
+        "change": "key=*, status unchanged",
+        "wire_xor": "82 00 00",
+        "reference": {
+          "command": "0x41",
+          "key": "*",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "82 38 1F",
+          "wire_hex": "7D C7 E0",
+          "wire_bits": "011111011100011111100000"
+        },
+        "virtual_output_bits": "10000010",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_0",
+        "change": "key=0, status unchanged",
+        "wire_xor": "42 00 00",
+        "reference": {
+          "command": "0x21",
+          "key": "0",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "42 38 1F",
+          "wire_hex": "BD C7 E0",
+          "wire_bits": "101111011100011111100000"
+        },
+        "virtual_output_bits": "01000010",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      },
+      {
+        "case": "key_#",
+        "change": "key=#, status unchanged",
+        "wire_xor": "22 00 00",
+        "reference": {
+          "command": "0x11",
+          "key": "#",
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "22 38 1F",
+          "wire_hex": "DD C7 E0",
+          "wire_bits": "110111011100011111100000"
+        },
+        "virtual_output_bits": "00100010",
+        "repeat_frames": 2,
+        "minimum_queue_dispatch_ms": 240
+      }
+    ],
+    "note": "Synthetic independent changes, not physical observations or generated flash timing"
+  }
+}

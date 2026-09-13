@@ -1,0 +1,578 @@
+{
+  "source_commit": "d83a84e0819f472d2f1bed6c33d221a95613b7b7",
+  "source_url": "https://github.com/muxa/esphome-micron-alarm/tree/d83a84e0819f472d2f1bed6c33d221a95613b7b7/components/micron",
+  "polarity": "normalized event inputs",
+  "result": {
+    "settings": {
+      "frame_gap_ms": 5,
+      "minimum_edge_us": 100,
+      "source_timing": false
+    },
+    "events": [
+      {
+        "time_us": 0,
+        "enqueued": "1"
+      },
+      {
+        "time_us": 240000,
+        "connected": false,
+        "fields": {
+          "zone1": false,
+          "zone2": false,
+          "zone3": false,
+          "zone4": false,
+          "zone5": false,
+          "s1": false,
+          "beep3": false,
+          "beep2": false,
+          "beep1": false,
+          "s2": false,
+          "m": false
+        },
+        "status_text": "0x0000",
+        "queued_write": "0x48"
+      },
+      {
+        "time_us": 280000,
+        "accepted": true,
+        "drive": 1,
+        "packet": null
+      },
+      {
+        "time_us": 280500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 281000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 281500,
+        "accepted": true,
+        "drive": 1,
+        "packet": null
+      },
+      {
+        "time_us": 282000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 282500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 283000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 283500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 284000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 284500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 285000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 285500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 286000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 286500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 287000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 287500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 288000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 288500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 289000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 289500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 290000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 290500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 291000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 291500,
+        "accepted": true,
+        "drive": 0,
+        "packet": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 38 1F",
+          "wire_hex": "00 38 1F",
+          "wire_bits": "000000000011100000011111"
+        }
+      },
+      {
+        "time_us": 312000,
+        "accepted": true,
+        "drive": 1,
+        "packet": null
+      },
+      {
+        "time_us": 312500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 313000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 313500,
+        "accepted": true,
+        "drive": 1,
+        "packet": null
+      },
+      {
+        "time_us": 314000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 314500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 315000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 315500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 316000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 316500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 317000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 317500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 318000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 318500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 319000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 319500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 320000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 320500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 321000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 321500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 322000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 322500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 323000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 323500,
+        "accepted": true,
+        "drive": 0,
+        "packet": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 38 1F",
+          "wire_hex": "00 38 1F",
+          "wire_bits": "000000000011100000011111"
+        }
+      },
+      {
+        "time_us": 344000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 344500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 345000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 345500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 346000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 346500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 347000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 347500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 348000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 348500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 349000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 349500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 350000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 350500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 351000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 351500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 352000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 352500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 353000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 353500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 354000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 354500,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 355000,
+        "accepted": true,
+        "drive": 0,
+        "packet": null
+      },
+      {
+        "time_us": 355500,
+        "accepted": true,
+        "drive": 0,
+        "packet": {
+          "command": "0x00",
+          "key": null,
+          "status": "0x381F",
+          "ignored_command_bit": 0,
+          "fields": {
+            "zone1": true,
+            "zone2": true,
+            "zone3": true,
+            "zone4": true,
+            "zone5": true,
+            "s1": false,
+            "beep3": false,
+            "beep2": false,
+            "beep1": false,
+            "s2": false,
+            "m": true
+          },
+          "unknown_status_bits": "0x1800",
+          "normalized_hex": "00 38 1F",
+          "wire_hex": "00 38 1F",
+          "wire_bits": "000000000011100000011111"
+        }
+      },
+      {
+        "time_us": 360000,
+        "connected": true,
+        "fields": {
+          "zone1": true,
+          "zone2": true,
+          "zone3": true,
+          "zone4": true,
+          "zone5": true,
+          "s1": false,
+          "beep3": false,
+          "beep2": false,
+          "beep1": false,
+          "s2": false,
+          "m": true
+        },
+        "status_text": "0x381f"
+      },
+      {
+        "time_us": 410000,
+        "connected": false,
+        "fields": {
+          "zone1": false,
+          "zone2": false,
+          "zone3": false,
+          "zone4": false,
+          "zone5": false,
+          "s1": false,
+          "beep3": false,
+          "beep2": false,
+          "beep1": false,
+          "s2": false,
+          "m": false
+        },
+        "status_text": "0x0000"
+      }
+    ],
+    "counters": {
+      "interrupts": 72,
+      "bits_received": 72,
+      "packets_received": 3,
+      "packets_with_interference": 0,
+      "commands_sent": 1
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "started_utc": "2026-09-13T23:34:58.475708+00:00",
+  "sample_rate_hz": 100000,
+  "trigger": "unconditional",
+  "sample_count": 131072,
+  "duration_s": 1.31072,
+  "format": "chronological, one byte per sample, bit n = IOn",
+  "mapping": {
+    "IO1": "Clock",
+    "IO2": "Data"
+  },
+  "decode": "Data sampled 50 us after Clock rising; high=1; byte grouping tentative",
+  "analysis": {
+    "clock_rising_edges": 984,
+    "within_burst_period_median_s": 0.0005,
+    "frame_counts": {
+      "FF E7 FF": 10,
+      "FF E7 BB": 10,
+      "FF C7 BB": 10,
+      "FF C7 FF": 9
+    },
+    "pulse_counts": {
+      "24": 39
+    },
+    "frames": [
+      {
+        "start_s": 0.04553,
+        "pulses": 24,
+        "bits": "111111111110011111111111",
+        "hex_msb_first": "FF E7 FF"
+      },
+      {
+        "start_s": 0.07753,
+        "pulses": 24,
+        "bits": "111111111110011110111011",
+        "hex_msb_first": "FF E7 BB"
+      },
+      {
+        "start_s": 0.10953,
+        "pulses": 24,
+        "bits": "111111111100011110111011",
+        "hex_msb_first": "FF C7 BB"
+      },
+      {
+        "start_s": 0.14153,
+        "pulses": 24,
+        "bits": "111111111100011111111111",
+        "hex_msb_first": "FF C7 FF"
+      },
+      {
+        "start_s": 0.17352,
+        "pulses": 24,
+        "bits": "111111111110011111111111",
+        "hex_msb_first": "FF E7 FF"
+      },
+      {
+        "start_s": 0.20552,
+        "pulses": 24,
+        "bits": "111111111110011110111011",
+        "hex_msb_first": "FF E7 BB"
+      },
+      {
+        "start_s": 0.23752,
+        "pulses": 24,
+        "bits": "111111111100011110111011",
+        "hex_msb_first": "FF C7 BB"
+      },
+      {
+        "start_s": 0.26951,
+        "pulses": 24,
+        "bits": "111111111100011111111111",
+        "hex_msb_first": "FF C7 FF"
+      },
+      {
+        "start_s": 0.30151,
+        "pulses": 24,
+        "bits": "111111111110011111111111",
+        "hex_msb_first": "FF E7 FF"
+      },
+      {
+        "start_s": 0.33351,
+        "pulses": 24,
+        "bits": "111111111110011110111011",
+        "hex_msb_first": "FF E7 BB"
+      },
+      {
+        "start_s": 0.36551,
+        "pulses": 24,
+        "bits": "111111111100011110111011",
+        "hex_msb_first": "FF C7 BB"
+      },
+      {
+        "start_s": 0.3975,
+        "pulses": 24,
+        "bits": "111111111100011111111111",
+        "hex_msb_first": "FF C7 FF"
+      },
+      {
+        "start_s": 0.4295,
+        "pulses": 24,
+        "bits": "111111111110011111111111",
+        "hex_msb_first": "FF E7 FF"
+      },
+      {
+        "start_s": 0.4615,
+        "pulses": 24,
+        "bits": "111111111110011110111011",
+        "hex_msb_first": "FF E7 BB"
+      },
+      {
+        "start_s": 0.4935,
+        "pulses": 24,
+        "bits": "111111111100011110111011",
+        "hex_msb_first": "FF C7 BB"
+      },
+      {
+        "start_s": 0.52549,
+        "pulses": 24,
+        "bits": "111111111100011111111111",
+        "hex_msb_first": "FF C7 FF"
+      },
+      {
+        "start_s": 0.55749,
+        "pulses": 24,
+        "bits": "111111111110011111111111",
+        "hex_msb_first": "FF E7 FF"
+      },
+      {
+        "start_s": 0.58949,
+        "pulses": 24,
+        "bits": "111111111110011110111011",
+        "hex_msb_first": "FF E7 BB"
+      },
+      {
+        "start_s": 0.62149,
+        "pulses": 24,
+        "bits": "111111111100011110111011",
+        "hex_msb_first": "FF C7 BB"
+      },
+      {
+        "start_s": 0.65348,
+        "pulses": 24,
+        "bits": "111111111100011111111111",
+        "hex_msb_first": "FF C7 FF"
+      },
+      {
+        "start_s": 0.68548,
+        "pulses": 24,
+        "bits": "111111111110011111111111",
+        "hex_msb_first": "FF E7 FF"
+      },
+      {
+        "start_s": 0.71748,
+        "pulses": 24,
+        "bits": "111111111110011110111011",
+        "hex_msb_first": "FF E7 BB"
+      },
+      {
+        "start_s": 0.74947,
+        "pulses": 24,
+        "bits": "111111111100011110111011",
+        "hex_msb_first": "FF C7 BB"
+      },
+      {
+        "start_s": 0.78147,
+        "pulses": 24,
+        "bits": "111111111100011111111111",
+        "hex_msb_first": "FF C7 FF"
+      },
+      {
+        "start_s": 0.81347,
+        "pulses": 24,
+        "bits": "111111111110011111111111",
+        "hex_msb_first": "FF E7 FF"
+      },
+      {
+        "start_s": 0.84547,
+        "pulses": 24,
+        "bits": "111111111110011110111011",
+        "hex_msb_first": "FF E7 BB"
+      },
+      {
+        "start_s": 0.87746,
+        "pulses": 24,
+        "bits": "111111111100011110111011",
+        "hex_msb_first": "FF C7 BB"
+      },
+      {
+        "start_s": 0.90946,
+        "pulses": 24,
+        "bits": "111111111100011111111111",
+        "hex_msb_first": "FF C7 FF"
+      },
+      {
+        "start_s": 0.94146,
+        "pulses": 24,
+        "bits": "111111111110011111111111",
+        "hex_msb_first": "FF E7 FF"
+      },
+      {
+        "start_s": 0.97346,
+        "pulses": 24,
+        "bits": "111111111110011110111011",
+        "hex_msb_first": "FF E7 BB"
+      },
+      {
+        "start_s": 1.00545,
+        "pulses": 24,
+        "bits": "111111111100011110111011",
+        "hex_msb_first": "FF C7 BB"
+      },
+      {
+        "start_s": 1.03745,
+        "pulses": 24,
+        "bits": "111111111100011111111111",
+        "hex_msb_first": "FF C7 FF"
+      },
+      {
+        "start_s": 1.06945,
+        "pulses": 24,
+        "bits": "111111111110011111111111",
+        "hex_msb_first": "FF E7 FF"
+      },
+      {
+        "start_s": 1.10145,
+        "pulses": 24,
+        "bits": "111111111110011110111011",
+        "hex_msb_first": "FF E7 BB"
+      },
+      {
+        "start_s": 1.13344,
+        "pulses": 24,
+        "bits": "111111111100011110111011",
+        "hex_msb_first": "FF C7 BB"
+      },
+      {
+        "start_s": 1.16544,
+        "pulses": 24,
+        "bits": "111111111100011111111111",
+        "hex_msb_first": "FF C7 FF"
+      },
+      {
+        "start_s": 1.19744,
+        "pulses": 24,
+        "bits": "111111111110011111111111",
+        "hex_msb_first": "FF E7 FF"
+      },
+      {
+        "start_s": 1.22943,
+        "pulses": 24,
+        "bits": "111111111110011110111011",
+        "hex_msb_first": "FF E7 BB"
+      },
+      {
+        "start_s": 1.26143,
+        "pulses": 24,
+        "bits": "111111111100011110111011",
+        "hex_msb_first": "FF C7 BB"
+      }
+    ]
+  },
+  "state_observation": {
+    "MAINS": "F",
+    "ARMED": "F",
+    "S1": "F",
+    "S2": "N",
+    "zones": {
+      "1": "N",
+      "2": "N",
+      "3": "F",
+      "4": "N",
+      "5": "N",
+      "6": "N",
+      "7": "N",
+      "8": "N"
+    },
+    "action_context": "Full LED report and capture request following armed zone-3 short-over-EOL transition.",
+    "baseline": "2026-09-14-armed-zone3-eol-baseline-01.json",
+    "user_transition_clarification": "User clarified that the final full LED vector was the sole observed transition and appeared immediately when zone 3 was shorted: MAINS F, ARMED F, S1 F, S2 N, zone 3 F, all other zones N. Earlier partial LED reports described this same state, not intermediate transitions. Immediate timing is a user observation; no synchronized physical short timestamp was recorded."
+  }
+}

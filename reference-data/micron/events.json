@@ -1,0 +1,379 @@
+[
+  {
+    "time_us": 0,
+    "type": "press",
+    "keys": "1"
+  },
+  {
+    "time_us": 240000,
+    "type": "loop"
+  },
+  {
+    "time_us": 280000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 280500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 281000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 281500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 282000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 282500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 283000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 283500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 284000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 284500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 285000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 285500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 286000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 286500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 287000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 287500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 288000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 288500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 289000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 289500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 290000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 290500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 291000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 291500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 312000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 312500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 313000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 313500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 314000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 314500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 315000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 315500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 316000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 316500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 317000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 317500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 318000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 318500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 319000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 319500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 320000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 320500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 321000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 321500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 322000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 322500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 323000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 323500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 344000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 344500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 345000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 345500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 346000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 346500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 347000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 347500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 348000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 348500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 349000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 349500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 350000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 350500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 351000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 351500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 352000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 352500,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 353000,
+    "type": "edge",
+    "data": 0
+  },
+  {
+    "time_us": 353500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 354000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 354500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 355000,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 355500,
+    "type": "edge",
+    "data": 1
+  },
+  {
+    "time_us": 360000,
+    "type": "loop"
+  },
+  {
+    "time_us": 410000,
+    "type": "loop"
+  }
+]

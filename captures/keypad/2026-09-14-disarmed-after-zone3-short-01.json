@@ -1,0 +1,280 @@
+{
+  "started_utc": "2026-09-13T23:37:55.545411+00:00",
+  "sample_rate_hz": 100000,
+  "trigger": "unconditional",
+  "sample_count": 131072,
+  "duration_s": 1.31072,
+  "format": "chronological, one byte per sample, bit n = IOn",
+  "mapping": {
+    "IO1": "Clock",
+    "IO2": "Data"
+  },
+  "decode": "Data sampled 50 us after Clock rising; high=1; byte grouping tentative",
+  "analysis": {
+    "clock_rising_edges": 984,
+    "within_burst_period_median_s": 0.0005,
+    "frame_counts": {
+      "FF C6 E0": 10,
+      "FF C6 E4": 10,
+      "FF E6 E4": 10,
+      "FF E6 E0": 9
+    },
+    "pulse_counts": {
+      "24": 39
+    },
+    "frames": [
+      {
+        "start_s": 0.04713,
+        "pulses": 24,
+        "bits": "111111111100011011100000",
+        "hex_msb_first": "FF C6 E0"
+      },
+      {
+        "start_s": 0.07913,
+        "pulses": 24,
+        "bits": "111111111100011011100100",
+        "hex_msb_first": "FF C6 E4"
+      },
+      {
+        "start_s": 0.11112,
+        "pulses": 24,
+        "bits": "111111111110011011100100",
+        "hex_msb_first": "FF E6 E4"
+      },
+      {
+        "start_s": 0.14312,
+        "pulses": 24,
+        "bits": "111111111110011011100000",
+        "hex_msb_first": "FF E6 E0"
+      },
+      {
+        "start_s": 0.17512,
+        "pulses": 24,
+        "bits": "111111111100011011100000",
+        "hex_msb_first": "FF C6 E0"
+      },
+      {
+        "start_s": 0.20712,
+        "pulses": 24,
+        "bits": "111111111100011011100100",
+        "hex_msb_first": "FF C6 E4"
+      },
+      {
+        "start_s": 0.23911,
+        "pulses": 24,
+        "bits": "111111111110011011100100",
+        "hex_msb_first": "FF E6 E4"
+      },
+      {
+        "start_s": 0.27111,
+        "pulses": 24,
+        "bits": "111111111110011011100000",
+        "hex_msb_first": "FF E6 E0"
+      },
+      {
+        "start_s": 0.30311,
+        "pulses": 24,
+        "bits": "111111111100011011100000",
+        "hex_msb_first": "FF C6 E0"
+      },
+      {
+        "start_s": 0.33511,
+        "pulses": 24,
+        "bits": "111111111100011011100100",
+        "hex_msb_first": "FF C6 E4"
+      },
+      {
+        "start_s": 0.3671,
+        "pulses": 24,
+        "bits": "111111111110011011100100",
+        "hex_msb_first": "FF E6 E4"
+      },
+      {
+        "start_s": 0.3991,
+        "pulses": 24,
+        "bits": "111111111110011011100000",
+        "hex_msb_first": "FF E6 E0"
+      },
+      {
+        "start_s": 0.4311,
+        "pulses": 24,
+        "bits": "111111111100011011100000",
+        "hex_msb_first": "FF C6 E0"
+      },
+      {
+        "start_s": 0.46309,
+        "pulses": 24,
+        "bits": "111111111100011011100100",
+        "hex_msb_first": "FF C6 E4"
+      },
+      {
+        "start_s": 0.49509,
+        "pulses": 24,
+        "bits": "111111111110011011100100",
+        "hex_msb_first": "FF E6 E4"
+      },
+      {
+        "start_s": 0.52709,
+        "pulses": 24,
+        "bits": "111111111110011011100000",
+        "hex_msb_first": "FF E6 E0"
+      },
+      {
+        "start_s": 0.55909,
+        "pulses": 24,
+        "bits": "111111111100011011100000",
+        "hex_msb_first": "FF C6 E0"
+      },
+      {
+        "start_s": 0.59108,
+        "pulses": 24,
+        "bits": "111111111100011011100100",
+        "hex_msb_first": "FF C6 E4"
+      },
+      {
+        "start_s": 0.62308,
+        "pulses": 24,
+        "bits": "111111111110011011100100",
+        "hex_msb_first": "FF E6 E4"
+      },
+      {
+        "start_s": 0.65508,
+        "pulses": 24,
+        "bits": "111111111110011011100000",
+        "hex_msb_first": "FF E6 E0"
+      },
+      {
+        "start_s": 0.68708,
+        "pulses": 24,
+        "bits": "111111111100011011100000",
+        "hex_msb_first": "FF C6 E0"
+      },
+      {
+        "start_s": 0.71907,
+        "pulses": 24,
+        "bits": "111111111100011011100100",
+        "hex_msb_first": "FF C6 E4"
+      },
+      {
+        "start_s": 0.75107,
+        "pulses": 24,
+        "bits": "111111111110011011100100",
+        "hex_msb_first": "FF E6 E4"
+      },
+      {
+        "start_s": 0.78307,
+        "pulses": 24,
+        "bits": "111111111110011011100000",
+        "hex_msb_first": "FF E6 E0"
+      },
+      {
+        "start_s": 0.81507,
+        "pulses": 24,
+        "bits": "111111111100011011100000",
+        "hex_msb_first": "FF C6 E0"
+      },
+      {
+        "start_s": 0.84706,
+        "pulses": 24,
+        "bits": "111111111100011011100100",
+        "hex_msb_first": "FF C6 E4"
+      },
+      {
+        "start_s": 0.87906,
+        "pulses": 24,
+        "bits": "111111111110011011100100",
+        "hex_msb_first": "FF E6 E4"
+      },
+      {
+        "start_s": 0.91106,
+        "pulses": 24,
+        "bits": "111111111110011011100000",
+        "hex_msb_first": "FF E6 E0"
+      },
+      {
+        "start_s": 0.94305,
+        "pulses": 24,
+        "bits": "111111111100011011100000",
+        "hex_msb_first": "FF C6 E0"
+      },
+      {
+        "start_s": 0.97505,
+        "pulses": 24,
+        "bits": "111111111100011011100100",
+        "hex_msb_first": "FF C6 E4"
+      },
+      {
+        "start_s": 1.00705,
+        "pulses": 24,
+        "bits": "111111111110011011100100",
+        "hex_msb_first": "FF E6 E4"
+      },
+      {
+        "start_s": 1.03905,
+        "pulses": 24,
+        "bits": "111111111110011011100000",
+        "hex_msb_first": "FF E6 E0"
+      },
+      {
+        "start_s": 1.07104,
+        "pulses": 24,
+        "bits": "111111111100011011100000",
+        "hex_msb_first": "FF C6 E0"
+      },
+      {
+        "start_s": 1.10304,
+        "pulses": 24,
+        "bits": "111111111100011011100100",
+        "hex_msb_first": "FF C6 E4"
+      },
+      {
+        "start_s": 1.13504,
+        "pulses": 24,
+        "bits": "111111111110011011100100",
+        "hex_msb_first": "FF E6 E4"
+      },
+      {
+        "start_s": 1.16704,
+        "pulses": 24,
+        "bits": "111111111110011011100000",
+        "hex_msb_first": "FF E6 E0"
+      },
+      {
+        "start_s": 1.19903,
+        "pulses": 24,
+        "bits": "111111111100011011100000",
+        "hex_msb_first": "FF C6 E0"
+      },
+      {
+        "start_s": 1.23103,
+        "pulses": 24,
+        "bits": "111111111100011011100100",
+        "hex_msb_first": "FF C6 E4"
+      },
+      {
+        "start_s": 1.26303,
+        "pulses": 24,
+        "bits": "111111111110011011100100",
+        "hex_msb_first": "FF E6 E4"
+      }
+    ]
+  },
+  "state_observation": {
+    "MAINS": "F",
+    "ARMED": "N",
+    "S1": "N",
+    "S2": "N",
+    "zones": {
+      "1": "Y",
+      "2": "Y",
+      "3": "F",
+      "4": "Y",
+      "5": "Y",
+      "6": "N",
+      "7": "Y",
+      "8": "N"
+    },
+    "action": "User reported disarming after zone-3 short alarm; zone 3 continues flashing.",
+    "wiring_note": "Final user correction: the zone-3 EOL resistor remained connected throughout the test; only the short across it was removed. The disarmed zone-3-F capture therefore had EOL connected and short removed. Exact short removal time relative to disarming was not recorded. Earlier reply suggesting EOL absent was explicitly retracted. Current resistor placement elsewhere was not freshly reported."
+  }
+}
