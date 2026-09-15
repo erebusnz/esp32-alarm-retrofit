@@ -1,0 +1,26 @@
+{
+  "sample_interval_s": 0.0001,
+  "groups": [
+    {
+      "first_rise_s": 0.0002999999999999999,
+      "pulses": 24
+    },
+    {
+      "first_rise_s": 0.0329,
+      "pulses": 24
+    },
+    {
+      "first_rise_s": 0.06530000000000001,
+      "pulses": 24
+    },
+    {
+      "first_rise_s": 0.09790000000000001,
+      "pulses": 23
+    }
+  ],
+  "frame_start_intervals_s": [
+    0.0326,
+    0.03240000000000001,
+    0.032600000000000004
+  ]
+}

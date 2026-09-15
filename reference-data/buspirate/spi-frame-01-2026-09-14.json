@@ -1,0 +1,42 @@
+{
+  "command": "{ 0x00 0x38 0x40 }",
+  "response": "\rSPI> {\r\rSPI> { \r\rSPI> { 0\r\rSPI> { 0x\r\rSPI> { 0x0\r\rSPI> { 0x00\r\rSPI> { 0x00 \r\rSPI> { 0x00 0\r\rSPI> { 0x00 0x\r\rSPI> { 0x00 0x3\r\rSPI> { 0x00 0x38\r\rSPI> { 0x00 0x38 \r\rSPI> { 0x00 0x38 0\r\rSPI> { 0x00 0x38 0x\r\rSPI> { 0x00 0x38 0x4\r\rSPI> { 0x00 0x38 0x40\r\rSPI> { 0x00 0x38 0x40 \r\rSPI> { 0x00 0x38 0x40 }\r\rSPI> { 0x00 0x38 0x40 }\r\n\r\n\r\nCS Enabled\r\nTX: 0x00(0xFF) 0x38(0xC7) 0x40(0xBF) \r\nCS Disabled\r\nSPI> \u0003",
+  "expected_wire": "FF C7 BF",
+  "config": "SPI requested 2kHz, CPOL0 CPHA1,8bit MSB, 3.3V50mA,IO6 Clock drive IO7 Data drive IO4 sense",
+  "user_led_observation": {
+    "powerup": {
+      "MAINS": "N",
+      "ARMED": "N",
+      "S1": "N",
+      "S2": "N",
+      "zones": {
+        "1": "Y",
+        "2": "N",
+        "3": "Y",
+        "4": "N",
+        "5": "N",
+        "6": "Y",
+        "7": "N",
+        "8": "N"
+      }
+    },
+    "after_test": {
+      "MAINS": "N",
+      "ARMED": "N",
+      "S1": "N",
+      "S2": "N",
+      "zones": {
+        "1": "N",
+        "2": "N",
+        "3": "N",
+        "4": "N",
+        "5": "N",
+        "6": "N",
+        "7": "N",
+        "8": "N"
+      }
+    },
+    "timing": "User retrospectively described power-up and after-frame states; no synchronized LED timing. Scope verified one test transaction; startup is not a controlled transmitted reference.",
+    "interpretation": "Observed display change to all off. Does not reproduce original-panel ARMED Y/S1 Y association for FF C7 BF. Byte gaps, repetition and protocol interpretation remain unresolved."
+  }
+}

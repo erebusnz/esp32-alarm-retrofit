@@ -1,0 +1,95 @@
+{
+  "events": [
+    {
+      "utc": "2026-09-15T00:52:49.164975+00:00",
+      "command": "status",
+      "host_elapsed": 0.20300000000861473,
+      "serial": "RUN frames=5460 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:52:49.315935+00:00",
+      "command": "frame C7 FF",
+      "host_elapsed": 0.1409999999887077,
+      "serial": "RUN frames=5466 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:52:49.466875+00:00",
+      "command": "start",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=5471 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:52:49.617499+00:00",
+      "command": "status",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=5475 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:52:52.722142+00:00",
+      "command": "frame C7 7E",
+      "host_elapsed": 0.09399999999732245,
+      "serial": "RUN frames=5574 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC77E\n"
+    },
+    {
+      "utc": "2026-09-15T00:52:52.876024+00:00",
+      "command": "frame C7 FF",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=5577 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC77E last_rx=FFC77E key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:52:53.026757+00:00",
+      "command": "status",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=5582 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:52:56.477553+00:00",
+      "command": "frame C7 7D",
+      "host_elapsed": 0.4539999999979045,
+      "serial": "RUN frames=5680 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC77D\n"
+    },
+    {
+      "utc": "2026-09-15T00:52:56.628400+00:00",
+      "command": "frame C7 FF",
+      "host_elapsed": 0.13999999999941792,
+      "serial": "RUN frames=5694 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC77D last_rx=FFC77D key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:52:56.779067+00:00",
+      "command": "status",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=5699 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:53:01.280684+00:00",
+      "command": "frame C7 7B",
+      "host_elapsed": 1.5,
+      "serial": "RUN frames=5798 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC77B\n"
+    },
+    {
+      "utc": "2026-09-15T00:53:01.431616+00:00",
+      "command": "frame C7 FF",
+      "host_elapsed": 0.15699999999196734,
+      "serial": "RUN frames=5845 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC77B last_rx=FFC77B key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:53:01.582992+00:00",
+      "command": "status",
+      "host_elapsed": 0.13999999999941792,
+      "serial": "RUN frames=5849 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:53:04.734758+00:00",
+      "command": "frame C7 FF",
+      "host_elapsed": 0.15700000000651926,
+      "serial": "RUN frames=5948 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:53:04.885653+00:00",
+      "command": "status",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=5952 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    }
+  ],
+  "observation": "Sound response pending user report; durations are host timings."
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "command": "frame C7 FE",
+    "serial": "RUN frames=2766 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7AF last_rx=FFC7AF key=00 pending=FFC7AF\nRUN frames=2767 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7AF last_rx=FFC7AF key=00 pending=FFC7FF\nRUN frames=2767 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7AF last_rx=FFC7AF key=00 pending=FFC7FF\nRUN frames=2800 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FE\nRUN frames=2831 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FE last_rx=FFC7FE key=00 pending=FFC7FE\n",
+    "stage": "Zone 1",
+    "utc": "2026-09-14T20:38:04.5091952Z"
+  },
+  {
+    "command": "frame C7 FD",
+    "serial": "RUN frames=2834 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FE last_rx=FFC7FE key=00 pending=FFC7FD\nRUN frames=2865 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FD last_rx=FFC7FD key=00 pending=FFC7FD\n",
+    "stage": "Zone 2",
+    "utc": "2026-09-14T20:38:05.5903813Z"
+  },
+  {
+    "command": "frame C7 FB",
+    "serial": "RUN frames=2867 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FD last_rx=FFC7FD key=00 pending=FFC7FB\nRUN frames=2899 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FB last_rx=FFC7FB key=00 pending=FFC7FB\n",
+    "stage": "Zone 3",
+    "utc": "2026-09-14T20:38:06.6605010Z"
+  },
+  {
+    "command": "frame C7 F7",
+    "serial": "RUN frames=2901 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FB last_rx=FFC7FB key=00 pending=FFC7F7\nRUN frames=2933 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7F7 last_rx=FFC7F7 key=00 pending=FFC7F7\n",
+    "stage": "Zone 4",
+    "utc": "2026-09-14T20:38:07.7392283Z"
+  },
+  {
+    "command": "frame C7 EF",
+    "serial": "RUN frames=2934 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7F7 last_rx=FFC7F7 key=00 pending=FFC7EF\nRUN frames=2966 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7EF last_rx=FFC7EF key=00 pending=FFC7EF\n",
+    "stage": "Zone 5",
+    "utc": "2026-09-14T20:38:08.8102942Z"
+  },
+  {
+    "command": "frame C7 DF",
+    "serial": "RUN frames=2968 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7EF last_rx=FFC7EF key=00 pending=FFC7DF\nRUN frames=2999 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7DF last_rx=FFC7DF key=00 pending=FFC7DF\n",
+    "stage": "Zone 6",
+    "utc": "2026-09-14T20:38:09.8767303Z"
+  },
+  {
+    "command": "frame C6 FF",
+    "serial": "RUN frames=3001 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7DF last_rx=FFC7DF key=00 pending=FFC6FF\nRUN frames=3033 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC6FF last_rx=FFC6FF key=00 pending=FFC6FF\n",
+    "stage": "Zone 7",
+    "utc": "2026-09-14T20:38:10.9541795Z"
+  },
+  {
+    "command": "frame C5 FF",
+    "serial": "RUN frames=3035 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC6FF last_rx=FFC6FF key=00 pending=FFC5FF\nRUN frames=3067 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC5FF last_rx=FFC5FF key=00 pending=FFC5FF\n",
+    "stage": "Zone 8",
+    "utc": "2026-09-14T20:38:12.0377466Z"
+  },
+  {
+    "command": "frame C7 FF",
+    "serial": "RUN frames=3069 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC5FF last_rx=FFC5FF key=00 pending=FFC7FF\nRUN frames=3131 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n",
+    "stage": "Baseline",
+    "utc": "2026-09-14T20:38:14.1083143Z"
+  },
+  {
+    "command": "frame C7 BF",
+    "serial": "RUN frames=3134 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7BF\nRUN frames=3196 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7BF last_rx=FFC7BF key=00 pending=FFC7BF\n",
+    "stage": "ARMED/S1 joint",
+    "utc": "2026-09-14T20:38:16.1721714Z"
+  },
+  {
+    "command": "frame C7 FF",
+    "serial": "RUN frames=3198 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7BF last_rx=FFC7BF key=00 pending=FFC7FF\nRUN frames=3260 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n",
+    "stage": "Baseline",
+    "utc": "2026-09-14T20:38:18.2353390Z"
+  },
+  {
+    "command": "frame 87 FF",
+    "serial": "RUN frames=3262 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FF87FF\nRUN frames=3325 status_mismatches=0 clock_low_at_sample=0 last_tx=FF87FF last_rx=FF87FF key=00 pending=FF87FF\n",
+    "stage": "S2 candidate B2 40 cleared",
+    "utc": "2026-09-14T20:38:20.3111867Z"
+  },
+  {
+    "command": "frame C7 FF",
+    "serial": "RUN frames=3327 status_mismatches=0 clock_low_at_sample=0 last_tx=FF87FF last_rx=FF87FF key=00 pending=FFC7FF\nRUN frames=3390 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n",
+    "stage": "Baseline",
+    "utc": "2026-09-14T20:38:22.3841841Z"
+  },
+  {
+    "command": "frame E7 FF",
+    "serial": "RUN frames=3392 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFE7FF\nRUN frames=3455 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FFE7FF\n",
+    "stage": "MAINS candidate B2 20 set",
+    "utc": "2026-09-14T20:38:24.4579105Z"
+  },
+  {
+    "command": "frame C7 FF",
+    "serial": "RUN frames=3457 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FFC7FF\nRUN frames=3520 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n",
+    "stage": "Restore baseline",
+    "utc": "2026-09-14T20:38:26.5254540Z"
+  }
+]

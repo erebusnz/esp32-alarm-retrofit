@@ -636,3 +636,242 @@ Added the [Y/N/F inventory](command-bytes.md#led-control-inventory-for-a-replace
 ### Proposed transistor output interface
 
 Added the [Bus Pirate transistor output-stage proposal](command-bytes.md#proposed-bus-pirate-transistor-output-interface): two NPN open-collector channels, proposed component values, receive dividers, inversion, pull-up loading, line ownership, timing and bench verification. This is documentation only; no output mode was configured or signal driven.
+
+
+### Bus Pirate transmit firmware audit
+
+Live terminal identification reconfirmed BP5 REV10 / 93aefde in HiZ; current binary mode is BPIO2, so SUMP must be selected again before using passive capture scripts. Source audit verified stock SPI/3WIRE IO6 Clock, IO7 MOSI, IO4 MISO, IO5 CS and simultaneous transfer primitives. Identified inverted read-fill hazard, fixed 3WIRE sampling phase and pending SPI timing/release checks. See [firmware verification](command-bytes.md#bus-pirate-firmware-verification-2026-09-14). No output mode or waveform enabled; physical loopback remains pending user wiring confirmation.
+
+
+### Transmitter wiring confirmation
+
+The user confirmed moving Data sense from IO2 to IO4 and disconnecting the original panel's Clock and Data from the test lines. Confirmed test mapping: IO1 Clock sense, IO4 Data sense, IO6 Clock transistor drive, IO7 Data transistor drive. IO5 is reserved by stock SPI/3WIRE and must remain unconnected to the keypad. This confirms wiring intent; transistor polarity, pull-ups, actual static levels and waveforms still need measurement. No transmitter output has yet been enabled. Scope connection confirmation is required before measuring with the Rigol.
+
+
+### Static transistor test: crossed drive/sense association — 2026-09-14
+
+User asked to proceed without the requested scope connection. Scope was not used. First attempted commands in HiZ were rejected and had no effect ([attempt log](reference-data/buspirate/static-transistor-check-2026-09-14.json)). Entered DIO via the mode menu, disabled internal pull-ups, set IO6/IO7 low, and enabled BP buffer supply at 3.3 V with 50 mA current limit. [Executed DIO test log](reference-data/buspirate/static-transistor-dio-check-2026-09-14.json).
+
+| Drive state | IO1 sense voltage | IO4 sense voltage |
+|---|---|---|
+| IO6 low, IO7 low: both transistors released | 2.4 V | 2.6 V |
+| IO7 high, IO6 low | 0.0 V | 2.6 V |
+| IO6 high, IO7 low | 2.4 V | 0.0 V |
+| Both returned low | 2.4 V | 2.6 V |
+
+These are rounded BP ADC readings at the divider sense nodes, not direct collector voltages or logic-threshold/rise-time measurements. Both channels show inversion and release, but the measured association is **IO7→IO1 and IO6→IO4**, opposite the declared IO6 Clock→IO1 / IO7 Data→IO4 mapping. This could be swapped drive connections or swapped sense labels; determine the actual keypad terminal identities before changing wiring. If IO1 is physically Clock and IO4 physically Data, swap only IO6/IO7 drive leads to obtain the intended stock-mode mapping.
+
+BP output-high pins read approximately 2.6 V under base load; the buffer rail read 3.2–3.3 V. The supply-off sense values before the test were approximately 2.0/2.1 V versus 2.4/2.6 V when powered, indicating power-dependent loading worth checking before finalizing the receive interface. Do not extrapolate full bus levels from an unverified divider ratio.
+
+After the test both drive pins were set low, buffer supply disabled, and mode returned to HiZ. No 24-bit frames or clock waveform were sent. Firmware waveform/phase and keypad output control remain unverified; the next step is resolving the drive/sense mapping.
+
+
+### Static transistor repeat: corrected mapping confirmed — 2026-09-14
+
+After the user adjusted wiring and requested another check, repeated the DIO test at 3.3 V / 50 mA with internal pull-ups disabled. [Full command/ADC log](reference-data/buspirate/static-transistor-dio-check-02-2026-09-14.json).
+
+| Drive state | IO1 Clock sense | IO4 Data sense |
+|---|---|---|
+| IO6 low, IO7 low (released) | 2.4 V | 2.6 V |
+| IO6 high, IO7 low | 0.0 V | 2.6 V |
+| IO6 low, IO7 high | 2.4 V | 0.0 V |
+| Both returned low | 2.4 V | 2.6 V |
+
+**The intended mapping now checks out:** IO6 drives the channel sensed at IO1 (Clock); IO7 drives the channel sensed at IO4 (Data). Both transistors independently pull low and release. This resolves the crossed drive/sense association from the prior test, subject to the user-provided keypad terminal identities. Voltages are rounded ADC measurements at divider outputs, not direct collector measurements. No scope, 24-bit frame, or timed clock waveform was used. At completion both outputs were set low, BP supply disabled, and mode returned to HiZ. Dynamic timing, receive sampling and LED control remain to be verified.
+
+
+### Scope confirmation of transistor static levels — 2026-09-14
+
+User connected the scope and explicitly identified **CH1 Data, CH2 Clock**. Scope configuration read back 10x probe factors and DC coupling; configured both channels to 5 V/div, offset -7 V. Physical probe-switch factors were not independently inspected. Tested DIO with BP buffers at 3.3 V / 50 mA, pull-ups disabled. [Measurement results](reference-data/buspirate/scope-static-transistors-2026-09-14.json).
+
+| Output state | CH1 Data VAVG | CH2 Clock VAVG |
+|---|---:|---:|
+| Both released | 13.09 V | Initial built-in measurement invalid; not used |
+| IO6 asserted: Clock low | 13.09 V | 0.30 V |
+| IO7 asserted: Data low; Clock released | 0.10 V | 12.20 V |
+
+The valid measurements confirm the corrected mapping and approximate static collector levels. Wide vertical scale limits low-level accuracy; these are not saturation-voltage specifications. The initial waveform means with BP supply off were approximately 13.08 V Data and 12.17 V Clock, consistent with the subsequent released levels. Flat-trace small-Vpp warnings indicate noise/quantisation, not a meaningful signal frequency. The invalid first Clock VAVG is retained in the evidence, not interpreted as a voltage.
+
+Both lines were released, BP supply disabled and mode returned to HiZ after the test. No frame transmission, edge timing or sampling-phase validation was performed in this static check.
+
+
+### First scoped SPI transmission and simultaneous readback — 2026-09-14
+
+With user-confirmed panel signal disconnection and CH1 Data / CH2 Clock, entered stock SPI interactively: requested **2 kHz, 8-bit MSB-first, CPOL 0, CPHA 1 (trailing), active-low CS**. Enabled BP buffer supply at 3.3 V / 50 mA; internal pull-ups off. IO6 Clock drive, IO7 Data drive, IO4 Data sense, IO5 CS unconnected to keypad. The setup transcript briefly did not return a prompt; Ctrl-C followed by `i` confirmed active SPI with these settings before power was enabled. No firmware was flashed. Stock mode setup may save its SPI settings file.
+
+Sent one full-duplex terminal transaction **`{ 0x00 0x38 0x40 }`**. The intended physical wire frame after NPN inversion was `FF C7 BF`, one previously observed armed-display phase. BP reported **`TX: 0x00(0xFF) 0x38(0xC7) 0x40(0xBF)`**: readback matched the intended physical frame through the separate divider input. [Terminal transaction](reference-data/buspirate/spi-frame-01-2026-09-14.json).
+
+The scope was single-triggered on physical Clock falling at 6 V, 2 ms/div, offset 10 ms, both channels DC/10x and 2 V/div. [Raw paired scope data](reference-data/buspirate/spi-frame-01-scope-2026-09-14.json) and [analysis](reference-data/buspirate/spi-frame-01-analysis-2026-09-14.json):
+
+- 24 falling and 24 rising Clock edges, idle high.
+- Physical-rising-edge Data samples taken 40 microseconds later decode **FF C7 BF**.
+- Screen resolution 20 microseconds; individual within-byte intervals quantize to 0.48/0.52 ms. The first-to-last rising edge within each byte spans 3.48 ms for seven periods, approximately 0.497 ms per bit / 2.01 kHz. This supports the requested approximately 2 kHz rate, not a precision frequency measurement.
+- **Byte-boundary rising-edge intervals are 1.04 ms** (edges 8→9 and 16→17), longer than the approximately 0.50 ms normal interval. The last rising edge is at 12.78 ms relative to the first falling-edge trigger. Therefore stock terminal full-duplex SPI does not reproduce the original uninterrupted 24-pulse burst exactly.
+- The final transmit byte 40 ends in a zero bit, leaving the Data transistor released. This does not validate release after arbitrary frames ending in a one drive bit.
+
+This advances SPI from source-only support to **measured frame generation plus simultaneous wire readback** at approximately 2 kHz through the transistor interface. It does not yet confirm LED response, keypad-driven key replies, continuous 32 ms scheduling, or tolerance of the byte-boundary gaps. A custom/buffered sender may still be needed to remove these gaps and guarantee Data release for every frame. No repeat loop was run; the test frame's armed-display association is not a claim that the disconnected original panel was armed by this transmission.
+
+At completion disabled BP supply and returned to HiZ ([cleanup log](reference-data/buspirate/spi-frame-01-cleanup-2026-09-14.json)). Scope retains the captured frame. The physical connection and transmitter timing are now partly verified; full keypad emulation remains under test.
+
+
+### First transmission: user-confirmed display outcome
+
+The user reported the following states around the first scoped SPI test. These are retrospective visual observations, not synchronized LED samples.
+
+| LED | Keypad first powered | After transmission test |
+|---|---|---|
+| MAINS | N | N |
+| ARMED | N | N |
+| S1 | N | N |
+| S2 | N | N |
+| 1 | Y | N |
+| 2 | N | N |
+| 3 | Y | N |
+| 4 | N | N |
+| 5 | N | N |
+| 6 | Y | N |
+| 7 | N | N |
+| 8 | N | N |
+
+The [scoped transaction](reference-data/buspirate/spi-frame-01-2026-09-14.json) generated and read back `FF C7 BF`. The display changed from zones 1/3/6 lit to **all LEDs off**. That is the first user-confirmed display change associated with our transmission test, but it does not establish individual LED control or fully explain causation because only a before/after observation is available and the BP supply was disabled afterward.
+
+The same byte pattern occurred under the original panel with MAINS F, ARMED Y, S1 Y and all zones N. Our isolated test did **not** reproduce ARMED Y or S1 Y. MAINS F also cannot be inferred from sending one static phase once. Do not promote B3 40 to transmitter-verified S1/ARMED control based on this test. Candidate explanations requiring tests include the measured inter-byte gaps, lack of continuous frames, keypad initialization/latching or timing expectations, and incomplete field interpretation. None is established by this outcome.
+
+Zone 6 Y was seen at power-up, but without a corresponding controlled bus frame; its proposed steady-Y bit recipe remains unverified. This startup display is not a new encoded status reference. Next useful experiment is repeatable controlled transmission with verified continuous framing and an immediate LED report before stopping the sender, then isolate one zone bit while keeping other transmitted fields fixed.
+
+
+### Python transmit harness
+
+Added [keypad_tx.py](scripts/keypad_tx.py) and its [usage guide](keypad-tx.md) for finite SPI frame experiments: offline plans by default, explicit send, phase sequences, host scheduling/readback logs, mismatch/overrun abort, and attempted power-off/HiZ cleanup. It rejects frames that retain Data low by default and preserves key-response slots as released. The known stock SPI byte gaps remain. Offline tests passed; a live end-to-end harness run has not yet been performed. This does not supersede the earlier measured single-frame test or promote LED control to verified.
+
+
+### Live harness: device batch and confirmed joint LED response
+
+The first [host-scheduled run](captures/keypad/tx-armed-phases-01.json) stopped after one correctly read-back `FF C7 BF` frame: terminal round-trip duration was 47 ms, exceeding the requested 32 ms. Cleanup succeeded. This establishes that waiting for the terminal response per frame cannot sustain the target cadence in this test.
+
+Added `--device-gap-ms` to execute a bounded batch as one terminal syntax program. Firmware executes `D:n` delays locally before printing results. This avoids a USB round trip between frames, but retains the stock SPI inter-byte gaps. Batches are capped at eight frames; responses are checked after the whole batch, so a mismatch cannot abort frames already executed within that batch.
+
+Ran [eight-frame device batch](captures/keypad/tx-armed-phases-device-01.json): C7 twice, E7 twice, C7 twice, E7 twice, all with wire B1 FF / B3 BF, using 19 ms device-side delays between transactions. All eight readbacks matched; no run or cleanup errors. [Scope traces](reference-data/buspirate/spi-device-batch-scope-2026-09-14.json) and [timing analysis](reference-data/buspirate/spi-device-batch-analysis-2026-09-14.json) show first-rising-edge frame intervals of **32.6, 32.4, 32.6 ms** at 100 microsecond sample resolution. Three complete visible bursts each have 24 pulses; the fourth is cut off by the screen window and has 23 visible rising edges. The scope window covers part of the batch, while all eight full-duplex responses are logged. The chosen delay gives approximately 32.5 ms recurrence, not an exact 32 ms guarantee.
+
+The user reported:
+
+| LED | Before batch | After batch |
+|---|---|---|
+| MAINS | N | N |
+| ARMED | N | Y |
+| S1 | N | Y |
+| S2 | N | N |
+| Zones 1, 3, 6 | Y | N |
+| Zones 2, 4, 5, 7, 8 | N | N |
+
+**This is a transmitter-demonstrated joint display outcome:** ARMED/S1 steady, MAINS/S2 and all zones off. It strengthens the feasibility of panel emulation through the transistor adapter. It does not yet isolate individual LED recipes or independent S1 versus ARMED control. In particular, the user corrected the MAINS report to **N**, whereas the original panel's sustained C7/E7 pattern was associated with MAINS **F**. The short eight-frame run and retrospective observation do not validate flash timing or show which individual frame caused each LED state. Do not relabel this outcome as MAINS F.
+
+The prior single-frame all-off outcome is preserved; this batch produced a different result. Timing, repetition and display-update semantics still require controlled tests. Both transistor drive slots and sense paths are operational for these transactions, but key presses and arbitrary post-frame Data release are untested. Final state: BP supply disabled, HiZ confirmed; scope retains the batch capture.
+
+
+### Correction to eight-frame batch LED report
+
+The user corrected the final observation to **MAINS N, ARMED Y, S1 Y, S2 N, all zones 1–8 N**. This supersedes the earlier MAINS Y report. No synchronized timing establishes a separate MAINS transition, so none is inferred. The demonstrated joint result is ARMED/S1 steady with all other LEDs off; MAINS illumination/flashing remains unverified for this sender.
+
+
+### Zone-walk harness preset
+
+Added `--zone-walk`: request zones 1–8 Y individually, one second each, holding the ARMED/S1 reference fields fixed. Eight-frame refresh burst per stage, then hold, with final all-zone-off baseline restore. [Usage and exact frames](keypad-tx.md#zone-walk-1-through-8-one-second-each). Zone-1 held-low behaviour is an explicit preset limitation. Offline tests cover frames, dwell and restore; no live zone walk performed yet.
+
+
+### First live zone walk — 2026-09-14
+
+Ran [tx-zone-walk-01.json](captures/keypad/tx-zone-walk-01.json): eight zone stages in order, each requesting one zone Y with an eight-frame refresh burst, followed by an eight-frame all-zone-off reference restore. All **72 status readbacks matched**. No run or cleanup errors; BP returned to HiZ with its buffer supply off. No fresh scope acquisition was made during this run.
+
+Measured host dwell range: 1.000000–1.015000 seconds per zone. These are host scheduling measurements, not visible LED dwell measurements. User visual confirmation of which LEDs lit is pending; matched wire readback alone does not validate the LED mappings.
+
+
+### Zone-walk repeat 02
+
+Repeated the same zones 1–8 sequence at one second per stage after a five-second countdown. [Run evidence](captures/keypad/tx-zone-walk-02.json): all 72 status readbacks matched, including the baseline restore; no run or cleanup errors. Final state HiZ, BP buffer supply off. User visual LED report pending.
+
+
+### Zone walk 02: visual sequence confirmed, MAINS side effect
+
+User confirmed **the zones 1–8 sequence was OK**, and reported MAINS **N during zones 2 and 7, Y during all other stages**. This observation is attached to [repeat 02](captures/keypad/tx-zone-walk-02.json); repeat 01 remains without a separate visual confirmation. Other indicators were not freshly reported for each stage.
+
+| Selected zone (sequence confirmed) | Wire frame | Normalized status | Reported MAINS |
+|---|---|---|---|
+| 1 | `FF C7 BE` | `3841` | Y |
+| 2 | `FF C7 BD` | `3842` | N |
+| 3 | `FF C7 BB` | `3844` | Y |
+| 4 | `FF C7 B7` | `3848` | Y |
+| 5 | `FF C7 AF` | `3850` | Y |
+| 6 | `FF C7 9F` | `3860` | Y |
+| 7 | `FF C6 BF` | `3940` | N |
+| 8 | `FF C5 BF` | `3A40` | Y |
+
+**Steady zone selection is now demonstrated through our transmitter for all eight zones in this sequence**, including zone 6 Y, which previously lacked a controlled reference. This does not validate arbitrary simultaneous combinations, flashing commands, or independence from other LEDs. B2 `08` remained clear for the whole walk, including zone 1; zone-1 selection therefore does not require toggling that companion bit in this tested background. It still may represent another panel condition, and its meaning is not established.
+
+Both candidate MAINS bits B2 `20` and B2 `10` were zero in every transmitted walk frame. Nevertheless, the user observed MAINS changes. Thus treating B2 `20` alone as a complete direct MAINS control is not justified. The original-panel MAINS flash correlation remains recorded, but the transmitter result exposes additional behaviour to resolve.
+
+Zone 2 changes B3 `02`; zone 7 changes B2 `01`. There is no shared changed bit between these two frames that alone explains MAINS N. Their occurrence at different times in a fixed sequential walk also leaves time-dependent display behaviour, refresh/latching, or framing effects confounded with payload. Do not assign either zone bit a MAINS function from this observation.
+
+Next controlled distinction: revisit the same payloads in a different order and hold each longer, recording whether MAINS remains fixed or changes within the dwell. That separates a repeatable payload association from a time-dependent state. No extra transmission was performed in response to this visual report.
+
+
+### Repeated zone order 2 → 5 → 7
+
+At user request, ran 2,5,7 three times at one second per stage, preserving other transmitted fields and the same eight-frame burst/hold method. [Run evidence](captures/keypad/tx-zones257-repeat-01.json): 80 matching status readbacks (nine stages plus restore), no run/cleanup errors, final HiZ and BP supply off. No new scope capture. User MAINS/zone observations pending; no payload/timing conclusion yet. Harness now accepts `--zones 2 5 7 --zone-repeats 3`.
+
+
+### Repeated 2/5/7 result: flickering, no stable MAINS association
+
+The user described the [2→5→7 repeat](captures/keypad/tx-zones257-repeat-01.json) as “pretty flickery” and said MAINS went on and off a few times. They did not confirm fixed MAINS N on 2/7 and Y on 5. No stable per-zone MAINS mapping can be inferred from this run.
+
+Each one-second stage currently sends only eight frames (roughly a quarter-second burst), then waits through the remainder of the dwell. These long refresh gaps differ substantially from the original panel's continuously recurring frames. Interrupted refresh is a plausible cause of flickering, but no controlled continuous-refresh comparison has established that cause. Stock SPI inter-byte gaps also remain. Matched readback verifies transmitted bits, not correct display update timing.
+
+Before assigning more MAINS semantics, test sustained device-side refresh for the whole dwell with measured frame intervals, then change the zone payload while maintaining that refresh. This observation is recorded as qualitative flicker, not a new flash-command mapping. No further hardware run was performed for this report.
+
+
+### Buffered refresh replaces burst-and-hold
+
+User reported the display was clearing and requested a buffer that keeps sending the current state. Replaced live zone-walk scheduling with a two-command look-ahead queue: up to two compact frames per command, 19 ms local delay after each frame, continuous queue replenishment and no deliberate host dwell sleep. The firmware's RX FIFO is 128 bytes; compact decimal commands keep both outstanding payloads below that capacity. Long verbose batch strings must not be pipelined into that small FIFO.
+
+[First buffered attempt](captures/keypad/tx-zones257-buffered-01.json) sent correct bytes but stopped because its decimal response format was not supported by the original hex-only parser. The queued response was drained and cleanup succeeded. Updated the parser with a regression test.
+
+[Successful buffered repeat](captures/keypad/tx-zones257-buffered-02.json) ran zones 2,5,7 with 31 frames each and eight restore frames: **101 matching status readbacks**, no run or cleanup errors, final HiZ and BP supply off. Host batch-completion gaps ranged 46–94 ms for one/two-frame commands. Stage first/last completion times were 0.125–1.360 s, 1.438–2.657 s and 2.750–3.953 s. This is approximately 1.3 seconds per nominal one-second stage, not exact one-second timing. Terminal processing overhead remains.
+
+The Rigol timebase/trigger and follow-up state calls returned USB I/O errors. **No scoped buffered timing or visual flicker improvement was verified.** Queueing removes the deliberate three-quarter-second silence but does not prove faithful continuous 32 ms frame spacing, eliminate stock SPI byte gaps or validate MAINS semantics. The user observation of clearing is recorded; refresh interruption as its cause remains a hypothesis pending comparison. [Current harness guide](keypad-tx.md).
+
+
+### Buffered 2/5/7 repeat 03
+
+Repeated 2→5→7 three times using queued refresh, 31 frames per stage and eight restore frames. [Run evidence](captures/keypad/tx-zones257-buffered-03.json): all 287 status readbacks matched, nine stages completed, no run or cleanup errors. Final HiZ and BP supply off. No new scope capture; user assessment of flicker/clearing pending.
+
+### ESP32 continuous refresh — 2026-09-15
+
+Buffered BP repeat 03 was subsequently judged worse by the user. The standalone firmware/keypad_bench/keypad_bench.ino was compiled using Arduino-ESP32 3.3.11 and flashed on COM10 with hash verification. GPIO25/26 drive Clock/Data transistor bases; GPIO32/33 sense Clock/Data through dividers.
+
+The hardware timer schedules 500 us bits and 32 ms frames, with display changes at frame boundaries. These are programmed timings; no fresh scope measurement was made. Running walk 2 5 7 produced 111 frames at the first check, with zero status mismatches and zero low Clock samples. Wire frames: zone 2 FF C7 BD, zone 5 FF C7 AF, zone 7 FF C6 BF.
+
+User confirmed a steady sequence, no flickering, and MAINS staying on. This is a hardware-verified visual improvement over BP refresh. It does not isolate the exact BP timing defect or prove independent MAINS control.
+
+A subsequent full LED sweep uses baseline FF C7 FF, zones 1–8 individually, joint ARMED/S1 FF C7 BF, S2 candidate FF 87 FF, and MAINS candidate FF E7 FF, with baseline intervals between status stages. See captures/keypad/esp32-full-led-sweep-01.json for serial evidence. Visual results of this full sweep remain pending; candidate controls must not be treated as verified.
+
+### ESP32 status LED controls visually confirmed — full sweep 02
+
+Evidence: captures/keypad/esp32-full-led-sweep-02.json. Continuous refresh remained active; final counters showed 5789 cumulative frames, zero status mismatches and zero low Clock samples.
+
+User reported the status stages in order: S1 + ARMED, then S2 + ARMED, then MAINS off.
+
+| Physical wire frame | Change from FF C7 FF | User-confirmed outcome |
+| --- | --- | --- |
+| FF C7 BF | Clear B3 mask 40 | S1 + ARMED illuminate |
+| FF 87 FF | Clear B2 mask 40 | S2 + ARMED illuminate |
+| FF E7 FF | Set B2 mask 20 | MAINS turns off |
+
+These results demonstrate steady paired activation under ESP32 continuous refresh. They supersede treating S2 activation as an unverified candidate for this setup. ARMED appears to accompany either S1 or S2 activation; an OR relationship is a hypothesis, not yet an exhaustive truth table. Independent ARMED control, simultaneous S1/S2 activation and status flashing remain unverified. MAINS Y was previously confirmed during continuous FF C7 BD / FF C7 AF / FF C6 BF refresh; this sweep demonstrates its off control by setting B2 mask 20. No new scope capture was taken.
+
+The user reported the three status stages only; do not infer new zone-by-zone visual confirmation from this report.
+
+### All-LED synthetic flashing visually confirmed
+
+After uploading the flashall command and leaving it running independently on the ESP32, the user confirmed the result looked good. This confirms the combined all-LED flashing display using FF 84 80 / FF E7 FF at 500 ms per phase with continuous refresh. The first post-start check showed 71 frames, zero status mismatches and zero low Clock samples. Flashing was left running.
+
+This verifies software-generated flashing of the combined display; it does not establish a native keypad flash command or independent ARMED control.

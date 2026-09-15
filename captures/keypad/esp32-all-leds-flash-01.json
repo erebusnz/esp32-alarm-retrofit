@@ -1,0 +1,126 @@
+[
+  {
+    "utc": "2026-09-14T20:40:55.0626812Z",
+    "command": "frame 84 80",
+    "phase": 0,
+    "serial": "RUN frames=8146 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\nRUN frames=8146 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\nRUN frames=8146 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FF8480\n"
+  },
+  {
+    "utc": "2026-09-14T20:40:55.5784062Z",
+    "command": "frame E7 FF",
+    "phase": 1,
+    "serial": "RUN frames=8164 status_mismatches=0 clock_low_at_sample=0 last_tx=FF8480 last_rx=FF8480 key=00 pending=FFE7FF\n"
+  },
+  {
+    "utc": "2026-09-14T20:40:56.0853558Z",
+    "command": "frame 84 80",
+    "phase": 2,
+    "serial": "RUN frames=8179 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FF8480\n"
+  },
+  {
+    "utc": "2026-09-14T20:40:56.5873133Z",
+    "command": "frame E7 FF",
+    "phase": 3,
+    "serial": "RUN frames=8195 status_mismatches=0 clock_low_at_sample=0 last_tx=FF8480 last_rx=FF8480 key=00 pending=FFE7FF\n"
+  },
+  {
+    "utc": "2026-09-14T20:40:57.1024194Z",
+    "command": "frame 84 80",
+    "phase": 4,
+    "serial": "RUN frames=8211 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FF8480\n"
+  },
+  {
+    "utc": "2026-09-14T20:40:57.6032715Z",
+    "command": "frame E7 FF",
+    "phase": 5,
+    "serial": "RUN frames=8227 status_mismatches=0 clock_low_at_sample=0 last_tx=FF8480 last_rx=FF8480 key=00 pending=FFE7FF\n"
+  },
+  {
+    "utc": "2026-09-14T20:40:58.1038789Z",
+    "command": "frame 84 80",
+    "phase": 6,
+    "serial": "RUN frames=8243 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FF8480\n"
+  },
+  {
+    "utc": "2026-09-14T20:40:58.6106577Z",
+    "command": "frame E7 FF",
+    "phase": 7,
+    "serial": "RUN frames=8258 status_mismatches=0 clock_low_at_sample=0 last_tx=FF8480 last_rx=FF8480 key=00 pending=FFE7FF\n"
+  },
+  {
+    "utc": "2026-09-14T20:40:59.1206632Z",
+    "command": "frame 84 80",
+    "phase": 8,
+    "serial": "RUN frames=8274 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FF8480\n"
+  },
+  {
+    "utc": "2026-09-14T20:40:59.6211388Z",
+    "command": "frame E7 FF",
+    "phase": 9,
+    "serial": "RUN frames=8290 status_mismatches=0 clock_low_at_sample=0 last_tx=FF8480 last_rx=FF8480 key=00 pending=FFE7FF\n"
+  },
+  {
+    "utc": "2026-09-14T20:41:00.1260282Z",
+    "command": "frame 84 80",
+    "phase": 10,
+    "serial": "RUN frames=8306 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FF8480\n"
+  },
+  {
+    "utc": "2026-09-14T20:41:00.6361563Z",
+    "command": "frame E7 FF",
+    "phase": 11,
+    "serial": "RUN frames=8322 status_mismatches=0 clock_low_at_sample=0 last_tx=FF8480 last_rx=FF8480 key=00 pending=FFE7FF\n"
+  },
+  {
+    "utc": "2026-09-14T20:41:01.1362535Z",
+    "command": "frame 84 80",
+    "phase": 12,
+    "serial": "RUN frames=8338 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FF8480\n"
+  },
+  {
+    "utc": "2026-09-14T20:41:01.6422025Z",
+    "command": "frame E7 FF",
+    "phase": 13,
+    "serial": "RUN frames=8353 status_mismatches=0 clock_low_at_sample=0 last_tx=FF8480 last_rx=FF8480 key=00 pending=FFE7FF\n"
+  },
+  {
+    "utc": "2026-09-14T20:41:02.1523080Z",
+    "command": "frame 84 80",
+    "phase": 14,
+    "serial": "RUN frames=8369 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FF8480\n"
+  },
+  {
+    "utc": "2026-09-14T20:41:02.6523610Z",
+    "command": "frame E7 FF",
+    "phase": 15,
+    "serial": "RUN frames=8385 status_mismatches=0 clock_low_at_sample=0 last_tx=FF8480 last_rx=FF8480 key=00 pending=FFE7FF\n"
+  },
+  {
+    "utc": "2026-09-14T20:41:03.1538246Z",
+    "command": "frame 84 80",
+    "phase": 16,
+    "serial": "RUN frames=8401 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FF8480\n"
+  },
+  {
+    "utc": "2026-09-14T20:41:03.6691188Z",
+    "command": "frame E7 FF",
+    "phase": 17,
+    "serial": "RUN frames=8416 status_mismatches=0 clock_low_at_sample=0 last_tx=FF8480 last_rx=FF8480 key=00 pending=FFE7FF\n"
+  },
+  {
+    "utc": "2026-09-14T20:41:04.1722628Z",
+    "command": "frame 84 80",
+    "phase": 18,
+    "serial": "RUN frames=8432 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FF8480\n"
+  },
+  {
+    "utc": "2026-09-14T20:41:04.6770115Z",
+    "command": "frame E7 FF",
+    "phase": 19,
+    "serial": "RUN frames=8448 status_mismatches=0 clock_low_at_sample=0 last_tx=FF8480 last_rx=FF8480 key=00 pending=FFE7FF\n"
+  },
+  {
+    "serial": "RUN frames=8464 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FFC7FF\nRUN frames=8464 status_mismatches=0 clock_low_at_sample=0 last_tx=FFE7FF last_rx=FFE7FF key=00 pending=FFC7FF\n",
+    "phase": "restore baseline"
+  }
+]

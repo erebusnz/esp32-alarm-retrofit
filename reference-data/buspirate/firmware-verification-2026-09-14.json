@@ -1,0 +1,60 @@
+{
+  "firmware_commit": "93aefde393d138e79e31de6bb1971be6dc6cc8ca",
+  "live_device": {
+    "model": "Bus Pirate 5 REV10",
+    "firmware": "main @ 93aefde (Apr 7 2026 11:23:36)",
+    "serial": "2C35145F68A863E4",
+    "active_mode": "HiZ",
+    "active_binmode": "BPIO2 flatbuffer interface",
+    "available_modes": "HiZ 1WIRE UART HDUART I2C SPI 2WIRE 3WIRE DIO LED INFRARED JTAG"
+  },
+  "actions": "COM8 terminal identification/help only; selected ASCII at startup prompt. No output mode or waveform enabled. COM9 not opened.",
+  "sources": [
+    {
+      "path": "src/pirate.h",
+      "url": "https://github.com/DangerousPrototypes/BusPirate5-firmware/blob/93aefde393d138e79e31de6bb1971be6dc6cc8ca/src/pirate.h",
+      "sha256": "e5c348a4e5c0cd1d7411594b6dddc910501e30ac3d56f3149f54a41184ed4d33"
+    },
+    {
+      "path": "src/mode/hwspi.c",
+      "url": "https://github.com/DangerousPrototypes/BusPirate5-firmware/blob/93aefde393d138e79e31de6bb1971be6dc6cc8ca/src/mode/hwspi.c",
+      "sha256": "bb0036fab36badd6c37f436b9e9dd2de09ca0a90eddc054004c7b245b7af7c82"
+    },
+    {
+      "path": "src/pirate/hwspi.c",
+      "url": "https://github.com/DangerousPrototypes/BusPirate5-firmware/blob/93aefde393d138e79e31de6bb1971be6dc6cc8ca/src/pirate/hwspi.c",
+      "sha256": "129e6bf95df96574eda81e8f4fe50218a4a59bcc20c388a54f6341258b908eba"
+    },
+    {
+      "path": "src/mode/hw3wire.c",
+      "url": "https://github.com/DangerousPrototypes/BusPirate5-firmware/blob/93aefde393d138e79e31de6bb1971be6dc6cc8ca/src/mode/hw3wire.c",
+      "sha256": "cf9fb9e78793ebabb1ae5326c6b59f79c04e9d2bec9fc1af542a963940291e75"
+    },
+    {
+      "path": "src/pirate/hw3wire.pio",
+      "url": "https://github.com/DangerousPrototypes/BusPirate5-firmware/blob/93aefde393d138e79e31de6bb1971be6dc6cc8ca/src/pirate/hw3wire.pio",
+      "sha256": "060505cdb0ddebc93d139c619e73c399fac72d2022bcff6ae0a7b1d6fab4c27c"
+    },
+    {
+      "path": "src/pirate/hw3wire_pio.c",
+      "url": "https://github.com/DangerousPrototypes/BusPirate5-firmware/blob/93aefde393d138e79e31de6bb1971be6dc6cc8ca/src/pirate/hw3wire_pio.c",
+      "sha256": "4da96e4b423645119cc3dd7dc55129742e4219077fb18ef3647c17e2a71c8dcf"
+    },
+    {
+      "path": "src/binmode/bpio_3wire.c",
+      "url": "https://github.com/DangerousPrototypes/BusPirate5-firmware/blob/93aefde393d138e79e31de6bb1971be6dc6cc8ca/src/binmode/bpio_3wire.c",
+      "sha256": "f3c0f61b1c38f22878c4f582458874ae83e9e06903e9a17df27227c24f9980d5"
+    },
+    {
+      "path": "src/binmode/bpio_spi.c",
+      "url": "https://github.com/DangerousPrototypes/BusPirate5-firmware/blob/93aefde393d138e79e31de6bb1971be6dc6cc8ca/src/binmode/bpio_spi.c",
+      "sha256": "729eb4cd951712cee88626b7da9bb7016aee228c9524e29f68ebd3da363101e3"
+    },
+    {
+      "path": "src/pirate/hw2wire.pio",
+      "url": "https://github.com/DangerousPrototypes/BusPirate5-firmware/blob/93aefde393d138e79e31de6bb1971be6dc6cc8ca/src/pirate/hw2wire.pio",
+      "sha256": "0c4657df19ea1d453068491f78c0edc31c1a1151bd662f9d040aa41d0bec4809"
+    }
+  ],
+  "physical_validation": "Pending confirmation that IO4/5/6/7 are disconnected, then user-connected scope or loopback. No transmission validated."
+}

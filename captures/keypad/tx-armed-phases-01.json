@@ -1,0 +1,116 @@
+{
+  "started_utc": "2026-09-14T11:06:21.941868+00:00",
+  "plan": {
+    "frames": [
+      {
+        "wire": "FF C7 BF",
+        "drive": "00 38 40",
+        "command": "{ 0x00 0x38 0x40 }",
+        "data_held_low_between_frames": false
+      },
+      {
+        "wire": "FF E7 BF",
+        "drive": "00 18 40",
+        "command": "{ 0x00 0x18 0x40 }",
+        "data_held_low_between_frames": false
+      }
+    ],
+    "count": 32,
+    "period_ms_requested": 32.0,
+    "phase_frames": 2,
+    "mapping": {
+      "IO1": "Clock sense",
+      "IO4": "Data sense",
+      "IO6": "Clock NPN drive",
+      "IO7": "Data NPN drive",
+      "IO5": "unconnected CS"
+    },
+    "limitations": [
+      "Stock SPI inter-byte gaps remain",
+      "Host timestamps are not wire timestamps; cadence is best effort",
+      "No automatic LED interpretation or scope control",
+      "Key-response ownership assumption remains under test"
+    ]
+  },
+  "events": [
+    {
+      "index": 0,
+      "wire_requested": "FF C7 BF",
+      "host_start_s": 0.0,
+      "host_lateness_ms": 0.0,
+      "wire_rx": "FF C7 BF",
+      "status_matches": true,
+      "key_command": 0,
+      "host_duration_ms": 46.999999991385266
+    }
+  ],
+  "terminal": [
+    {
+      "command": "\u0003",
+      "response": "\n^C\r\nHiZ> \u0003\rHiZ> \r\n\r\nHiZ> \u0003"
+    },
+    {
+      "command": "i",
+      "response": "\rHiZ> i\r\rHiZ> i\r\n\r\nThis device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions:\r\n(1) this device may not cause harmful interference, and \r\n(2) this device must accept any interference received, including interference that may cause undesired operation.\r\n\r\nBus Pirate 5 REV10\r\nhttps://BusPirate.com/\r\nFirmware main branch @ 93aefde (Apr  7 2026 11:23:36)\r\nRP2040 with 264KB RAM, 128Mbit FLASH\r\nS/N: 2C35145F68A863E4\r\nStorage:   0.10GB (FAT16 File System)\r\n\r\nConfiguration file: Loaded\r\nActive binmode: BPIO2 flatbuffer interface\r\nAvailable modes: HiZ 1WIRE UART HDUART I2C SPI 2WIRE 3WIRE DIO LED INFRARED JTAG\r\nActive mode: HiZ\r\n\r\nDisplay format: Auto\r\n\r\nHiZ> \u0003"
+    },
+    {
+      "command": "m",
+      "response": "\rHiZ> m HiZ\r\rHiZ> m\r\n\r\nMode selection\r\n 1. HiZ\r\n 2. 1WIRE\r\n 3. UART\r\n 4. HDUART\r\n 5. I2C\r\n 6. SPI\r\n 7. 2WIRE\r\n 8. 3WIRE\r\n 9. DIO\r\n 10. LED\r\n 11. INFRARED\r\n 12. JTAG\r\n\r\nx to exit > \u0003"
+    },
+    {
+      "command": "6",
+      "response": "6\n\r\nMode: SPI\r\n\r\nUse previous settings?\r\n SPI speed: 2 kHz\r\n Data bits: 8 \r\n Clock polarity: Idle LOW \r\n Clock phase: TRAILING edge \r\n Chip select: Active LOW (/CS) \r\n\r\ny/n, x to exit (Y) > \u0003"
+    },
+    {
+      "command": "n",
+      "response": "n\n\r\nSPI speed\r\n 1 to 62500kHz\r\nx to exit (100) > \u0003"
+    },
+    {
+      "command": "2",
+      "response": "2\n\r\nData bits\r\n 4 to 8 bits\r\nx to exit (8) > \u0003"
+    },
+    {
+      "command": "8",
+      "response": "8\n\r\nClock polarity\r\n 1. Idle LOW*\r\n 2. Idle HIGH\r\nx to exit (1) > \u0003"
+    },
+    {
+      "command": "1",
+      "response": "1\n\r\nClock phase\r\n 1. LEADING edge*\r\n 2. TRAILING edge\r\nx to exit (1) > \u0003"
+    },
+    {
+      "command": "2",
+      "response": "2\n\r\nChip select\r\n 1. Active HIGH (CS)\r\n 2. Active LOW (/CS)*\r\nx to exit (2) > \u0003"
+    },
+    {
+      "command": "2",
+      "response": "2\n\r\n\r\nActual speed: 2kHz\r\nSPI> \u0003"
+    },
+    {
+      "command": "i",
+      "response": "\rSPI> i\r\rSPI> i\r\n\r\nThis device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions:\r\n(1) this device may not cause harmful interference, and \r\n(2) this device must accept any interference received, including interference that may cause undesired operation.\r\n\r\nBus Pirate 5 REV10\r\nhttps://BusPirate.com/\r\nFirmware main branch @ 93aefde (Apr  7 2026 11:23:36)\r\nRP2040 with 264KB RAM, 128Mbit FLASH\r\nS/N: 2C35145F68A863E4\r\nStorage:   0.10GB (FAT16 File System)\r\n\r\nConfiguration file: Loaded\r\nActive binmode: BPIO2 flatbuffer interface\r\nAvailable modes: HiZ 1WIRE UART HDUART I2C SPI 2WIRE 3WIRE DIO LED INFRARED JTAG\r\nActive mode: SPI\r\n SPI speed: 2 kHz\r\n Data bits: 8 \r\n Clock polarity: Idle LOW \r\n Clock phase: TRAILING edge \r\n Chip select: Active LOW (/CS) \r\n\r\nDisplay format: Auto\r\nData format: 8 bits, MSB bitorder\r\nPull-up resistors: OFF\r\nPower supply: OFF\r\nFrequency generators: OFF\r\n\r\n1.Vout\t2.IO0\t3.IO1\t4.IO2\t5.IO3\t6.IO4\t7.IO5\t8.IO6\t9.IO7\t10.GND\t\r\nOFF\t-\t-\t-\t-\tMISO\tCS\tCLK\tMOSI\tGND\t\r\n0.9V\t0.0V\t2.0V\t0.0V\t0.0V\t2.1V\t0.9V\t0.0V\t0.0V\tGND\r\n\r\nSPI> \u0003"
+    },
+    {
+      "command": "W 3.3 50",
+      "response": "\rSPI> W [volts]\r\rSPI> W  [volts]\r\rSPI> W 3\r\rSPI> W 3.\r\rSPI> W 3.3\r\rSPI> W 3.3  [mA]\r\rSPI> W 3.3 5\r\rSPI> W 3.3 50\r\rSPI> W 3.3 50\r\n\r\n3.30V requested, closest value: 3.30V\r\n50.0mA requested, closest value: 50.0mA\r\nUndervoltage limit: 2.96V (10%)\r\n\r\nPower supply:  Enabled\r\nVreg output: 3.3V, Vref/Vout pin: 3.3V, Current: 1.9mA\r\n\r\nSPI> \u0003"
+    },
+    {
+      "command": "{ 0x00 0x38 0x40 }",
+      "response": "\rSPI> {\r\rSPI> { \r\rSPI> { 0\r\rSPI> { 0x\r\rSPI> { 0x0\r\rSPI> { 0x00\r\rSPI> { 0x00 \r\rSPI> { 0x00 0\r\rSPI> { 0x00 0x\r\rSPI> { 0x00 0x3\r\rSPI> { 0x00 0x38\r\rSPI> { 0x00 0x38 \r\rSPI> { 0x00 0x38 0\r\rSPI> { 0x00 0x38 0x\r\rSPI> { 0x00 0x38 0x4\r\rSPI> { 0x00 0x38 0x40\r\rSPI> { 0x00 0x38 0x40 \r\rSPI> { 0x00 0x38 0x40 }\r\rSPI> { 0x00 0x38 0x40 }\r\n\r\n\r\nCS Enabled\r\nTX: 0x00(0xFF) 0x38(0xC7) 0x40(0xBF) \r\nCS Disabled\r\nSPI> \u0003"
+    },
+    {
+      "command": "w",
+      "response": "\rSPI> w\r\rSPI> w\r\n\r\nPower supply: Disabled\r\n\r\nSPI> \u0003"
+    },
+    {
+      "command": "m",
+      "response": "\rSPI> m HiZ\r\rSPI> m\r\n\r\nMode selection\r\n 1. HiZ\r\n 2. 1WIRE\r\n 3. UART\r\n 4. HDUART\r\n 5. I2C\r\n 6. SPI\r\n 7. 2WIRE\r\n 8. 3WIRE\r\n 9. DIO\r\n 10. LED\r\n 11. INFRARED\r\n 12. JTAG\r\n\r\nx to exit > \u0003"
+    },
+    {
+      "command": "1",
+      "response": "1\n\r\nMode: HiZ\r\nHiZ> \u0003"
+    }
+  ],
+  "cleanup_errors": [],
+  "error": "RuntimeError: Frame transaction exceeded requested period; no catch-up frames sent",
+  "finished_utc": "2026-09-14T11:06:28.389121+00:00"
+}

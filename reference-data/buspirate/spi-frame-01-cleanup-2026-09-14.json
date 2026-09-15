@@ -1,0 +1,14 @@
+[
+  {
+    "command": "w",
+    "response": "\rSPI> w\r\rSPI> w\r\n\r\nPower supply: Disabled\r\n\r\nSPI> \u0003"
+  },
+  {
+    "command": "m",
+    "response": "\rSPI> m HiZ\r\rSPI> m\r\n\r\nMode selection\r\n 1. HiZ\r\n 2. 1WIRE\r\n 3. UART\r\n 4. HDUART\r\n 5. I2C\r\n 6. SPI\r\n 7. 2WIRE\r\n 8. 3WIRE\r\n 9. DIO\r\n 10. LED\r\n 11. INFRARED\r\n 12. JTAG\r\n\r\nx to exit > \u0003"
+  },
+  {
+    "command": "1",
+    "response": "1\n\r\nMode: HiZ\r\nHiZ> \u0003"
+  }
+]

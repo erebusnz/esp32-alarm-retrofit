@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "utc": "2026-09-15T00:49:54.103119+00:00",
+      "command": "status",
+      "host_elapsed": 0.15700000000651926,
+      "serial": "STOP frames=0 status_mismatches=0 clock_low_at_sample=0 last_tx=000000 last_rx=000000 key=7F pending=FFC7BF\n"
+    },
+    {
+      "utc": "2026-09-15T00:49:54.259860+00:00",
+      "command": "frame C7 FF",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "STOP frames=0 status_mismatches=0 clock_low_at_sample=0 last_tx=000000 last_rx=000000 key=7F pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:49:54.410713+00:00",
+      "command": "start",
+      "host_elapsed": 0.13999999999941792,
+      "serial": "RUN frames=0 status_mismatches=0 clock_low_at_sample=0 last_tx=000000 last_rx=000000 key=7F pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:49:54.561782+00:00",
+      "command": "status",
+      "host_elapsed": 0.15699999999196734,
+      "serial": "RUN frames=5 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:49:57.813456+00:00",
+      "command": "frame 47 7F",
+      "host_elapsed": 0.25,
+      "serial": "RUN frames=103 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FF477F\n"
+    },
+    {
+      "utc": "2026-09-15T00:49:57.964120+00:00",
+      "command": "status",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=111 status_mismatches=0 clock_low_at_sample=0 last_tx=FF477F last_rx=FF477F key=00 pending=FF477F\n"
+    },
+    {
+      "utc": "2026-09-15T00:49:58.165797+00:00",
+      "command": "frame C7 FF",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=117 status_mismatches=0 clock_low_at_sample=0 last_tx=FF477F last_rx=FF477F key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:49:58.316753+00:00",
+      "command": "status",
+      "host_elapsed": 0.1409999999887077,
+      "serial": "RUN frames=122 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:50:00.621356+00:00",
+      "command": "frame 47 FF",
+      "host_elapsed": 0.3120000000053551,
+      "serial": "RUN frames=189 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FF47FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:50:00.772025+00:00",
+      "command": "status",
+      "host_elapsed": 0.14100000000325963,
+      "serial": "RUN frames=199 status_mismatches=0 clock_low_at_sample=0 last_tx=FF47FF last_rx=FF47FF key=00 pending=FF47FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:50:00.973139+00:00",
+      "command": "frame C7 FF",
+      "host_elapsed": 0.14100000000325963,
+      "serial": "RUN frames=205 status_mismatches=0 clock_low_at_sample=0 last_tx=FF47FF last_rx=FF47FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:50:01.124385+00:00",
+      "command": "status",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=210 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:50:03.376195+00:00",
+      "command": "frame C7 7F",
+      "host_elapsed": 0.25,
+      "serial": "RUN frames=277 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC77F\n"
+    },
+    {
+      "utc": "2026-09-15T00:50:03.526970+00:00",
+      "command": "status",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=285 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC77F last_rx=FFC77F key=00 pending=FFC77F\n"
+    },
+    {
+      "utc": "2026-09-15T00:50:03.728014+00:00",
+      "command": "frame C7 FF",
+      "host_elapsed": 0.15700000000651926,
+      "serial": "RUN frames=291 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC77F last_rx=FFC77F key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:50:03.878808+00:00",
+      "command": "status",
+      "host_elapsed": 0.13999999999941792,
+      "serial": "RUN frames=296 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:50:06.030029+00:00",
+      "command": "frame C7 FF",
+      "host_elapsed": 0.15600000000267755,
+      "serial": "RUN frames=363 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    },
+    {
+      "utc": "2026-09-15T00:50:06.180954+00:00",
+      "command": "status",
+      "host_elapsed": 0.15699999999196734,
+      "serial": "RUN frames=368 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7FF last_rx=FFC7FF key=00 pending=FFC7FF\n"
+    }
+  ],
+  "observation": "Sound response pending user report; durations are host timings."
+}

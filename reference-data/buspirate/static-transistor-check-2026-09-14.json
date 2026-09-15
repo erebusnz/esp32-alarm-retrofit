@@ -1,0 +1,65 @@
+{
+  "method": "BP ADC via existing sense dividers; scope not used",
+  "records": [
+    {
+      "command": "p",
+      "response": "\rHiZ> p\r\rHiZ> p\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    },
+    {
+      "command": "a 6",
+      "response": "\rHiZ> a <pin>\r\rHiZ> a  <pin>\r\rHiZ> a 6\r\rHiZ> a 6\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    },
+    {
+      "command": "a 7",
+      "response": "\rHiZ> a <pin>\r\rHiZ> a  <pin>\r\rHiZ> a 7\r\rHiZ> a 7\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    },
+    {
+      "command": "W 3.3 50",
+      "response": "\rHiZ> W [volts]\r\rHiZ> W  [volts]\r\rHiZ> W 3\r\rHiZ> W 3.\r\rHiZ> W 3.3\r\rHiZ> W 3.3  [mA]\r\rHiZ> W 3.3 5\r\rHiZ> W 3.3 50\r\rHiZ> W 3.3 50\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    },
+    {
+      "command": "v",
+      "response": "\rHiZ> v [pin]\r\rHiZ> v\r\n\r\n1.Vout\t2.IO0\t3.IO1\t4.IO2\t5.IO3\t6.IO4\t7.IO5\t8.IO6\t9.IO7\t10.GND\t\r\nOFF\t-\t-\t-\t-\t-\t-\t-\t-\tGND\t\r\n0.9V\t0.0V\t2.0V\t0.0V\t0.0V\t2.1V\t0.0V\t0.0V\t0.0V\tGND\r\n\r\nHiZ> \u0003"
+    },
+    {
+      "command": "A 7",
+      "response": "\rHiZ> A <pin>\r\rHiZ> A  <pin>\r\rHiZ> A 7\r\rHiZ> A 7\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    },
+    {
+      "command": "v",
+      "response": "\rHiZ> v [pin]\r\rHiZ> v\r\n\r\n1.Vout\t2.IO0\t3.IO1\t4.IO2\t5.IO3\t6.IO4\t7.IO5\t8.IO6\t9.IO7\t10.GND\t\r\nOFF\t-\t-\t-\t-\t-\t-\t-\t-\tGND\t\r\n0.9V\t0.0V\t2.0V\t0.0V\t0.0V\t2.1V\t0.0V\t0.0V\t0.0V\tGND\r\n\r\nHiZ> \u0003"
+    },
+    {
+      "command": "a 7",
+      "response": "\rHiZ> a <pin>\r\rHiZ> a  <pin>\r\rHiZ> a 7\r\rHiZ> a 7\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    },
+    {
+      "command": "A 6",
+      "response": "\rHiZ> A <pin>\r\rHiZ> A  <pin>\r\rHiZ> A 6\r\rHiZ> A 6\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    },
+    {
+      "command": "v",
+      "response": "\rHiZ> v [pin]\r\rHiZ> v\r\n\r\n1.Vout\t2.IO0\t3.IO1\t4.IO2\t5.IO3\t6.IO4\t7.IO5\t8.IO6\t9.IO7\t10.GND\t\r\nOFF\t-\t-\t-\t-\t-\t-\t-\t-\tGND\t\r\n0.9V\t0.0V\t2.0V\t0.0V\t0.0V\t2.1V\t0.0V\t0.0V\t0.0V\tGND\r\n\r\nHiZ> \u0003"
+    },
+    {
+      "command": "a 6",
+      "response": "\rHiZ> a <pin>\r\rHiZ> a  <pin>\r\rHiZ> a 6\r\rHiZ> a 6\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    },
+    {
+      "command": "v",
+      "response": "\rHiZ> v [pin]\r\rHiZ> v\r\n\r\n1.Vout\t2.IO0\t3.IO1\t4.IO2\t5.IO3\t6.IO4\t7.IO5\t8.IO6\t9.IO7\t10.GND\t\r\nOFF\t-\t-\t-\t-\t-\t-\t-\t-\tGND\t\r\n0.9V\t0.0V\t2.0V\t0.0V\t0.0V\t2.1V\t0.0V\t0.0V\t0.0V\tGND\r\n\r\nHiZ> \u0003"
+    },
+    {
+      "command": "a 6",
+      "response": "\rHiZ> a <pin>\r\rHiZ> a  <pin>\r\rHiZ> a 6\r\rHiZ> a 6\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    },
+    {
+      "command": "a 7",
+      "response": "\rHiZ> a <pin>\r\rHiZ> a  <pin>\r\rHiZ> a 7\r\rHiZ> a 7\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    },
+    {
+      "command": "w",
+      "response": "\rHiZ> w\r\rHiZ> w\r\n\r\nCommand has no effect in HiZ mode, press 'm' to choose a mode\r\n\u0007HiZ> \u0003"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "method": "BP ADC via sense dividers; repeat after user wiring adjustment; no scope",
+  "records": [
+    {
+      "command": "m",
+      "response": "\rHiZ> m HiZ\r\rHiZ> m\r\n\r\nMode selection\r\n 1. HiZ\r\n 2. 1WIRE\r\n 3. UART\r\n 4. HDUART\r\n 5. I2C\r\n 6. SPI\r\n 7. 2WIRE\r\n 8. 3WIRE\r\n 9. DIO\r\n 10. LED\r\n 11. INFRARED\r\n 12. JTAG\r\n\r\nx to exit > \u0003"
+    },
+    {
+      "command": "9",
+      "response": "9\n\r\nMode: DIO\r\nDIO> \u0003"
+    },
+    {
+      "command": "p",
+      "response": "\rDIO> p\r\rDIO> p\r\n\r\nPull-up resistors: Disabled\r\nDIO> \u0003"
+    },
+    {
+      "command": "a 6",
+      "response": "\rDIO> a <pin>\r\rDIO> a  <pin>\r\rDIO> a 6\r\rDIO> a 6\r\n\r\nIO6 set to OUTPUT: 0\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "a 7",
+      "response": "\rDIO> a <pin>\r\rDIO> a  <pin>\r\rDIO> a 7\r\rDIO> a 7\r\n\r\nIO7 set to OUTPUT: 0\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "W 3.3 50",
+      "response": "\rDIO> W [volts]\r\rDIO> W  [volts]\r\rDIO> W 3\r\rDIO> W 3.\r\rDIO> W 3.3\r\rDIO> W 3.3  [mA]\r\rDIO> W 3.3 5\r\rDIO> W 3.3 50\r\rDIO> W 3.3 50\r\n\r\n3.30V requested, closest value: 3.30V\r\n50.0mA requested, closest value: 50.0mA\r\nUndervoltage limit: 2.96V (10%)\r\n\r\nPower supply:  Enabled\r\nVreg output: 3.3V, Vref/Vout pin: 3.3V, Current: 1.9mA\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "v",
+      "response": "\rDIO> v [pin]\r\rDIO> v\r\n\r\n1.Vout\t2.IO0\t3.IO1\t4.IO2\t5.IO3\t6.IO4\t7.IO5\t8.IO6\t9.IO7\t10.GND\t\r\n001.7mA\t-\t-\t-\t-\t-\t-\tAUXL\tAUXL\tGND\t\r\n3.3V\t0.0V\t2.4V\t0.0V\t0.0V\t2.6V\t0.0V\t0.0V\t0.0V\tGND\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "A 6",
+      "response": "\rDIO> A <pin>\r\rDIO> A  <pin>\r\rDIO> A 6\r\rDIO> A 6\r\n\r\nIO6 set to OUTPUT: 1\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "v",
+      "response": "\rDIO> v [pin]\r\rDIO> v\r\n\r\n1.Vout\t2.IO0\t3.IO1\t4.IO2\t5.IO3\t6.IO4\t7.IO5\t8.IO6\t9.IO7\t10.GND\t\r\n001.4mA\t-\t-\t-\t-\t-\t-\tAUXH\tAUXL\tGND\t\r\n3.3V\t0.0V\t0.0V\t0.0V\t0.0V\t2.6V\t0.0V\t2.6V\t0.0V\tGND\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "a 6",
+      "response": "\rDIO> a <pin>\r\rDIO> a  <pin>\r\rDIO> a 6\r\rDIO> a 6\r\n\r\nIO6 set to OUTPUT: 0\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "A 7",
+      "response": "\rDIO> A <pin>\r\rDIO> A  <pin>\r\rDIO> A 7\r\rDIO> A 7\r\n\r\nIO7 set to OUTPUT: 1\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "v",
+      "response": "\rDIO> v [pin]\r\rDIO> v\r\n\r\n1.Vout\t2.IO0\t3.IO1\t4.IO2\t5.IO3\t6.IO4\t7.IO5\t8.IO6\t9.IO7\t10.GND\t\r\n001.4mA\t-\t-\t-\t-\t-\t-\tAUXL\tAUXH\tGND\t\r\n3.3V\t0.0V\t2.4V\t0.0V\t0.0V\t0.0V\t0.0V\t0.0V\t2.6V\tGND\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "a 7",
+      "response": "\rDIO> a <pin>\r\rDIO> a  <pin>\r\rDIO> a 7\r\rDIO> a 7\r\n\r\nIO7 set to OUTPUT: 0\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "v",
+      "response": "\rDIO> v [pin]\r\rDIO> v\r\n\r\n1.Vout\t2.IO0\t3.IO1\t4.IO2\t5.IO3\t6.IO4\t7.IO5\t8.IO6\t9.IO7\t10.GND\t\r\n001.4mA\t-\t-\t-\t-\t-\t-\tAUXL\tAUXL\tGND\t\r\n3.3V\t0.0V\t2.4V\t0.0V\t0.0V\t2.6V\t0.0V\t0.0V\t0.0V\tGND\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "a 6",
+      "response": "\rDIO> a <pin>\r\rDIO> a  <pin>\r\rDIO> a 6\r\rDIO> a 6\r\n\r\nIO6 set to OUTPUT: 0\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "a 7",
+      "response": "\rDIO> a <pin>\r\rDIO> a  <pin>\r\rDIO> a 7\r\rDIO> a 7\r\n\r\nIO7 set to OUTPUT: 0\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "w",
+      "response": "\rDIO> w\r\rDIO> w\r\n\r\nPower supply: Disabled\r\n\r\nDIO> \u0003"
+    },
+    {
+      "command": "m",
+      "response": "\rDIO> m HiZ\r\rDIO> m\r\n\r\nMode selection\r\n 1. HiZ\r\n 2. 1WIRE\r\n 3. UART\r\n 4. HDUART\r\n 5. I2C\r\n 6. SPI\r\n 7. 2WIRE\r\n 8. 3WIRE\r\n 9. DIO\r\n 10. LED\r\n 11. INFRARED\r\n 12. JTAG\r\n\r\nx to exit > \u0003"
+    },
+    {
+      "command": "1",
+      "response": "1\n\r\nMode: HiZ\r\nHiZ> \u0003"
+    }
+  ],
+  "conclusion": "Corrected mapping confirmed by rounded ADC sense measurements: IO6 pulls IO1 low; IO7 pulls IO4 low; both release independently. Final state HiZ, BP supply disabled. No waveform/frame verification."
+}
