@@ -6,7 +6,8 @@ This is the consolidated byte/bit reference for the unmarked Micron keypad under
 
 | Location | Contents |
 |---|---|
-| [keypad.md](keypad.md) | Chronological experiment log, user-reported LEDs, wiring, actions, qualifications |
+| [keypad.md](keypad.md) | Current firmware/hardware integration summary, including later ESP32 validation |
+| [keypad-scratchpad.md](keypad-scratchpad.md) | Original chronological experiment log, user-reported LEDs, wiring, actions, qualifications |
 | [captures/keypad](captures/keypad) | Raw `.bin` samples and matching `.json` metadata, decoded frames and counts |
 | [reference-data/micron](reference-data/micron) | Synthetic controlled-change cases and capture interpretations through the external model |
 | [micron-reference.md](micron-reference.md) | Python helper usage, provenance, source-versus-bench differences |
