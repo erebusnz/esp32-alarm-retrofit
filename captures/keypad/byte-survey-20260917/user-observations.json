@@ -1,0 +1,19 @@
+{
+  "timing_limit": "Reports arrived during these blocks; exact byte and physical observation timestamp were not recorded independently.",
+  "observations": [
+    {"block": "B2 00..0F, B3 FF", "S2": "on"},
+    {"frame": "FF 2F FF", "ARMED": "on", "MAINS": "off", "held_for_confirmation": true},
+    {"frame": "FF 4F FF", "MAINS": "on", "ARMED": "off", "held_for_confirmation": true},
+    {"block": "B2 60..6F, B3 FF", "S2": "off"},
+    {"block": "B2 90..9F, B3 FF", "S2": "on"},
+    {"block": "B2 D0..DF, B3 FF", "S2": "off"},
+    {"block": "B2 C7, B3 00..0F", "BEEP": "on", "S1": "on"},
+    {"block": "B2 C7, B3 40..4F", "S1": "off", "BEEP": "on"},
+    {"block": "B2 C7, B3 80..8F", "BEEP": "off"},
+    {"block": "B2 C7, B3 B0..BF", "S1": "on"},
+    {"frame": "FF C7 C9", "zone4": "off", "held_for_confirmation": true},
+    {"sequence": "B3 49/4B then C8..CB", "BEEP": "on then off", "exact_timestamp_unknown": true},
+    {"sequence": "interaction tests", "reports": ["S1 and S2 on", "wait sorry I was slow typing", "S2 only", "S1 and S2"], "exact_frame_unknown": true},
+    {"frame": "FF A7 BF", "S1": "on", "S2": "on", "ARMED": "on", "MAINS": "off", "held_for_confirmation": true}
+  ]
+}

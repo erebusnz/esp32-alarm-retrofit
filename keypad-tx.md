@@ -1,5 +1,56 @@
 # Bus Pirate keypad transmit harness
 
+## ESP32 named output commands
+
+The [ESP32 bench firmware](firmware/keypad_bench/keypad_bench.ino) accepts these
+commands over its 115200-baud serial connection. Each starts continuous refresh:
+
+| Command | Behavior |
+|---|---|
+| `mains Y` / `mains N` / `mains F` | MAINS on / off / software flashing |
+| `s1 Y` / `s1 N` / `s1 F` | S1 on / off / software flashing; also contributes to ARMED |
+| `s2 Y` / `s2 N` / `s2 F` | Independent S2 on / off / software flashing; also contributes to ARMED |
+| `armed Y` or `led ARMED/S1 Y` | Legacy aliases for S1 only; also accept N/F |
+| `beep` | Request a 100 ms beep |
+| `beep 250` | Request a timed beep of 32–10000 ms |
+| `beep Y` / `beep N` / `beep F` | Continuous / off / software pulsing |
+| `led MAINS Y`, `led S1 F`, `led S2 N`, `led BEEP N` | Named targets also work with `led` |
+
+Output names and Y/N/F states are case-insensitive. The physical active-low
+masks are MAINS `0x2000`, S1 `0x0040`, S2 `0x4000`, and BEEP `0x0080`.
+ARMED is the physical OR of S1 and S2, not an independent output or alarm
+arming operation. Set both `s1 N` and `s2 N` to extinguish ARMED. A steady-on
+S1 or S2 keeps ARMED lit even while the other flashes. `armed` and `armed/s1`
+retain their original S1-only semantics for compatibility. All eleven directly
+controlled LEDs (zones 1–8, MAINS, S1, S2) now have Y/N/F commands; ARMED is derived.
+
+Zone selection, walking, and button feedback preserve named indicator settings
+and their flashing. `keys`, `frame`, and `flashall` still set their own display
+presets. F toggles every 500 ms on the shared software flash phase. A timed beep
+temporarily overlays the existing BEEP setting and restores it afterward; another
+timed beep restarts its duration, and `beep N` cancels it immediately. Key clicks
+do not shorten an active timed beep. Timed requests take effect at 32 ms frame
+boundaries, so audible durations are approximate. `stop` cancels a timed beep,
+disables button feedback, and releases the bus; reset boots stopped. The
+keypad latches outputs without refresh: `stop` does not physically clear LEDs
+or silence a latched beep. Send `beep N` while refreshing to silence it.
+
+These commands use the recorded continuous-refresh hardware mappings. The
+S1/S2 named-command upload and validation are recorded below; timed-beep
+duration accuracy has not been measured in this check.
+
+2026-09-17 audit: added the missing independent `s2` / `led S2` Y/N/F target
+using physical mask `0x4000`. S1 and the legacy `armed` aliases remain `0x0040`.
+The source builds successfully for `esp32:esp32:esp32` with Arduino-ESP32
+3.3.11 (282008 bytes flash, 22348 bytes static RAM); existing frame-engine and
+key-reader compile-time checks pass. Uploaded to COM10 with esptool hash
+verification. Live checks verified `s2 Y/N/F`, case-insensitive `led S2 y`,
+and independent S1 control: S2 toggles ARMED with S1 off, while S1 on keeps
+ARMED lit during S2 flashing. Serial sampling confirmed both flash phases;
+the observer reported ARMED changing during the S2-only flash window.
+No bus errors occurred after reboot. Restored FF C7 BF with S2 off and S1 on.
+Evidence: [named-command checks](captures/keypad/s2-firmware-20260917).
+
 [scripts/keypad_tx.py](scripts/keypad_tx.py) drives the existing transistor adapter through stock SPI, records simultaneous Data readback, and restores HiZ with the BP buffer supply off afterward. It is a finite experiment harness, not yet a permanent panel controller.
 
 ## Current connections

@@ -1,5 +1,15 @@
 # Micron command bytes and observed states
 
+**2026-09-17 measured update:** The [raw-byte survey](raw-byte-survey.md) tested
+all 256 values in each output-byte position using COM10 and a separate
+`xiao_observer.check_leds(panel="main_panel")` observation for every case.
+It supersedes the historical uncertainty below for static LED control:
+B2 `01/02/20/40` control zone 7/zone 8/MAINS/S2; B3 `01..20` control zones
+1..6, `40` controls S1, and `80` controls the beeper. Controls are active-low.
+ARMED lights when S1 **or** S2 is selected. S1/S2 and sound include user
+observations; the ten tagged LEDs have complete optical coverage after repeats.
+See the survey for all results, evidence, calibration corrections, and limits.
+
 This is the consolidated byte/bit reference for the unmarked Micron keypad under investigation. Updated through disarming after the zone-3 short alarm on 2026-09-14. **Measured associations are distinguished from external-source predictions and unresolved hypotheses.** A status bit describes observed display behaviour; it does not by itself identify an electrical zone condition, tamper, alarm memory, or bus transmitter.
 
 ## Where the evidence is saved

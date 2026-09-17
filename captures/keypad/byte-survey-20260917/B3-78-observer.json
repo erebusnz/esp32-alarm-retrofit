@@ -1,0 +1,190 @@
+{
+  "panel": "main_panel",
+  "profile_version": 183,
+  "status": "ok",
+  "transport": "usb",
+  "started_utc": "2026-09-17T09:43:57.336438+00:00",
+  "leds": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": false,
+    "5": false,
+    "6": false,
+    "7": false,
+    "8": false,
+    "MAINS": true,
+    "ARMED": false
+  },
+  "reasons": {},
+  "frames": [
+    {
+      "kind": 2,
+      "sequence": 1938,
+      "captured_ms": 4375917,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:43:57.735430+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.36965104937553406,
+        "shift_y": -0.42121854424476624,
+        "phase_response": 0.7040875205894311,
+        "background_correlation": 0.9898978824676098
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 1939,
+      "captured_ms": 4376097,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:43:57.915962+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.36144572496414185,
+        "shift_y": -0.42018812894821167,
+        "phase_response": 0.6969507656494777,
+        "background_correlation": 0.9898744327225384
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 1940,
+      "captured_ms": 4376277,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:43:58.095942+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.3519320487976074,
+        "shift_y": -0.4078262746334076,
+        "phase_response": 0.703710569764177,
+        "background_correlation": 0.9900265006698603
+      }
+    }
+  ],
+  "measurements": {
+    "1": {
+      "color": "brightness",
+      "score": 0.9921568627450981,
+      "total_pixels": 204,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.803921568627451,
+        "on": 0.9921568627450981,
+        "required_gap": 0.07843137254901977,
+        "gap": 0.18823529411764706
+      }
+    },
+    "2": {
+      "color": "brightness",
+      "score": 0.996078431372549,
+      "total_pixels": 182,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8862745098039215,
+        "on": 0.996078431372549,
+        "required_gap": 0.031372549019608176,
+        "gap": 0.1098039215686275
+      }
+    },
+    "3": {
+      "color": "brightness",
+      "score": 0.9921568627450981,
+      "total_pixels": 196,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.9019607843137255,
+        "on": 0.996078431372549,
+        "required_gap": 0.03137254901960773,
+        "gap": 0.09411764705882353
+      }
+    },
+    "4": {
+      "color": "brightness",
+      "score": 0.7647058823529411,
+      "total_pixels": 180,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8933333333333334,
+        "on": 0.9921568627450981,
+        "required_gap": 0.02,
+        "gap": 0.09882352941176464
+      }
+    },
+    "5": {
+      "color": "brightness",
+      "score": 0.5545098039215687,
+      "total_pixels": 168,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8784313725490196,
+        "on": 0.9921568627450981,
+        "required_gap": 0.0219607843137255,
+        "gap": 0.11372549019607847
+      }
+    },
+    "6": {
+      "color": "brightness",
+      "score": 0.4470588235294118,
+      "total_pixels": 168,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8588235294117647,
+        "on": 0.9921568627450981,
+        "required_gap": 0.02,
+        "gap": 0.13333333333333341
+      }
+    },
+    "7": {
+      "color": "brightness",
+      "score": 0.4227450980392157,
+      "total_pixels": 180,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8423529411764706,
+        "on": 0.996078431372549,
+        "required_gap": 0.028235294117647136,
+        "gap": 0.1537254901960784
+      }
+    },
+    "8": {
+      "color": "brightness",
+      "score": 0.4,
+      "total_pixels": 180,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.6745098039215687,
+        "on": 0.9921568627450981,
+        "required_gap": 0.02,
+        "gap": 0.3176470588235294
+      }
+    },
+    "MAINS": {
+      "color": "brightness",
+      "score": 0.9921568627450981,
+      "total_pixels": 143,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.7843137254901961,
+        "on": 0.996078431372549,
+        "required_gap": 0.03137254901960773,
+        "gap": 0.21176470588235297
+      }
+    },
+    "ARMED": {
+      "color": "brightness",
+      "score": 0.7333333333333333,
+      "total_pixels": 208,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.7294117647058823,
+        "on": 0.9882352941176471,
+        "required_gap": 0.02,
+        "gap": 0.2588235294117648
+      }
+    }
+  },
+  "finished_utc": "2026-09-17T09:43:58.182852+00:00"
+}

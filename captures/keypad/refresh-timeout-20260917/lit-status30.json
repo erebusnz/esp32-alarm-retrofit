@@ -1,0 +1,16 @@
+{
+  "command": "status",
+  "sent_utc": "2026-09-17T10:11:33.992100+00:00",
+  "received_utc": "2026-09-17T10:11:34.000932+00:00",
+  "reply": "STOP frames=131824 status_mismatches=6763 clock_low_at_sample=162312 last_tx=FF8480 last_rx=FF8480 key=00 pending=FF8480\n",
+  "status": {
+    "state": "STOP",
+    "frames": 131824,
+    "mismatches": 6763,
+    "clock_low": 162312,
+    "tx": "FF8480",
+    "rx": "FF8480",
+    "pending": "FF8480"
+  },
+  "ok": true
+}

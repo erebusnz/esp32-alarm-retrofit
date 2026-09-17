@@ -1,0 +1,38 @@
+{
+  "utc": "2026-09-17T09:31:38.791717+00:00",
+  "wire": "FFB6FF",
+  "transcript": [
+    {
+      "command": "status",
+      "reply": "RUN frames=58051 status_mismatches=6763 clock_low_at_sample=162312 last_tx=FFB5FF last_rx=FFB5FF key=00 pending=FFB5FF\n"
+    },
+    {
+      "command": "frame B6 FF",
+      "reply": "RUN frames=58057 status_mismatches=6763 clock_low_at_sample=162312 last_tx=FFB5FF last_rx=FFB5FF key=00 pending=FFB6FF\n"
+    },
+    {
+      "command": "status",
+      "reply": "RUN frames=58073 status_mismatches=6763 clock_low_at_sample=162312 last_tx=FFB6FF last_rx=FFB6FF key=00 pending=FFB6FF\n"
+    }
+  ],
+  "before": {
+    "state": "RUN",
+    "frames": 58051,
+    "mismatches": 6763,
+    "clock_low": 162312,
+    "tx": "FFB5FF",
+    "rx": "FFB5FF",
+    "pending": "FFB5FF"
+  },
+  "after": {
+    "state": "RUN",
+    "frames": 58073,
+    "mismatches": 6763,
+    "clock_low": 162312,
+    "tx": "FFB6FF",
+    "rx": "FFB6FF",
+    "pending": "FFB6FF"
+  },
+  "ok": true,
+  "finished_utc": "2026-09-17T09:31:39.731739+00:00"
+}

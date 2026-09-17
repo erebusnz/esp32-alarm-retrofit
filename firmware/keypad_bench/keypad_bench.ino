@@ -18,6 +18,8 @@ constexpr uint32_t DRIVE_MASK = CLOCK_MASK | DATA_MASK;
 constexpr uint16_t ZONE_MASK[8] = {0x0001, 0x0002, 0x0004, 0x0008,
                                  0x0010, 0x0020, 0x0100, 0x0200};
 constexpr uint16_t ZONES_MASK = 0x033F;
+// ARMED is physically lit by S1 OR S2; it has no independent output bit.
+constexpr uint16_t MAINS_MASK = 0x2000, S1_MASK = 0x0040, S2_MASK = 0x4000, BEEP_MASK = 0x0080;
 
 FrameEngine engine;
 portMUX_TYPE engineMux = portMUX_INITIALIZER_UNLOCKED;
@@ -38,6 +40,7 @@ bool discardLine = false;
 KeyReader keyReader;
 bool readingKeys = false, keyBeep = false;
 uint32_t beepAt = 0, readFrame = 0;
+uint32_t beepDuration = 100;
 
 void ARDUINO_ISR_ATTR busTick() {
   portENTER_CRITICAL_ISR(&engineMux);
@@ -65,7 +68,7 @@ void ARDUINO_ISR_ATTR busTick() {
 void publishDisplay() {
   const bool flashPhase = ((millis() / 500) & 1u) != 0;
   uint16_t value = flashPhase ? requested ^ flashing : requested;
-  if (keyBeep) value &= ~0x0080u;
+  if (keyBeep) value &= ~BEEP_MASK;
   portENTER_CRITICAL(&engineMux);
   engine.publish(value);
   portEXIT_CRITICAL(&engineMux);
@@ -82,7 +85,7 @@ void setRunning(bool running) {
 void selectZone(unsigned zone) {
   requested |= ZONES_MASK;
   if (zone) requested &= ~ZONE_MASK[zone - 1];
-  flashing = 0;
+  flashing &= ~ZONES_MASK;
   publishDisplay();
 }
 
@@ -104,6 +107,12 @@ void help() {
   Serial.println("keys: button feedback mode; 0=10, *=11, #=12; 100 ms beep, LEDs hold last key.");
   Serial.println("start | stop | status | frame <B2hex> <B3hex> | zone <0..8>");
   Serial.println("led <1..8> <Y|N|F> | walk [zone list, e.g. 2 5 7] | hold | flashall");
+  Serial.println("mains <Y|N|F> | s1 <Y|N|F> | s2 <Y|N|F> (independent controls)");
+  Serial.println("ARMED is S1 OR S2; armed and armed/s1 are legacy aliases for s1 only.");
+  Serial.println("beep [32..10000 ms] (default 100) | beep <Y|N|F> (N cancels pulse)");
+  Serial.println("led also accepts mains, s1, s2, armed, armed/s1, beep; names are case-insensitive.");
+  Serial.println("To extinguish ARMED, set both s1 N and s2 N; either steady-on masks the other's flash.");
+  Serial.println("stop releases the bus but does not clear latched keypad LEDs or silence its beeper.");
   Serial.println("zone 0 requests all zones off; walk repeats at 1 s/zone; hold freezes selection, refresh continues.");
   Serial.println("F is experimental software toggling at 500 ms half-period, not a verified keypad flash command.");
 }
@@ -117,6 +126,31 @@ bool number(const char *s, unsigned maxValue, unsigned &out, int base = 10) {
   return true;
 }
 
+bool outputMask(const char *name, uint16_t &mask) {
+  unsigned zone;
+  if (number(name, 8, zone) && zone) mask = ZONE_MASK[zone - 1];
+  else if (!strcasecmp(name, "mains")) mask = MAINS_MASK;
+  else if (!strcasecmp(name, "armed") || !strcasecmp(name, "s1") ||
+           !strcasecmp(name, "armed/s1")) mask = S1_MASK;
+  else if (!strcasecmp(name, "s2")) mask = S2_MASK;
+  else if (!strcasecmp(name, "beep")) mask = BEEP_MASK;
+  else return false;
+  return true;
+}
+
+bool outputState(const char *state) {
+  return strlen(state) == 1 && strchr("YNFynf", state[0]);
+}
+
+void setOutput(uint16_t mask, char state) {
+  if (mask & ZONES_MASK) walking = false;
+  if (mask == BEEP_MASK) keyBeep = false;
+  flashing &= ~mask;
+  if (toupper(state) == 'N') requested |= mask; else requested &= ~mask;
+  if (toupper(state) == 'F') flashing |= mask;
+  publishDisplay(); setRunning(true);
+}
+
 void execute(char *line) {
   char *tokens[11]; unsigned n = 0;
   char *save = nullptr;
@@ -126,8 +160,9 @@ void execute(char *line) {
   }
   if (!n) return;
   unsigned a, b;
+  uint16_t mask;
   if (!strcmp(tokens[0], "start") && n == 1) { setRunning(true); }
-  else if (!strcmp(tokens[0], "stop") && n == 1) { walking = false; readingKeys = false; keyBeep = false; setRunning(false); }
+  else if (!strcmp(tokens[0], "stop") && n == 1) { walking = false; readingKeys = false; keyBeep = false; publishDisplay(); setRunning(false); }
   else if (!strcmp(tokens[0], "keys") && n == 1) {
     walking = false; flashing = 0; keyBeep = false;
     readingKeys = true; keyReader = KeyReader{}; requested = 0xC7FF;
@@ -146,14 +181,14 @@ void execute(char *line) {
     walking = false; flashing = 0; requested = (a << 8) | b; publishDisplay();
   } else if (!strcmp(tokens[0], "zone") && n == 2 && number(tokens[1], 8, a)) {
     walking = false; selectZone(a); setRunning(true);
-  } else if (!strcmp(tokens[0], "led") && n == 3 && number(tokens[1], 8, a) && a &&
-             strlen(tokens[2]) == 1 && strchr("YNFynf", tokens[2][0])) {
-    walking = false; const uint16_t mask = ZONE_MASK[a - 1];
-    char state = toupper(tokens[2][0]);
-    flashing &= ~mask;
-    if (state == 'N') requested |= mask; else requested &= ~mask;
-    if (state == 'F') flashing |= mask;
-    publishDisplay(); setRunning(true);
+  } else if (!strcmp(tokens[0], "led") && n == 3 && outputMask(tokens[1], mask) && outputState(tokens[2])) {
+    setOutput(mask, tokens[2][0]);
+  } else if (n == 2 && outputMask(tokens[0], mask) && !(mask & ZONES_MASK) && outputState(tokens[1])) {
+    setOutput(mask, tokens[1][0]);
+  } else if (!strcasecmp(tokens[0], "beep") && (n == 1 ||
+             (n == 2 && number(tokens[1], 10000, a) && a >= 32))) {
+    beepDuration = n == 1 ? 100 : a;
+    keyBeep = true; beepAt = millis(); publishDisplay(); setRunning(true);
   } else if (!strcmp(tokens[0], "walk") && n <= 9) {
     uint8_t next[8]; unsigned count = n == 1 ? 8 : n - 1;
     for (unsigned i = 0; i < count; ++i) {
@@ -206,15 +241,17 @@ void loop() {
       readFrame = count;
       const uint8_t pressed = keyReader.update(rx >> 16, now);
       if (pressed) {
-        walking = false; flashing = 0;
-        requested = (requested | ZONES_MASK | 0x0080u) & ~KeyReader::zones(pressed);
-        keyBeep = true; beepAt = now; publishDisplay();
+        walking = false; flashing &= ~ZONES_MASK;
+        requested = (requested | ZONES_MASK) & ~KeyReader::zones(pressed);
+        // A key click must not shorten an explicitly requested longer pulse.
+        if (!keyBeep) { keyBeep = true; beepAt = now; beepDuration = 100; }
+        publishDisplay();
         const char label = pressed <= 9 ? '0' + pressed : pressed == 10 ? '0' : pressed == 11 ? '*' : '#';
         Serial.printf("KEY %c value=%u wire=%02X zones=%04X\n", label, pressed, unsigned(rx >> 16), KeyReader::zones(pressed));
       }
     }
   }
-  if (keyBeep && uint32_t(now - beepAt) >= 100) { keyBeep = false; publishDisplay(); }
+  if (keyBeep && uint32_t(now - beepAt) >= beepDuration) { keyBeep = false; publishDisplay(); }
   if (walking && uint32_t(now - walkAt) >= 1000) {
     const uint32_t steps = uint32_t(now - walkAt) / 1000;
     walkAt += steps * 1000;

@@ -1,0 +1,295 @@
+{
+  "panel": "main_panel",
+  "profile_version": 184,
+  "status": "ok",
+  "transport": "usb",
+  "started_utc": "2026-09-17T09:52:33.104824+00:00",
+  "leds": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": false,
+    "5": true,
+    "6": true,
+    "7": false,
+    "8": false,
+    "MAINS": true,
+    "ARMED": false
+  },
+  "reasons": {},
+  "frames": [
+    {
+      "kind": 2,
+      "sequence": 2381,
+      "captured_ms": 4891695,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:52:33.521820+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.44677305221557617,
+        "shift_y": -0.43444687128067017,
+        "phase_response": 0.5584994237621626,
+        "background_correlation": 0.986274498372105
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 2382,
+      "captured_ms": 4891875,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:52:33.699712+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.4469766914844513,
+        "shift_y": -0.41590964794158936,
+        "phase_response": 0.5468637715280056,
+        "background_correlation": 0.9862721226225403
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 2383,
+      "captured_ms": 4892055,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:52:33.882990+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.44193679094314575,
+        "shift_y": -0.42111432552337646,
+        "phase_response": 0.5548466407259305,
+        "background_correlation": 0.9863167696156149
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 2384,
+      "captured_ms": 4892199,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:52:34.026797+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.4655386507511139,
+        "shift_y": -0.4329247772693634,
+        "phase_response": 0.5535234884421031,
+        "background_correlation": 0.9860700230877788
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 2385,
+      "captured_ms": 4892451,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:52:34.277679+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.456081748008728,
+        "shift_y": -0.4335279166698456,
+        "phase_response": 0.551857684329152,
+        "background_correlation": 0.9860548965496884
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 2386,
+      "captured_ms": 4892955,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:52:34.783061+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.448212206363678,
+        "shift_y": -0.4332733154296875,
+        "phase_response": 0.5621304302414258,
+        "background_correlation": 0.9862616112939881
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 2387,
+      "captured_ms": 4893135,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:52:34.963893+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.4588296115398407,
+        "shift_y": -0.41753602027893066,
+        "phase_response": 0.5579948429266611,
+        "background_correlation": 0.9860491993963058
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 2388,
+      "captured_ms": 4893279,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:52:35.178984+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.4524477422237396,
+        "shift_y": -0.4346746802330017,
+        "phase_response": 0.5634845551103354,
+        "background_correlation": 0.9862648697337637
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 2389,
+      "captured_ms": 4893784,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:52:35.611329+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.4485323131084442,
+        "shift_y": -0.42866960167884827,
+        "phase_response": 0.5543133658791581,
+        "background_correlation": 0.9863295902819786
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 2390,
+      "captured_ms": 4893928,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:52:35.755405+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.45397594571113586,
+        "shift_y": -0.42196276783943176,
+        "phase_response": 0.5606365783015886,
+        "background_correlation": 0.986174996619429
+      }
+    }
+  ],
+  "measurements": {
+    "1": {
+      "color": "brightness",
+      "score": 0.9921568627450981,
+      "total_pixels": 204,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.803921568627451,
+        "on": 0.9921568627450981,
+        "required_gap": 0.07843137254901977,
+        "gap": 0.18823529411764706
+      }
+    },
+    "2": {
+      "color": "brightness",
+      "score": 0.996078431372549,
+      "total_pixels": 182,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8862745098039215,
+        "on": 0.996078431372549,
+        "required_gap": 0.031372549019608176,
+        "gap": 0.1098039215686275
+      }
+    },
+    "3": {
+      "color": "brightness",
+      "score": 0.9921568627450981,
+      "total_pixels": 196,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.9019607843137255,
+        "on": 0.996078431372549,
+        "required_gap": 0.03137254901960773,
+        "gap": 0.09411764705882353
+      }
+    },
+    "4": {
+      "color": "brightness",
+      "score": 0.9215686274509803,
+      "total_pixels": 180,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.9215686274509803,
+        "on": 0.9921568627450981,
+        "required_gap": 0.02,
+        "gap": 0.07058823529411773
+      }
+    },
+    "5": {
+      "color": "brightness",
+      "score": 0.9921568627450981,
+      "total_pixels": 168,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8784313725490196,
+        "on": 0.9921568627450981,
+        "required_gap": 0.0219607843137255,
+        "gap": 0.11372549019607847
+      }
+    },
+    "6": {
+      "color": "brightness",
+      "score": 0.996078431372549,
+      "total_pixels": 168,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8588235294117647,
+        "on": 0.9921568627450981,
+        "required_gap": 0.02,
+        "gap": 0.13333333333333341
+      }
+    },
+    "7": {
+      "color": "brightness",
+      "score": 0.7411764705882353,
+      "total_pixels": 180,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8423529411764706,
+        "on": 0.996078431372549,
+        "required_gap": 0.028235294117647136,
+        "gap": 0.1537254901960784
+      }
+    },
+    "8": {
+      "color": "brightness",
+      "score": 0.5058823529411764,
+      "total_pixels": 180,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.6745098039215687,
+        "on": 0.9921568627450981,
+        "required_gap": 0.02,
+        "gap": 0.3176470588235294
+      }
+    },
+    "MAINS": {
+      "color": "brightness",
+      "score": 0.9937254901960785,
+      "total_pixels": 143,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.7843137254901961,
+        "on": 0.996078431372549,
+        "required_gap": 0.03137254901960773,
+        "gap": 0.21176470588235297
+      }
+    },
+    "ARMED": {
+      "color": "brightness",
+      "score": 0.7411764705882353,
+      "total_pixels": 208,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.7294117647058823,
+        "on": 0.9882352941176471,
+        "required_gap": 0.02,
+        "gap": 0.2588235294117648
+      }
+    }
+  },
+  "finished_utc": "2026-09-17T09:52:35.835837+00:00"
+}

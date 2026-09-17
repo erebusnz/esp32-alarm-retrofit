@@ -1,0 +1,38 @@
+{
+  "utc": "2026-09-17T09:58:35.489865+00:00",
+  "wire": "FFA780",
+  "transcript": [
+    {
+      "command": "status",
+      "reply": "RUN frames=108573 status_mismatches=6763 clock_low_at_sample=162312 last_tx=FFA4BF last_rx=FFA4BF key=00 pending=FFA4BF\n"
+    },
+    {
+      "command": "frame A7 80",
+      "reply": "RUN frames=108578 status_mismatches=6763 clock_low_at_sample=162312 last_tx=FFA4BF last_rx=FFA4BF key=00 pending=FFA780\n"
+    },
+    {
+      "command": "status",
+      "reply": "RUN frames=108595 status_mismatches=6763 clock_low_at_sample=162312 last_tx=FFA780 last_rx=FFA780 key=00 pending=FFA780\n"
+    }
+  ],
+  "before": {
+    "state": "RUN",
+    "frames": 108573,
+    "mismatches": 6763,
+    "clock_low": 162312,
+    "tx": "FFA4BF",
+    "rx": "FFA4BF",
+    "pending": "FFA4BF"
+  },
+  "after": {
+    "state": "RUN",
+    "frames": 108595,
+    "mismatches": 6763,
+    "clock_low": 162312,
+    "tx": "FFA780",
+    "rx": "FFA780",
+    "pending": "FFA780"
+  },
+  "ok": true,
+  "finished_utc": "2026-09-17T09:58:36.447235+00:00"
+}

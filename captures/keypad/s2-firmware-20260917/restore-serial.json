@@ -1,0 +1,13 @@
+{
+  "command": "s2 N",
+  "utc": "2026-09-17T10:22:01.170848+00:00",
+  "replies": [
+    "RUN frames=1668 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7BF last_rx=FFC7BF key=00 pending=FFC7BF\n",
+    "RUN frames=1673 status_mismatches=0 clock_low_at_sample=0 last_tx=FFC7BF last_rx=FFC7BF key=00 pending=FFC7BF\n"
+  ],
+  "ack": "RUN frames=1661 status_mismatches=0 clock_low_at_sample=0 last_tx=FF87BF last_rx=FF87BF key=00 pending=FFC7BF\n",
+  "seen": [
+    "FFC7BF"
+  ],
+  "ok": true
+}

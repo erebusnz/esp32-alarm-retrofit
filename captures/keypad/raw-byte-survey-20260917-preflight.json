@@ -1,0 +1,85 @@
+{
+  "created_utc": "2026-09-17T09:02:26Z",
+  "status": "blocked_observer_alignment",
+  "port": "COM10",
+  "baud": 115200,
+  "observer": {
+    "tool": "xiao_observer.check_leds",
+    "panel": "main_panel",
+    "per_trial": true
+  },
+  "serial_preflight": {
+    "state": "RUN",
+    "frames": 2766,
+    "status_mismatches": 0,
+    "clock_low_at_sample": 0,
+    "last_tx": "FFC7BF",
+    "last_rx": "FFC7BF",
+    "pending": "FFC7BF"
+  },
+  "scope": {
+    "first_pass": "All 256 physical-wire values at B2 with B3=FF; all 256 at B3 with B2=C7. This is 512 trials, not an exhaustive pairwise test.",
+    "full_pairs": 65536,
+    "b1": "FF; released keypad response slots, not a panel output command"
+  },
+  "procedure": [
+    "Require a conclusive observer preflight before transmitting test values.",
+    "Disable key feedback and software flashing before testing; preserve initial serial state in evidence.",
+    "For each frame, wait for refreshed last_tx and matching B2/B3 readback; stop on new bus errors.",
+    "Call check_leds(panel='main_panel') for every individual raw-byte trial while its frame remains active, saving complete output and serial evidence.",
+    "Record uncertain LED classifications as unknown, never off. Repeat and investigate uncertain or history-dependent responses.",
+    "Restore baseline between trials and record dwell and timestamps; use extended sampling to investigate temporal behavior.",
+    "Restore initial FFC7BF static frame after testing; capture observer verification.",
+    "Report B2/B3 interactions separately. LED camera observations cannot establish sound behavior."
+  ],
+  "preflight": {
+    "panel": "main_panel",
+    "profile_version": 123,
+    "status": "inconclusive",
+    "transport": "usb",
+    "started_utc": "2026-09-17T09:02:26.344967+00:00",
+    "leds": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null,
+      "7": null,
+      "8": null,
+      "MAINS": null,
+      "ARMED": null
+    },
+    "reasons": {
+      "1": "panel_moved_or_obscured",
+      "2": "panel_moved_or_obscured",
+      "3": "panel_moved_or_obscured",
+      "4": "panel_moved_or_obscured",
+      "5": "panel_moved_or_obscured",
+      "6": "panel_moved_or_obscured",
+      "7": "panel_moved_or_obscured",
+      "8": "panel_moved_or_obscured",
+      "MAINS": "panel_moved_or_obscured",
+      "ARMED": "panel_moved_or_obscured"
+    },
+    "frames": [
+      {
+        "kind": 2,
+        "sequence": 300,
+        "captured_ms": 1884984,
+        "transport": "usb",
+        "received_utc": "2026-09-17T09:02:26.750852+00:00",
+        "width": 640,
+        "height": 480,
+        "alignment": {
+          "shift_x": 48.70266128810988,
+          "shift_y": 16.773429727475786,
+          "phase_response": 0.2124925606449445
+        }
+      }
+    ],
+    "measurements": {},
+    "evidence": "C:\\Users\\stig\\Documents\\GitHub\\esp32-s3-sense-mcp\\artifacts\\observer\\evidence-efa1b0a436744fef9fe3b2b329d146d4.jpg",
+    "finished_utc": "2026-09-17T09:02:26.768580+00:00"
+  }
+}

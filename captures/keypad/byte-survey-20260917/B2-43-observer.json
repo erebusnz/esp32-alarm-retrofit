@@ -1,0 +1,193 @@
+{
+  "panel": "main_panel",
+  "profile_version": 182,
+  "status": "inconclusive",
+  "transport": "usb",
+  "started_utc": "2026-09-17T09:24:49.282414+00:00",
+  "leds": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": false,
+    "7": false,
+    "8": false,
+    "MAINS": true,
+    "ARMED": null
+  },
+  "reasons": {
+    "ARMED": "ambiguous_or_changing_during_window"
+  },
+  "frames": [
+    {
+      "kind": 2,
+      "sequence": 905,
+      "captured_ms": 3227915,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:24:49.711805+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.27894192934036255,
+        "shift_y": -0.37941867113113403,
+        "phase_response": 0.8601441769798597,
+        "background_correlation": 0.9921107862440206
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 906,
+      "captured_ms": 3228275,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:24:50.072476+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.27083659172058105,
+        "shift_y": -0.37890389561653137,
+        "phase_response": 0.8531091097493967,
+        "background_correlation": 0.992082341551859
+      }
+    },
+    {
+      "kind": 2,
+      "sequence": 907,
+      "captured_ms": 3228491,
+      "transport": "usb",
+      "received_utc": "2026-09-17T09:24:50.287972+00:00",
+      "width": 640,
+      "height": 480,
+      "alignment": {
+        "shift_x": -0.27943432331085205,
+        "shift_y": -0.39535287022590637,
+        "phase_response": 0.8442597144717972,
+        "background_correlation": 0.9920516260715057
+      }
+    }
+  ],
+  "measurements": {
+    "1": {
+      "color": "brightness",
+      "score": 0.523921568627451,
+      "total_pixels": 204,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.803921568627451,
+        "on": 0.9921568627450981,
+        "required_gap": 0.07843137254901977,
+        "gap": 0.18823529411764706
+      }
+    },
+    "2": {
+      "color": "brightness",
+      "score": 0.5137254901960784,
+      "total_pixels": 182,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8862745098039215,
+        "on": 0.996078431372549,
+        "required_gap": 0.031372549019608176,
+        "gap": 0.1098039215686275
+      }
+    },
+    "3": {
+      "color": "brightness",
+      "score": 0.4823529411764706,
+      "total_pixels": 196,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.9019607843137255,
+        "on": 0.996078431372549,
+        "required_gap": 0.03137254901960773,
+        "gap": 0.09411764705882353
+      }
+    },
+    "4": {
+      "color": "brightness",
+      "score": 0.4666666666666667,
+      "total_pixels": 180,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8933333333333334,
+        "on": 0.9921568627450981,
+        "required_gap": 0.02,
+        "gap": 0.09882352941176464
+      }
+    },
+    "5": {
+      "color": "brightness",
+      "score": 0.43137254901960786,
+      "total_pixels": 168,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8784313725490196,
+        "on": 0.9921568627450981,
+        "required_gap": 0.0219607843137255,
+        "gap": 0.11372549019607847
+      }
+    },
+    "6": {
+      "color": "brightness",
+      "score": 0.41568627450980394,
+      "total_pixels": 168,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8588235294117647,
+        "on": 0.9921568627450981,
+        "required_gap": 0.02,
+        "gap": 0.13333333333333341
+      }
+    },
+    "7": {
+      "color": "brightness",
+      "score": 0.403921568627451,
+      "total_pixels": 180,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.8423529411764706,
+        "on": 0.996078431372549,
+        "required_gap": 0.028235294117647136,
+        "gap": 0.1537254901960784
+      }
+    },
+    "8": {
+      "color": "brightness",
+      "score": 0.3913725490196079,
+      "total_pixels": 180,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.6745098039215687,
+        "on": 0.9921568627450981,
+        "required_gap": 0.02,
+        "gap": 0.3176470588235294
+      }
+    },
+    "MAINS": {
+      "color": "brightness",
+      "score": 0.9921568627450981,
+      "total_pixels": 143,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.7843137254901961,
+        "on": 0.996078431372549,
+        "required_gap": 0.03137254901960773,
+        "gap": 0.21176470588235297
+      }
+    },
+    "ARMED": {
+      "color": "brightness",
+      "score": 0.7349019607843138,
+      "total_pixels": 208,
+      "metric": "core_brightness_p20",
+      "calibration": {
+        "off": 0.4470588235294118,
+        "on": 0.9882352941176471,
+        "required_gap": 0.02509803921568632,
+        "gap": 0.5411764705882354
+      }
+    }
+  },
+  "evidence": "C:\\Users\\stig\\Documents\\GitHub\\esp32-s3-sense-mcp\\artifacts\\observer\\evidence-b7ce25d4b77a45d6b1a0b798b2bd0aab.jpg",
+  "finished_utc": "2026-09-17T09:24:50.399079+00:00"
+}

@@ -1,0 +1,183 @@
+{
+  "paired_trials": 608,
+  "model_disagreements": [],
+  "original_and_repeat_unknowns": [
+    {
+      "trial": "B2-20-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-21-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-22-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-23-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-24-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-25-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-26-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-27-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-28-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-29-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-2A-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-2B-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-2C-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-2D-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-2E-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-2F-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "B2-40-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-41-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-42-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-43-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-44-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-45-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-46-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-47-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-48-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-49-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-4A-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-4B-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-4C-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-4D-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-4E-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B2-4F-serial",
+      "led": "ARMED"
+    },
+    {
+      "trial": "B3-49-serial",
+      "led": "4"
+    },
+    {
+      "trial": "B3-4B-serial",
+      "led": "4"
+    },
+    {
+      "trial": "B3-C8-serial",
+      "led": "4"
+    },
+    {
+      "trial": "B3-C9-repeat-serial",
+      "led": "4"
+    },
+    {
+      "trial": "B3-C9-serial",
+      "led": "4"
+    },
+    {
+      "trial": "B3-CA-serial",
+      "led": "4"
+    },
+    {
+      "trial": "B3-CB-serial",
+      "led": "4"
+    },
+    {
+      "trial": "combined-held-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "cross-A480-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "cross-A4BF-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "cross-A780-serial",
+      "led": "MAINS"
+    },
+    {
+      "trial": "cross-A7BF-serial",
+      "led": "MAINS"
+    }
+  ],
+  "electrical_or_pairing_errors": []
+}
