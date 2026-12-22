@@ -12,7 +12,7 @@ Open the [root schematic](alarm-retrofit.kicad_sch) to navigate the hierarchy.
 
 | Sheet | Circuit |
 | --- | --- |
-| [Controller](alarm-retrofit.kicad_sch) | ATtiny1606, programming header, UART and interrupt |
+| [Controller](alarm-retrofit.kicad_sch) | ATtiny1606, programming header, UART and zone notification line |
 | [Zones 1–4](zones-1-4.kicad_sch) and [zones 5–8](zones-5-8.kicad_sch) | Protected loop inputs, ADC filters and chassis spark gaps |
 | [ESP32](esp32-controller.kicad_sch) | ESP32-WROOM-32D-N16, reset and serial programming |
 | [AC input](power-ac.kicad_sch) and [logic supply](power-logic.kicad_sch) | Rectifier, 13.8 V and 3.3 V converters, supply sensing |

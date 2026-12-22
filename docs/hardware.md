@@ -31,6 +31,15 @@ The [J10 receiver](../pcb/wiegand.kicad_sch) accepts active-low Wiegand D0 and D
 
 J10 has no supply pin. The K7612 needs a protected 12 V DC supply and a common signal return. GPIO27 drives the optional OPEN indicator line through Q3. See [k7612-esphome-connected](https://github.com/erebusnz/k7612-esphome-connected) for the reader firmware and Wiegand settings.
 
+Use the standard [ESPHome Wiegand component](https://esphome.io/components/wiegand/) with both inputs inverted. If logging is enabled, set the `wiegand` log level to `WARN` to keep credentials out of debug logs.
+
+```yaml
+wiegand:
+  - id: k7612_reader
+    d0: {number: GPIO33, inverted: true}
+    d1: {number: GPIO19, inverted: true}
+```
+
 ### Siren and strobe
 
 The [J14 circuit](../pcb/sounder.kicad_sch) has a permanent positive feed on pin 1 and a shared return on pin 2. GPIO25 switches SIR+ and GPIO26 switches STR+. Both are active high and have hardware pull-downs for reset. The switched outputs are open when off. There is no line supervision.
@@ -41,7 +50,9 @@ Budget the permanent feed, siren and strobe together, including startup current.
 
 ## Controller connections
 
-The [ESP32 module](../pcb/esp32-controller.kicad_sch) has 16 MB flash and a PCB antenna. The ATtiny1606 shares the 3.3 V supply and scans the [eight analogue inputs](zones.md). The controllers exchange zone data over a dedicated [UART](uart-protocol.md). A separate active-low interrupt signals pending changes.
+The [ESP32 module](../pcb/esp32-controller.kicad_sch) has 16 MB flash and a PCB antenna. The ATtiny1606 shares the 3.3 V supply and scans the [eight analogue inputs](zones.md). The controllers exchange zone data over a dedicated [UART](uart-protocol.md). The ATtiny holds IRQ_N low until the ESP32 acknowledges pending changes.
+
+With Wiegand enabled, reserve GPIO interrupts for D0 and D1. Each occupies a separate [ESP32 interrupt group](https://docs.espressif.com/projects/esp-chip-errata/en/latest/esp32/03-errata-description/esp32/gpio-edge-interrupts.html). Poll GPIO14 for IRQ_N. In an [ESPHome GPIO binary sensor](https://esphome.io/components/binary_sensor/gpio/), set `use_interrupt: false`.
 
 | ESP32 GPIO | Net or function | Connection |
 | --- | --- | --- |
@@ -50,7 +61,7 @@ The [ESP32 module](../pcb/esp32-controller.kicad_sch) has 16 MB flash and a PCB 
 | 14 | IRQ_N | ATtiny PC0, 10 kΩ pull-up to 3.3 V |
 | 13, 4 | Clock and Data drive | J13, high pulls the wire low |
 | 23, 32 | Clock and Data sense | J13, inverted |
-| 18, 19 | D0 and D1 | J10, inverted |
+| 33, 19 | D0 and D1 | J10, inverted |
 | 27 | K7612_RED | J10 OPEN sink control |
 | 25, 26 | SIREN_EN, STROBE_EN | J14 high-side drivers |
 | 34, 35 | VRAW_ADC, BAT_ADC | Rectified supply and battery voltage |
