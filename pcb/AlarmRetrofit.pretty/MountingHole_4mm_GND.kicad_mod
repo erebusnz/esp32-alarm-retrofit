@@ -1,0 +1,84 @@
+(footprint "MountingHole_4mm_GND"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "4 mm mounting hole; 6 mm square chassis contact")
+	(property "Reference" "H3"
+		(at 0 -4 0)
+		(layer "F.Fab")
+		(uuid "b8d32e10-5a5f-450c-8034-01fdd9dbb65f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "MountingHole_4mm_GND"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6a85a920-a9d7-4fc6-933b-cee51c1773d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1853d59c-bc69-4ba0-9471-c1076884be77")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6b40b232-f425-47d7-a9d1-5f25643ed9b3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 3.25 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "a4e4e0c3-65cb-45dd-98e3-d1d402c91d6f")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.25 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4d1503c2-26a7-42c0-b1da-c588eef53eab")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 6 6)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.05)
+		(uuid "940ea8c9-f7af-4ff5-8fda-5e0c0e24c5fc")
+	)
+	(embedded_fonts no)
+)

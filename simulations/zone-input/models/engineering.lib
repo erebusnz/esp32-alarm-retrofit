@@ -1,0 +1,8 @@
+* Engineering models, NOT manufacturer-qualified device models.
+* Nominal diode I-V fitted for exploratory analysis; explicitly sweep Vf/leakage.
+.model BAS116H_ENG D(Is=3p N=1.25 Rs=1 Cjo=2p Tt=0.8u Bv=75 Ibv=5n)
+* 5.6 V at ~5 mA, conservative extra 40 ohm series slope; knee and hot drift swept.
+.model ZENER_ENG D(Is=1n N=1.5 Rs=40 Bv=5.6 Ibv=5m Cjo=150p)
+.model SCHOTTKY_ENG D(Is=100n N=1.05 Rs=2 Cjo=10p Bv=30 Ibv=2u Eg=0.69)
+* Generic MCU diode is a monitoring element, not a silicon model or permitted clamp.
+.model PAD_ENG D(Is=1p N=1 Rs=5)

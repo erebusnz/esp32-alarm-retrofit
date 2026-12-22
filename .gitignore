@@ -1,1 +1,22 @@
+# Local workspace
+/AGENTS.md
+/tmp/
 /captures/
+/reference-data/
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# ESPHome
+.esphome/
+secrets.yaml
+secrets.yml
+*.local.yaml
+
+# Circuit analysis
+/simulations/*/results/

@@ -1,0 +1,14 @@
+# KiCad user settings, locks, local history and generated outputs
+*.kicad_prl
+*.lck
+~*.kicad_*
+*-backups/
+.history/
+_validation/
+production/
+fabrication-toolkit-options.json
+*.rpt
+*.net
+
+# Imported footprints reference the WRL models. Keep duplicate STEP exports local.
+/JLCImport.3dshapes/*.step

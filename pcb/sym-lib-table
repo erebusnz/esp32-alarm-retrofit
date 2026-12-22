@@ -1,0 +1,2 @@
+(sym_lib_table (version 7) (lib (name "AlarmRetrofit")(type "KiCad")(uri "${KIPRJMOD}/AlarmRetrofit.kicad_sym")(options "")(descr "Local symbols"))  (lib (name "JLCImport")(type "KiCad")(uri "${KIPRJMOD}/JLCImport.kicad_sym")(options "")(descr ""))
+)

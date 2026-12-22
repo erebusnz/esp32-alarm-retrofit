@@ -1,0 +1,7 @@
+(version 1)
+
+# Mounting hardware is intentionally inside these component-free regions.
+# Spark gaps in the bottom strip are etched copper with no fitted parts.
+(rule "Mounting clearance areas - components only"
+  (condition "A.Type == 'Footprint' && A.Reference != 'H1' && A.Reference != 'H2' && A.Reference != 'H3' && (A.intersectsArea('H2_component_clearance') || (A.intersectsArea('Bottom_component_clearance') && A.Library_Link != 'AlarmRetrofit:SparkGap_0.20mm'))")
+  (constraint disallow footprint))

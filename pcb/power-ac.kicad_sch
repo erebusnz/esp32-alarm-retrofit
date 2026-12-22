@@ -1,0 +1,1952 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "920b01fd-fc0a-5f16-bbc8-9f13b2739161")
+	(paper "A3")
+	(title_block (title "Alarm retrofit - Power_AC") (date "2026-11-19") (rev "E") (comment 1 "Development schematic - transformer and load qualification pending"))
+	(lib_symbols (symbol "AlarmRetrofit:MAIN_VCC" (power local) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "#PWR" (at 0 -3.81 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "MAIN_VCC" (at 0 3.556 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Local power net MAIN_VCC" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "global power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "MAIN_VCC_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "MAIN_VCC_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) (symbol "Connector:TestPoint" (pin_numbers (hide yes)) (pin_names (offset 0.762) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "TP" (at 0 6.858 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "TestPoint" (at 0 5.08 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 5.08 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 5.08 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "test point" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "test point tp" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "Pin* Test*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "TestPoint_0_1" (circle (center 0 3.302) (radius 0.762) (stroke (width 0) (type default)) (fill (type none)))) (symbol "TestPoint_1_1" (pin passive line (at 0 0 90) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) (symbol "Device:C_Polarized" (pin_numbers (hide yes)) (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "C" (at 0.635 2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "C_Polarized" (at 0.635 -2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 0.9652 -3.81 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Polarized capacitor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "cap capacitor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "CP_*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "C_Polarized_0_1" (rectangle (start -2.286 0.508) (end 2.286 1.016) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy -1.778 2.286) (xy -0.762 2.286)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy -1.27 2.794) (xy -1.27 1.778)) (stroke (width 0) (type default)) (fill (type none))) (rectangle (start 2.286 -0.508) (end -2.286 -1.016) (stroke (width 0) (type default)) (fill (type outline)))) (symbol "C_Polarized_1_1" (pin passive line (at 0 3.81 270) (length 2.794) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 2.794) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) (symbol "Device:Fuse" (pin_numbers (hide yes)) (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "F" (at 2.032 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "Fuse" (at -1.905 0 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at -1.778 0 90) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Fuse" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "fuse" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "*Fuse*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "Fuse_0_1" (rectangle (start -0.762 -2.54) (end 0.762 2.54) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 0 2.54) (xy 0 -2.54)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "Fuse_1_1" (pin passive line (at 0 3.81 270) (length 1.27) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 1.27) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) (symbol "JLCImport:1715721" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "U" (at 0 5.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "1715721" (at 0 -5.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:1715721" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://item.szlcsc.com/487902.html" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "1715721; CONN-TH_P5.08_1715721; Phoenix Contact" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C480516" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Phoenix Contact" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Manufacturer Part" "1715721" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "1715721 C480516 CONN-TH_P5.08_1715721 Phoenix Contact" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "1715721_0_1" (circle (center -1.27 2.54) (radius 0.381) (stroke (width 0.254) (type solid)) (fill (type outline))) (polyline (pts (xy 2.032 -3.81) (xy 2.1311 -3.8002) (xy 2.2264 -3.7713) (xy 2.3142 -3.7244) (xy 2.3912 -3.6612) (xy 2.4544 -3.5842) (xy 2.5013 -3.4964) (xy 2.5302 -3.4011) (xy 2.54 -3.302) (xy 2.5302 3.4011) (xy 2.5013 3.4964) (xy 2.4544 3.5842) (xy 2.3912 3.6612) (xy 2.3142 3.7244) (xy 2.2264 3.7713) (xy 2.1311 3.8002) (xy 2.032 3.81) (xy -2.1311 3.8002) (xy -2.2264 3.7713) (xy -2.3142 3.7244) (xy -2.3912 3.6612) (xy -2.4544 3.5842) (xy -2.5013 3.4964) (xy -2.5302 3.4011) (xy -2.54 3.302) (xy -2.5302 -3.4011) (xy -2.5013 -3.4964) (xy -2.4544 -3.5842) (xy -2.3912 -3.6612) (xy -2.3142 -3.7244) (xy -2.2264 -3.7713) (xy -2.1311 -3.8002) (xy -2.032 -3.81) (xy 2.032 -3.81)) (stroke (width 0.254) (type solid)) (fill (type background))) (pin passive line (at -5.08 1.27 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -5.08 -1.27 0) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) (symbol "JLCImport:RC0805FR-0710KL" (pin_numbers (hide yes)) (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "R" (at 0 3.016 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Value" "RC0805FR-0710KL" (at 0 -3.016 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:RC0805FR-0710KL" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf?productCode=C84376" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "10 kohm, 1%, 0.125 W; 0805; JLCImport source C84376" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "LCSC" "C84376" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Manufacturer" "Yageo" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Manufacturer Part" "RC0805FR-0710KL" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "C84376 R0805 RC0805FR-0710KL YAGEO" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "RC0805FR-0710KL_0_1" (rectangle (start -2.54 1.016) (end 2.54 -1.016) (stroke (width 0.254) (type solid)) (fill (type background))) (pin passive line (at -5.08 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 5.08 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) (symbol "power:PWR_FLAG" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "#FLG" (at 0 1.905 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "PWR_FLAG" (at 0 3.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Special symbol for telling ERC where power comes from" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "flag power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "PWR_FLAG_0_0" (pin power_out line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (symbol "PWR_FLAG_0_1" (polyline (pts (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)) (stroke (width 0) (type default)) (fill (type none)))) (embedded_fonts no)) (symbol "JLCImport:RMSB30MA_C22458631" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "BR" (at 0 12.16 0) (effects (font (size 1.27 1.27)))) (property "Value" "RMSB30MA" (at 0 -12.16 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:RMSB30MA_C22458631" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4669e98d296d91de3e27697644abffa5.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "High Diode RMSB30MA 3A 1000V UMSB bridge. JLCImport geometry source C5292588; pinout checked against High Diode datasheet." (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "C22458631 High Diode RMSB30MA UMSB-4_L7.3-W6.6-P5.05-LS8.3-TR" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C22458631" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "High Diode" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "RMSB30MA" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "RMSB30MA_C22458631_0_1" (polyline (pts (xy 0 5.08) (xy -5.08 0) (xy 0 -5.08) (xy 5.08 0) (xy 0 5.08)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -2.794 4.318) (xy -0.762 2.286)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy 4.318 2.794) (xy 2.286 0.762)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -0.762 -2.286) (xy -2.794 -4.318)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy 2.286 -0.762) (xy 4.318 -2.794)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -4.318 2.794) (xy -1.778 3.302) (xy -2.286 0.762) (xy -4.318 2.794)) (stroke (width 0.254) (type solid)) (fill (type outline))) (polyline (pts (xy 2.794 4.318) (xy 3.302 1.778) (xy 0.762 2.286) (xy 2.794 4.318)) (stroke (width 0.254) (type solid)) (fill (type outline))) (polyline (pts (xy -2.286 -0.762) (xy -1.778 -3.302) (xy -4.318 -2.794) (xy -2.286 -0.762)) (stroke (width 0.254) (type solid)) (fill (type outline))) (polyline (pts (xy 0.762 -2.286) (xy 3.302 -1.778) (xy 2.794 -4.318) (xy 0.762 -2.286)) (stroke (width 0.254) (type solid)) (fill (type outline))) (pin passive line (at -10.16 0 0) (length 5.08) (name "+" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 0 180) (length 5.08) (name "AC" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 10.16 270) (length 5.08) (name "-" (effects (font (size 1.27 1.27)) hide)) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -10.16 90) (length 5.08) (name "AC" (effects (font (size 1.27 1.27)) hide)) (number "4" (effects (font (size 1.27 1.27)))))) (property "MPN" "RMSB30MA" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C5292588" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Status" "C22458631 has no direct model; C5292588 geometry adapted to High Diode datasheet" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes))) (symbol "JLCImport:EWH1VM472M35OT" (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 78.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "EWH1VM472M35OT" (at 0 74.2 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:EWH1VM472M35OT" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240327/9A2DB9840955DA6AEC0461AABC2F6F2C.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "EWH1VM472M35OT; CAP-TH_BD18.0-P7.50-D0.8-FD; AISHI" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "AISHI C2843669 CAP-TH_BD18.0-P7.50-D0.8-FD EWH1VM472M35OT" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C2843669" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "AISHI" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "EWH1VM472M35OT" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "EWH1VM472M35OT_0_1" (polyline (pts (xy -0.508 1.778) (xy -0.508 -1.778)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -2.54 0.0) (xy -0.508 0.0)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy 0.508 0.0) (xy 2.54 0.0)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -2.286 1.27) (xy -1.27 1.27)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -1.778 1.778) (xy -1.778 0.762)) (stroke (width 0.254) (type solid)) (fill (type none))) (arc (start 1.1506 1.7856) (mid 0.4216 0.0211) (end 1.1278 -1.7526) (stroke (width 0.254) (type solid)) (fill (type none))) (pin passive line (at -5.08 0.0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27)) hide))) (pin passive line (at 5.08 0.0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27)) hide)))) (pin_names (hide yes)) (pin_numbers (hide yes)) (property "JLCImport Source" "C2843669" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "EWH1VM472M35OT" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes))) (symbol "JLCImport:PTVS24VZ1UPAZ" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "D" (at 0 7.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "PTVS24VZ1UPAZ" (at 0 -7.08 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:PTVS24VZ1UPAZ" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS24VZ1UPA.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "PTVS24VZ1UPAZ; SOT-1061_L2.0-W2.0-P1.30-BR; Nexperia" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "C20235910 Nexperia PTVS24VZ1UPAZ SOT-1061_L2.0-W2.0-P1.30-BR" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C20235910" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "Nexperia" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "PTVS24VZ1UPAZ" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "PTVS24VZ1UPAZ_0_1" (polyline (pts (xy 2.032 -5.08) (xy 2.13106 -5.070239) (xy 2.226403 -5.041331) (xy 2.31423 -4.994387) (xy 2.39121 -4.93121) (xy 2.454387 -4.85423) (xy 2.501331 -4.766403) (xy 2.530239 -4.67106) (xy 2.54 -4.572) (xy 2.530239 4.67106) (xy 2.501331 4.766403) (xy 2.454387 4.85423) (xy 2.39121 4.93121) (xy 2.31423 4.994387) (xy 2.226403 5.041331) (xy 2.13106 5.070239) (xy 2.032 5.08) (xy -2.13106 5.070239) (xy -2.226403 5.041331) (xy -2.31423 4.994387) (xy -2.39121 4.93121) (xy -2.454387 4.85423) (xy -2.501331 4.766403) (xy -2.530239 4.67106) (xy -2.54 4.572) (xy -2.530239 -4.67106) (xy -2.501331 -4.766403) (xy -2.454387 -4.85423) (xy -2.39121 -4.93121) (xy -2.31423 -4.994387) (xy -2.226403 -5.041331) (xy -2.13106 -5.070239) (xy -2.032 -5.08) (xy 2.032 -5.08)) (stroke (width 0.254) (type solid)) (fill (type background))) (circle (center -1.27 3.81) (radius 0.381) (stroke (width 0.254) (type solid)) (fill (type outline))) (pin passive line (at -5.08 2.54 0) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -5.08 0 0) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at -5.08 -2.54 0) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))) (property "MPN" "PTVS24VZ1UPAZ" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C20235910" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Selection Status" "24 V stand-off. Verify input voltage, temperature and surge margin." (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Rating" "24V standoff; 25-29V breakdown at 1mA; max clamp 31V at 150A 8/20us 25C; no 10/1000us or full-temperature clamp guarantee specified" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes))) (symbol "JLCImport:AP64352SP-13" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 10.89 0) (effects (font (size 1.27 1.27)))) (property "Value" "AP64352SP-13" (at 0 -8.35 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:AP64352SP-13" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://www.diodes.com/datasheet/download/AP64352.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "AP64352SP-13; SO-8_L4.9-W3.9-P1.27-LS6.0-BL-EP; DIODES" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "AP64352SP-13 C2071665 DIODES SO-8_L4.9-W3.9-P1.27-LS6.0-BL-EP" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C2071665" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "DIODES" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "AP64352SP-13" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "AP64352SP-13_0_1" (polyline (pts (xy 8.382 -6.35) (xy 8.48106 -6.340239) (xy 8.576403 -6.311331) (xy 8.66423 -6.264387) (xy 8.74121 -6.20121) (xy 8.804387 -6.12423) (xy 8.851331 -6.036403) (xy 8.880239 -5.94106) (xy 8.89 -5.842) (xy 8.880239 5.94106) (xy 8.851331 6.036403) (xy 8.804387 6.12423) (xy 8.74121 6.20121) (xy 8.66423 6.264387) (xy 8.576403 6.311331) (xy 8.48106 6.340239) (xy 8.382 6.35) (xy -8.48106 6.340239) (xy -8.576403 6.311331) (xy -8.66423 6.264387) (xy -8.74121 6.20121) (xy -8.804387 6.12423) (xy -8.851331 6.036403) (xy -8.880239 5.94106) (xy -8.89 5.842) (xy -8.880239 -5.94106) (xy -8.851331 -6.036403) (xy -8.804387 -6.12423) (xy -8.74121 -6.20121) (xy -8.66423 -6.264387) (xy -8.576403 -6.311331) (xy -8.48106 -6.340239) (xy -8.382 -6.35) (xy 8.382 -6.35)) (stroke (width 0.254) (type solid)) (fill (type background))) (circle (center -7.62 5.08) (radius 0.381) (stroke (width 0.254) (type solid)) (fill (type outline))) (pin passive line (at -11.43 3.81 0) (length 2.54) (name "BST" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin power_in line (at -11.43 1.27 0) (length 2.54) (name "VIN" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin input line (at -11.43 -1.27 0) (length 2.54) (name "EN" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at -11.43 -3.81 0) (length 2.54) (name "RT/CLK" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin input line (at 11.43 -3.81 180) (length 2.54) (name "FB" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin passive line (at 11.43 -1.27 180) (length 2.54) (name "SS" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin power_in line (at 11.43 1.27 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin power_out line (at 11.43 3.81 180) (length 2.54) (name "SW" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0 8.89 270) (length 2.54) (name "PAD" (effects (font (size 1.27 1.27)) hide)) (number "9" (effects (font (size 1.27 1.27)))))) (property "MPN" "AP64352SP-13" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C2071665" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Footprint Review" "SO-8EP lands corrected to Diodes Rev.6-2 p19; four EP paste windows; thermal vias/layout pending" (at 0 0 0) (effects (font (size 1.0 1.0))) (hide yes))) (symbol "AlarmRetrofit:VRAW" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "#PWR" (at 0 -3.81 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "VRAW" (at 0 3.556 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Global power net VRAW" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "global power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "VRAW_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "VRAW_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) (symbol "power:GND" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "#PWR" (at 0 -6.35 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "GND" (at 0 -3.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "global power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "GND_0_1" (polyline (pts (xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "GND_1_1" (pin power_in line (at 0 0 270) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) (symbol "JLCImport:SRP1038A-150M" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "L" (at 0 2 0) (effects (font (size 1.27 1.27)))) (property "Value" "SRP1038A-150M" (at 0 -2 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:SRP1038A-150M" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20210806/C2847555_8090ED55BAEA61D354A5CABF3C96DD6C.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "SRP1038A-150M; IND-SMD_L10.0-W10.0_MDA1040-220M; BOURNS" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "BOURNS C780183 IND-SMD_L10.0-W10.0_MDA1040-220M SRP1038A-150M" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C780183" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "BOURNS" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "SRP1038A-150M" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "SRP1038A-150M_0_1" (arc (start 2.032 -0.00508) (mid 1.02108 1.016) (end 0 0.00508) (stroke (width 0.254) (type solid)) (fill (type none))) (arc (start 4.064 -0.00508) (mid 3.05308 1.016) (end 2.032 0.00508) (stroke (width 0.254) (type solid)) (fill (type none))) (arc (start 0 -0.00508) (mid -1.01092 1.016) (end -2.032 0.00508) (stroke (width 0.254) (type solid)) (fill (type none))) (arc (start -2.032 -0.00508) (mid -3.04292 1.016) (end -4.064 0.00508) (stroke (width 0.254) (type solid)) (fill (type none))) (pin passive line (at -5.08 0 0) (length 1.016) (name "1" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27)) hide))) (pin passive line (at 5.08 0 180) (length 1.016) (name "2" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27)) hide))))) (symbol "AlarmRetrofit:AC_13V8" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "#PWR" (at 0 -3.81 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Value" "AC_13V8" (at 0 3.556 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Global power net AC_13V8" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "global power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "AC_13V8_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "AC_13V8_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) (symbol "JLCImport:VJ0805Y104KXACW1BC" (pin_numbers hide) (pin_names (offset 1.016) hide) (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 3 0) (effects (font (size 1.27 1.27)))) (property "Value" "VJ0805Y104KXACW1BC" (at 0 -3 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:VJ0805Y104KXACW1BC" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b4e71ba9b0e2ba14489b95c712957996.pdf?productCode=C3000849" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "100 nF, 10%, 50 V, X7R; 0805; JLCImport source C2169721" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "C0805 C2169721 VISHAY VJ0805Y104KXATW1BC" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C3000849" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "Vishay" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "VJ0805Y104KXACW1BC" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "VJ0805Y104KXACW1BC_0_1" (polyline (pts (xy -0.508 -2.032) (xy -0.508 2.032)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy 2.54 0.0) (xy 0.508 0.0)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy 0.508 2.032) (xy 0.508 -2.032)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -0.508 0.0) (xy -2.54 0.0)) (stroke (width 0.254) (type solid)) (fill (type none))) (pin passive line (at -5.08 0.0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27)) hide))) (pin passive line (at 5.08 0.0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27)) hide))))) (symbol "JLCImport:RC0805FR-07200KL" (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 3.016 0) (effects (font (size 1.27 1.27)))) (property "Value" "RC0805FR-07200KL" (at 0 -3.016 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:RC0805FR-07200KL" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://item.szlcsc.com/142685.html" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "RC0805FR-07200KL; R0805; YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "C114562 R0805 RC0805FR-07200KL YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C114562" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "RC0805FR-07200KL" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "RC0805FR-07200KL_0_1" (rectangle (start -2.54 1.016) (end 2.54 -1.016) (stroke (width 0.254) (type solid)) (fill (type background))) (pin passive line (at 5.08 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27)) hide))) (pin passive line (at -5.08 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27)) hide)))) (pin_names (hide yes)) (pin_numbers (hide yes))) (symbol "JLCImport:GRM32EC72A106KE05L" (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 78.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "GRM32EC72A106KE05L" (at 0 74.2 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:GRM32EC72A106KE05L" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://item.szlcsc.com/364452.html" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "GRM32EC72A106KE05L; C1210; muRata" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "C1210 C576517 GRM32EC72A106KE05L muRata" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C576517" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "muRata" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "GRM32EC72A106KE05L" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "GRM32EC72A106KE05L_0_1" (polyline (pts (xy -0.508 -2.032) (xy -0.508 2.032)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy 2.54 0.0) (xy 0.508 0.0)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy 0.508 2.032) (xy 0.508 -2.032)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -0.508 0.0) (xy -2.54 0.0)) (stroke (width 0.254) (type solid)) (fill (type none))) (pin passive line (at -5.08 0.0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27)) hide))) (pin passive line (at 5.08 0.0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27)) hide)))) (pin_names (hide yes)) (pin_numbers (hide yes))) (symbol "Device:C" (pin_numbers (hide yes)) (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "C" (at 0.635 2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "C" (at 0.635 -2.54 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "" (at 0.9652 -3.81 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "Description" "Unpolarized capacitor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_keywords" "cap capacitor" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (property "ki_fp_filters" "C_*" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) (symbol "C_0_1" (polyline (pts (xy -2.032 0.762) (xy 2.032 0.762)) (stroke (width 0.508) (type default)) (fill (type none))) (polyline (pts (xy -2.032 -0.762) (xy 2.032 -0.762)) (stroke (width 0.508) (type default)) (fill (type none)))) (symbol "C_1_1" (pin passive line (at 0 3.81 270) (length 2.794) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 0 -3.81 90) (length 2.794) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) (symbol "JLCImport:T55D107M025C0060" (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 78.2 0) (effects (font (size 1.27 1.27)))) (property "Value" "T55D107M025C0060" (at 0 74.2 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:T55D107M025C0060" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://item.szlcsc.com/80259.html" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "T55D107M025C0060; CAP-SMD_L7.3-W4.3-FD; VISHAY" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "C215892 CAP-SMD_L7.3-W4.3-FD T55D107M025C0060 VISHAY" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C215892" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "VISHAY" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "T55D107M025C0060" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "T55D107M025C0060_0_1" (polyline (pts (xy -0.508 1.778) (xy -0.508 -1.778)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -2.54 0.0) (xy -0.508 0.0)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy 0.508 0.0) (xy 2.54 0.0)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -2.286 1.27) (xy -1.27 1.27)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -1.778 1.778) (xy -1.778 0.762)) (stroke (width 0.254) (type solid)) (fill (type none))) (arc (start 1.1506 1.7856) (mid 0.4216 0.0211) (end 1.1278 -1.7526) (stroke (width 0.254) (type solid)) (fill (type none))) (pin passive line (at -5.08 0.0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27)) hide))) (pin passive line (at 5.08 0.0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27)) hide)))) (pin_names (hide yes)) (pin_numbers (hide yes))) (symbol "JLCImport:GRM32ER71E226KE15L" (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 2 0) (effects (font (size 1.27 1.27)))) (property "Value" "GRM32ER71E226KE15L" (at 0 -2 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:GRM32ER71E226KE15L" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://item.szlcsc.com/364452.html" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "GRM32ER71E226KE15L; C1210; muRata" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "C1210 C21397 GRM32ER71E226KE15L muRata" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C21397" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "muRata" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "GRM32ER71E226KE15L" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "GRM32ER71E226KE15L_0_1" (polyline (pts (xy -0.508 -2.032) (xy -0.508 2.032)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy 2.54 0) (xy 0.508 0)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy 0.508 2.032) (xy 0.508 -2.032)) (stroke (width 0.254) (type solid)) (fill (type none))) (polyline (pts (xy -0.508 0) (xy -2.54 0)) (stroke (width 0.254) (type solid)) (fill (type none))) (pin passive line (at -5.08 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27)) hide))) (pin passive line (at 5.08 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27)) hide)))) (pin_names (hide yes)) (pin_numbers (hide yes))) (symbol "JLCImport:RC0805FR-07100KL" (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 3.016 0) (effects (font (size 1.27 1.27)))) (property "Value" "RC0805FR-07100KL" (at 0 -3.016 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:RC0805FR-07100KL" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://item.szlcsc.com/142685.html" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "RC0805FR-07100KL; R0805_NEW; YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "C96346 R0805_NEW RC0805FR-07100KL YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C96346" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "RC0805FR-07100KL" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "RC0805FR-07100KL_0_1" (rectangle (start -2.54 1.016) (end 2.54 -1.016) (stroke (width 0.254) (type solid)) (fill (type background))) (pin passive line (at 5.08 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27)) hide))) (pin passive line (at -5.08 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27)) hide)))) (pin_names (hide yes)) (pin_numbers (hide yes))) (symbol "JLCImport:RC0805FR-076K19L" (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 3.27 0) (effects (font (size 1.27 1.27)))) (property "Value" "RC0805FR-076K19L" (at 0 -3.27 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:RC0805FR-076K19L" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://item.szlcsc.com/142685.html" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "RC0805FR-076K19L; R0805; YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "C273937 R0805 RC0805FR-076K19L YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C273937" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "RC0805FR-076K19L" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "RC0805FR-076K19L_0_1" (rectangle (start -2.54 1.27) (end 2.54 -1.27) (stroke (width 0.254) (type solid)) (fill (type background))) (pin passive line (at 5.08 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27)) hide))) (pin passive line (at -5.08 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27)) hide)))) (pin_names (hide yes)) (pin_numbers (hide yes))) (symbol "JLCImport:RC0805FR-071ML" (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 3.016 0) (effects (font (size 1.27 1.27)))) (property "Value" "RC0805FR-071ML" (at 0 -3.016 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "JLCImport:RC0805FR-071ML" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "https://item.szlcsc.com/142685.html" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Description" "RC0805FR-071ML; R0805; YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_keywords" "C107700 R0805 RC0805FR-071ML YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "LCSC" "C107700" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer" "YAGEO" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Manufacturer Part" "RC0805FR-071ML" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "RC0805FR-071ML_0_1" (rectangle (start -2.54 1.016) (end 2.54 -1.016) (stroke (width 0.254) (type solid)) (fill (type background))) (pin passive line (at 5.08 0 180) (length 2.54) (name "2" (effects (font (size 1.27 1.27)) hide)) (number "2" (effects (font (size 1.27 1.27)) hide))) (pin passive line (at -5.08 0 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)) hide)) (number "1" (effects (font (size 1.27 1.27)) hide)))) (pin_names (hide yes)) (pin_numbers (hide yes))))
+	(text "AC1 and AC2 float; neither terminal is COM.\nBR1: 1 positive, 2/4 AC, 3 negative (High Diode drawing).\n3 A is the device rating; qualify capacitor-input loading and PCB temperature." (exclude_from_sim no) (at 17.78 85.09 0) (effects (font (size 1 1)) (justify left)) (uuid "48ede858-f24a-5523-acc5-364089f9d1af"))
+
+	(text "20k total bleed: nominal 94 s RC; about 168 s from 30 V to 5 V.\n2.13 Vpp / A idealized ripple at 50 Hz; validate actual ripple current and ESR.\nMount C22 horizontally and secure its 18 mm diameter body without obstructing the vent." (exclude_from_sim no) (at 17.78 153.67 0) (effects (font (size 1 1)) (justify left)) (uuid "917d5e5b-8aa0-5f71-80c3-d9d1a5bc1cd3"))
+	(text "Isolated 16.5 VAC / 16 VA secondary only. Total load and startup/fault coordination require validation." (exclude_from_sim no) (at 17.78 25.4 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid "bf23a6c4-74be-5c9e-95be-580014771419"))
+
+	(text "Reservoir | 1 x 4700 uF / 35 V (3760 uF at -20%)" (exclude_from_sim no) (at 17.78 102.87 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "d42b3bae-6a57-5ca0-9f6f-cc30c7b54081"))
+	(text "AC input, reservoir and 13.8 V conversion"
+		(exclude_from_sim no)
+		(at 17.78 17.78 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left)
+		)
+		(uuid "f946284d-93f4-56f5-9469-2c9013fc960c")
+	)
+	(text "PTVS24VZ1UPA: 24 V stand-off; 31 V max clamp @ 150 A, 8/20us, 25 C.\n15.33 VAC unloaded -> 21.68 V peak; provisional +10% -> 23.85 V,\nbefore bridge loss. Verify normal DC remains below 24 V.\nKeep surge/ground paths short; qualify temperature and overshoot.\nNo sustained-overvoltage protection; CN3767 input protection pending." (exclude_from_sim no) (at 254 60.96 0) (effects (font (size 1 1)) (justify left)) (uuid "f9871229-c669-502a-a3ef-80946ec50448"))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	(wire
+		(pts
+			(xy 292.1 124.46) (xy 292.1 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16c71e57-db8f-5ddb-ae60-1b333c86309a")
+	)
+
+
+
+	(wire
+		(pts
+			(xy 92.71 55.88) (xy 102.87 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fb1bf14-18da-5dc7-b609-012bc6d95d70")
+	)
+
+
+	(wire
+		(pts
+			(xy 317.5 151.13) (xy 317.5 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27b81d52-aa33-565f-b377-ae20aea0ad09")
+	)
+
+
+	(wire
+		(pts
+			(xy 241.3 124.46) (xy 241.3 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29632c0d-b328-5577-a4bf-2a74b7e0cf86")
+	)
+
+
+
+
+
+
+
+
+	(wire
+		(pts
+			(xy 355.6 151.13) (xy 355.6 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c065c08-f493-5c77-b155-351e1c5ee792")
+	)
+
+	(wire
+		(pts
+			(xy 292.1 114.3) (xy 292.1 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44a4a229-d133-5ca9-9cc2-b492a6b36a49")
+	)
+
+
+
+
+	(wire
+		(pts
+			(xy 85.09 55.88) (xy 74.93 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f8b76c1-fcb8-5726-ad2c-9028529da4f6")
+	)
+
+
+
+
+
+
+	(wire
+		(pts
+			(xy 241.3 151.13) (xy 241.3 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69701552-220e-5824-9810-0574a22b3c87")
+	)
+
+
+
+
+	(wire
+		(pts
+			(xy 38.1 57.15) (xy 27.94 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7771b4a5-f63a-5ce0-af81-e779b80cd686")
+	)
+
+
+	(wire
+		(pts
+			(xy 279.4 151.13) (xy 279.4 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ea43123-13bd-581d-8a2d-7c95a264eb37")
+	)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	(wire
+		(pts
+			(xy 241.3 114.3) (xy 241.3 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9b77a18-1958-588d-bc42-1865eeab8777")
+	)
+
+
+
+
+
+
+	(wire
+		(pts
+			(xy 38.1 54.61) (xy 27.94 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf311748-a52a-59c6-a289-6894dad8f38c")
+	)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	(label "AC1"
+		(at 241.3 156.21 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left bottom)
+		)
+		(uuid "23bdd7df-8f5b-5519-afae-2b03771c6319")
+	)
+	(label "AC_FUSED"
+		(at 102.87 55.88 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left bottom)
+		)
+		(uuid "26efd344-914b-5f47-973d-217ea47b1b72")
+	)
+
+
+	(label "AC1"
+		(at 27.94 54.61 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left bottom)
+		)
+		(uuid "560bfe3b-b22b-5637-8581-d7bcbcd770be")
+	)
+
+	(label "AC2"
+		(at 279.4 156.21 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left bottom)
+		)
+		(uuid "79fbf5b7-a118-5e20-ac30-16f7c7049bc1")
+	)
+
+	(label "AC2"
+		(at 27.94 57.15 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left bottom)
+		)
+		(uuid "980e8707-d0bf-593d-b7de-a5b151bcd87a")
+	)
+
+	(label "AC1"
+		(at 74.93 55.88 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left bottom)
+		)
+		(uuid "a8f0bea5-c8d4-5831-b328-cb16b2f61d42")
+	)
+
+
+
+
+	(label "RAW_BLEED_MID"
+		(at 292.1 109.22 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca013216-d595-5677-9591-100438aca30c")
+	)
+
+	(label "RAW_BLEED_MID"
+		(at 241.3 129.54 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5e6d7ea-9fa7-59fd-b1c6-ca6ac5fcf3ec")
+	)
+
+
+
+
+	(symbol (lib_id "Device:Fuse") (at 88.9 55.88 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "0ade6918-15fa-5c70-bf67-797b4763b8fc") (property "Reference" "F1" (at 88.9 43.18 90) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Value" "T1A / 250V / M205" (at 88.9 45.72 90) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Footprint" "JLCImport:5x20_BLX-Atype_Fuse_holder_XC-7" (at 88.9 55.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse_fuse_218_datasheet.pdf?assetguid=a96d72b7-5296-4815-88b4-98b2f6738874" (at 88.9 55.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (property "Description" "" (at 88.9 55.88 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Selection Status" "Prototype selection from 16VA transformer; startup, RMS load, temperature and fault-clearing checks pending" (at 88.9 55.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1 1)))) (pin "1" (uuid "eaf26b0c-ccf9-4cb9-a5f2-cca8dcbaab51")) (pin "2" (uuid "36472a01-eee0-4b0f-9c6f-7d3ac329893b")) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "F1") (unit 1)))) (property "Manufacturer" "Littelfuse" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "0218001.MXP" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C142743" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Rating" "1A, time-delay, 250VAC, 5x20mm; 35A breaking capacity at 250VAC" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Holder Manufacturer" "Xucheng Elec" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Holder MPN" "5x20 BLX-A XC-7" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Holder LCSC" "C3131" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Holder Quantity" "1" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Holder Rating" "6.3A, 250VAC; 22mm pin spacing; M205 / 5x20mm cartridge" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C3131" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Scope" "Holder footprint only; standard Device:Fuse symbol" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Cartridge JLCImport Source" "C142743" (at 88.9 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)))
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 317.5 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "0b2d3565-62dd-5ea5-b779-0ff1ceb07ea3")
+		(property "Reference" "TP14"
+			(at 321.31 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VRAW"
+			(at 321.31 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 317.5 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8937657-7a75-46e5-b1bd-ef7f1e830448")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "JLCImport:1715721")
+		(at 43.18 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1383c7d4-bef7-5790-a2a7-16b16dff2617")
+		(property "Reference" "J9"
+			(at 43.18 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "16.5 VAC"
+			(at 43.18 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "JLCImport:1715721"
+			(at 43.18 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C480516.html"
+			(at 43.18 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 43.18 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Phoenix Contact"
+			(at 43.18 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "1715721"
+			(at 43.18 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C480516"
+			(at 43.18 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "JLCImport Source" "C480516"
+			(at 43.18 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "46fd6ca3-7cb9-4562-b32e-61b493d24010")
+		)
+		(pin "1"
+			(uuid "2821b567-4f82-442e-8a5b-ecbe7da72996")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+
+
+
+
+
+
+
+
+	(symbol
+		(lib_id "AlarmRetrofit:AC_13V8")
+		(at 355.6 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "243668da-e47e-50e9-8047-cbc36c0c4035")
+		(property "Reference" "#PWR076"
+			(at 355.6 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "AC_13V8"
+			(at 355.6 151.765 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 355.6 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 355.6 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6445f33f-ce3f-428a-bdf9-2db6116208cd")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "AlarmRetrofit:VRAW")
+		(at 30.48 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a32e262-832b-58c4-96ff-cb6bbe58920e")
+		(property "Reference" "#PWR027"
+			(at 30.48 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VRAW"
+			(at 30.48 108.585 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ce82abe-989d-4c58-b14e-1668d5c679fd")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+
+	(symbol
+		(lib_id "JLCImport:RC0805FR-0710KL")
+		(at 241.3 119.38 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36226e1b-fc21-5355-ad7c-6d93493b228a")
+		(property "Reference" "R40"
+			(at 247.65 118.11 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k 1%"
+			(at 247.65 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "JLCImport:RC0805FR-0710KL"
+			(at 241.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C84376.html"
+			(at 241.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 241.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 241.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C84376"
+			(at 241.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "JLCImport Source" "C84376"
+			(at 241.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4a8ff7df-10ec-4b9b-bb7d-89dee8a18d8f")
+		)
+		(pin "1"
+			(uuid "1eaa0dd5-5882-4e69-a44a-042f30cecbcb")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "AlarmRetrofit:VRAW")
+		(at 317.5 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36b741d2-fdd7-5c60-801b-cda5da4b62ae")
+		(property "Reference" "#PWR075"
+			(at 317.5 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VRAW"
+			(at 317.5 151.765 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 317.5 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae083026-cf24-4935-8765-69755ecd0a42")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "AlarmRetrofit:AC_13V8")
+		(at 388.62 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ad728ad-49d5-5224-ad95-3cb31f7e2f88")
+		(property "Reference" "#PWR074"
+			(at 388.62 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "AC_13V8"
+			(at 388.62 106.045 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 388.62 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aade9b59-a9d5-40db-a851-b61e6a5b6b2d")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 388.62 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "44946fae-bd58-5471-af64-538c44fcbc73")
+		(property "Reference" "#FLG004"
+			(at 388.62 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 388.62 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 388.62 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 388.62 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 388.62 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c29b2092-a4c4-48d6-9345-7958a9443b69")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "#FLG004")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+
+
+
+
+
+
+
+
+
+	(symbol
+		(lib_id "power:GND")
+		(at 292.1 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6cb85f0f-5c9d-5f61-8e9e-6d6dcc076dd0")
+		(property "Reference" "#PWR030"
+			(at 292.1 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 292.1 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 292.1 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b96c3cc5-361d-49ba-a8c8-620a76e160c6")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 241.3 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "7100c092-755d-5a4f-8e81-a26136cfa133")
+		(property "Reference" "TP12"
+			(at 245.11 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "AC1"
+			(at 245.11 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 241.3 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1664a454-3a52-4e78-8b79-51c84c279d6e")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+
+
+
+
+
+
+
+	(symbol
+		(lib_id "AlarmRetrofit:VRAW")
+		(at 350.52 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98cc5849-1393-5a2f-b067-06ad4acc1c9c")
+		(property "Reference" "#PWR073"
+			(at 350.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VRAW"
+			(at 350.52 106.045 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 350.52 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 350.52 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 350.52 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed252dca-9572-4808-8ce2-45639ac20082")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+
+
+
+
+
+
+
+
+	(symbol
+		(lib_id "JLCImport:RC0805FR-0710KL")
+		(at 292.1 119.38 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c8e2ffe3-77cc-51a5-b28d-36f30a3c90cd")
+		(property "Reference" "R41"
+			(at 298.45 118.11 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k 1%"
+			(at 298.45 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "JLCImport:RC0805FR-0710KL"
+			(at 292.1 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C84376.html"
+			(at 292.1 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 292.1 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 292.1 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "LCSC" "C84376"
+			(at 292.1 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "JLCImport Source" "C84376"
+			(at 292.1 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "25b07deb-d660-4ec2-9b23-dfb63e1900df")
+		)
+		(pin "1"
+			(uuid "66c52aa9-95c0-45d5-ae9c-7fd16e8bae00")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+
+
+
+
+
+
+
+
+
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 350.52 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ddf18113-e7a7-53f5-89e2-fc50a62663a3")
+		(property "Reference" "#FLG003"
+			(at 350.52 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 350.52 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 350.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 350.52 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 350.52 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "45815b56-fb7c-4a50-a134-0e8872d29fff")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "#FLG003")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "AlarmRetrofit:VRAW")
+		(at 241.3 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e3f3530d-88b5-5777-a00f-5c9bc068d186")
+		(property "Reference" "#PWR029"
+			(at 241.3 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VRAW"
+			(at 241.3 104.775 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f06bd98-c845-4795-87f5-f06a9e1f311c")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 355.6 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e4cc7b77-f87a-520e-afbb-bee6b38c62d0")
+		(property "Reference" "TP15"
+			(at 359.41 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "AC_13V8"
+			(at 359.41 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 355.6 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 355.6 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85573ee1-6c07-4ef4-9245-2bd79d828e48")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+
+
+
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 279.4 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "eed17269-dc1d-552e-aa13-d4f15bdfdf83")
+		(property "Reference" "TP13"
+			(at 283.21 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "AC2"
+			(at 283.21 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 279.4 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 279.4 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d303ca53-2adf-4b74-a020-94f8bcf4d73e")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+
+
+
+
+	(symbol
+		(lib_id "power:GND")
+		(at 30.48 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f844d9bd-39e7-5af3-92e6-0ee09cea9895")
+		(property "Reference" "#PWR028"
+			(at 30.48 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 30.48 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3dadd64-b8d0-4beb-af6d-d93df53e0a84")
+		)
+		(instances
+			(project "alarm-retrofit"
+				(path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+
+(symbol (lib_id "JLCImport:RMSB30MA_C22458631") (at 144.78 55.88 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2baae81b-fd72-58ba-a0c6-1867d805de02") (property "Reference" "BR1" (at 144.78 30.48 0) (effects (font (size 1.0 1.0)))) (property "Value" "RMSB30MA" (at 144.78 33.02 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "JLCImport:RMSB30MA_C22458631" (at 144.78 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/4669e98d296d91de3e27697644abffa5.pdf" (at 144.78 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "High Diode" (at 144.78 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "RMSB30MA" (at 144.78 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C22458631" (at 144.78 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C5292588" (at 144.78 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "BR1") (unit 1)))))
+(wire (pts (xy 134.62 55.88) (xy 124.46 55.88)) (stroke (width 0) (type default)) (uuid "5d831dc7-5940-5073-9d2e-ccb402f06817"))
+(symbol (lib_id "AlarmRetrofit:VRAW") (at 124.46 55.88 90) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "877b8722-8bba-5988-8a33-fbf4473451a8") (property "Reference" "#PWR853069128" (at 124.46 55.88 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "VRAW" (at 120.015 55.88 90) (effects (font (size 1 1)) (justify right)))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR853069128") (unit 1)))))
+(wire (pts (xy 154.94 55.88) (xy 165.1 55.88)) (stroke (width 0) (type default)) (uuid "120f5554-3e56-5770-9211-5e182621a9e3"))
+(label "AC_FUSED" (at 165.1 55.88 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "bedafdaa-36a9-5d4f-be4b-01cb5d873a5c"))
+(wire (pts (xy 144.78 45.72) (xy 154.94 45.72)) (stroke (width 0) (type default)) (uuid "62511cf0-396f-5786-8ce1-3a0639c35de0"))
+(symbol (lib_id "power:GND") (at 154.94 45.72 90) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "74405e6d-efb0-5d5a-b0fa-c47abb5b2e3a") (property "Reference" "#PWR198457562" (at 154.94 45.72 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 159.385 45.72 90) (effects (font (size 1 1)) (justify left)))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR198457562") (unit 1)))))
+(wire (pts (xy 144.78 66.04) (xy 154.94 66.04)) (stroke (width 0) (type default)) (uuid "b6e00265-f609-5157-9199-349bdca9785c"))
+(label "AC2" (at 154.94 66.04 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "df28760c-bb94-5a28-8f58-79ae841245dc"))
+(symbol (lib_id "JLCImport:EWH1VM472M35OT") (at 30.48 125.73 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5a7bc09f-83ee-59da-8149-167316054ded") (property "Reference" "C22" (at 38.1 124.46000000000001 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "4700uF / 35V" (at 38.1 127.0 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "AlarmRetrofit:CP_Radial_D18_L35_P7.50_Horizontal" (at 30.48 125.73 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240327/9A2DB9840955DA6AEC0461AABC2F6F2C.pdf" (at 30.48 125.73 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "AISHI" (at 30.48 125.73 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "EWH1VM472M35OT" (at 30.48 125.73 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C2843669" (at 30.48 125.73 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C2843669" (at 30.48 125.73 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Rating" "4700uF, 35V, 20%; D18 x L35mm, P7.5mm" (at 30.48 125.73 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Selection Status" "Mount horizontally and secure the body. Verify surge margin." (at 30.48 125.73 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "C22") (unit 1)))))
+(wire (pts (xy 30.48 120.65) (xy 30.48 113.03)) (stroke (width 0) (type default)) (uuid "8d9f67be-db3f-529c-bb6f-acbeb3d89760"))
+(wire (pts (xy 30.48 130.81) (xy 30.48 138.43)) (stroke (width 0) (type default)) (uuid "d23145e3-7227-5360-b420-f5d3479914d4"))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(symbol (lib_id "JLCImport:PTVS24VZ1UPAZ") (at 210.82 55.88 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e9ef8ec5-20f5-549d-a5c9-93758fb979ed") (property "Reference" "D25" (at 210.82 40.64 0) (effects (font (size 1.0 1.0)))) (property "Value" "PTVS24VZ1UPAZ" (at 210.82 43.18 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "JLCImport:PTVS24VZ1UPAZ" (at 210.82 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PTVS24VZ1UPA.pdf" (at 210.82 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Nexperia" (at 210.82 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "PTVS24VZ1UPAZ" (at 210.82 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C20235910" (at 210.82 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C20235910" (at 210.82 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "D25") (unit 1)))) (property "Selection Status" "24 V stand-off. Verify input voltage, temperature and surge margin." (at 210.82 55.88 0) (effects (font (size 1.0 1.0))) (hide yes)))
+(wire (pts (xy 205.74 53.34) (xy 195.58 53.34)) (stroke (width 0) (type default)) (uuid "2320cffa-3521-5d35-98fa-0a640ec71230"))
+(wire (pts (xy 205.74 55.88) (xy 195.58 55.88)) (stroke (width 0) (type default)) (uuid "0b184ff8-91de-53bb-b74b-ee7f2bc4c91d"))
+(wire (pts (xy 195.58 48.26) (xy 195.58 53.34)) (stroke (width 0) (type default)) (uuid "896222d9-1145-54dc-946b-9e7092d9d671"))
+(wire (pts (xy 195.58 53.34) (xy 195.58 55.88)) (stroke (width 0) (type default)) (uuid "e3465df1-486f-5353-b676-fbf824bec414"))
+(junction (at 195.58 53.34) (diameter 0) (color 0 0 0 0) (uuid "55d5c2b1-04d7-5511-bd46-adde39104048"))
+(symbol (lib_id "AlarmRetrofit:VRAW") (at 195.58 48.26 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "88c451a0-7371-5e06-a7a3-e04e656078e2") (property "Reference" "#PWR290033026" (at 195.58 48.26 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "VRAW" (at 195.58 43.815 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR290033026") (unit 1)))))
+(wire (pts (xy 205.74 58.42) (xy 200.66 58.42)) (stroke (width 0) (type default)) (uuid "7371a08b-8e80-54e1-8d2a-550c9bf8f7a6"))
+(wire (pts (xy 200.66 58.42) (xy 200.66 71.12)) (stroke (width 0) (type default)) (uuid "a9a7be57-a28a-5dc1-826a-792f9e3fc394"))
+(symbol (lib_id "power:GND") (at 200.66 71.12 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "081b9ec7-bd16-5a00-834d-6fdc9a075b20") (property "Reference" "#PWR620436416" (at 200.66 71.12 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 200.66 75.565 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR620436416") (unit 1)))))
+
+(text "Main buck | AP64352, nominal 13.8041 V, 500 kHz" (at 17.78 173.99 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "1d152f12-0ded-5d3e-8737-d2df2fb64179"))
+(symbol (lib_id "JLCImport:AP64352SP-13") (at 78.74 215.9 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ff19c3e3-76b0-5788-b452-f1d044f27043") (property "Reference" "U3" (at 78.74 190.5 0) (effects (font (size 1.0 1.0)))) (property "Value" "AP64352SP-13" (at 78.74 193.04 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "JLCImport:AP64352SP-13" (at 78.74 215.9 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.diodes.com/datasheet/download/AP64352.pdf" (at 78.74 215.9 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Diodes Incorporated" (at 78.74 215.9 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "AP64352SP-13" (at 78.74 215.9 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C2071665" (at 78.74 215.9 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C2071665" (at 78.74 215.9 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "U3") (unit 1)))))
+(wire (pts (xy 67.31 212.09) (xy 59.69 212.09)) (stroke (width 0) (type default)) (uuid "dd07b081-e6af-5f68-bfe8-2f98c8b673a7"))
+(label "MAIN_BOOT" (at 59.69 212.09 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "67eb6f76-88f9-5b4e-83f9-ee4fb5a504a5"))
+(wire (pts (xy 67.31 214.63) (xy 59.69 214.63)) (stroke (width 0) (type default)) (uuid "ec82a4e6-9998-58e0-99f9-b054cce41564"))
+(symbol (lib_id "AlarmRetrofit:VRAW") (at 59.69 214.63 90) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "ba3df323-a467-524a-9f24-681bcb1bf654") (property "Reference" "#PWR273691124" (at 59.69 214.63 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "VRAW" (at 55.245 214.63 90) (effects (font (size 1 1)) (justify right)))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR273691124") (unit 1)))))
+(wire (pts (xy 67.31 217.17) (xy 59.69 217.17)) (stroke (width 0) (type default)) (uuid "d6fc0b35-7224-5729-bc44-14df8ee83f74"))
+(symbol (lib_id "AlarmRetrofit:VRAW") (at 59.69 217.17 90) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "f617378e-c007-5863-8b41-d3d703f01b9c") (property "Reference" "#PWR299600188" (at 59.69 217.17 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "VRAW" (at 55.245 217.17 90) (effects (font (size 1 1)) (justify right)))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR299600188") (unit 1)))))
+(wire (pts (xy 67.31 219.71) (xy 59.69 219.71)) (stroke (width 0) (type default)) (uuid "e9998641-d4f8-5906-9195-3cd5d9f920f2"))
+(label "MAIN_RT" (at 59.69 219.71 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "026ff0c8-4384-50ff-a69f-03722e879375"))
+(wire (pts (xy 90.17 219.71) (xy 97.79 219.71)) (stroke (width 0) (type default)) (uuid "fb2d2c8a-3ce7-5772-814d-1b7dbb180c81"))
+(label "MAIN_FB" (at 97.79 219.71 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "cc3ecbb6-422c-50f0-8bdb-b9562e59d756"))
+(wire (pts (xy 90.17 217.17) (xy 97.79 217.17)) (stroke (width 0) (type default)) (uuid "93b5b739-9907-548b-b880-05a21d2218ef"))
+(label "MAIN_SS" (at 97.79 217.17 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "7bc11c7f-07af-54f8-8ebf-ddeb86f7b001"))
+(wire (pts (xy 90.17 214.63) (xy 97.79 214.63)) (stroke (width 0) (type default)) (uuid "58b3e6a6-0707-5f7b-abed-9b15c8a25560"))
+(symbol (lib_id "power:GND") (at 97.79 214.63 90) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "73b2d381-d360-5337-854f-7057e92e0bee") (property "Reference" "#PWR791649422" (at 97.79 214.63 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 102.235 214.63 90) (effects (font (size 1 1)) (justify left)))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR791649422") (unit 1)))))
+(wire (pts (xy 90.17 212.09) (xy 97.79 212.09)) (stroke (width 0) (type default)) (uuid "0390b911-0249-505f-8607-3000760ddc95"))
+(label "MAIN_SW" (at 97.79 212.09 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "18f4af2b-72fd-5c9a-a698-f98aa541f1fa"))
+(wire (pts (xy 78.74 207.01) (xy 86.36 207.01)) (stroke (width 0) (type default)) (uuid "51c5c668-bcfe-54d5-b33b-a87b1e195733"))
+(symbol (lib_id "power:GND") (at 86.36 207.01 90) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "0c4ed5a1-43db-5bdd-bfcc-5e7b029594e9") (property "Reference" "#PWR200220041" (at 86.36 207.01 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 90.805 207.01 90) (effects (font (size 1 1)) (justify left)))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR200220041") (unit 1)))))
+(symbol (lib_id "JLCImport:SRP1038A-150M") (at 152.4 195.58 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "ce6f29e1-3866-5906-bf24-62b59753b8f4") (property "Reference" "L1" (at 152.4 185.42 0) (effects (font (size 1.0 1.0)))) (property "Value" "15uH / Isat 10A" (at 152.4 187.96 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "JLCImport:SRP1038A-150M" (at 152.4 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.bourns.com/docs/product-datasheets/srp1038a.pdf" (at 152.4 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Bourns" (at 152.4 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "SRP1038A-150M" (at 152.4 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C780183" (at 152.4 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C780183" (at 152.4 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "L1") (unit 1)))))
+(wire (pts (xy 147.32 195.58) (xy 137.16 195.58)) (stroke (width 0) (type default)) (uuid "b263c036-981e-5b6a-962d-f019e940b3a2"))
+(label "MAIN_SW" (at 137.16 195.58 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "6a0cdea2-743e-502e-9adb-60b29f92295a"))
+(wire (pts (xy 157.48 195.58) (xy 167.64 195.58)) (stroke (width 0) (type default)) (uuid "add826f3-1414-59a2-8f25-fd907f12b416"))
+(symbol (lib_id "AlarmRetrofit:AC_13V8") (at 167.64 195.58 270) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "99504251-db4f-541e-a181-f761accb9904") (property "Reference" "#PWR873605028" (at 167.64 195.58 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "AC_13V8" (at 172.085 195.58 90) (effects (font (size 1 1)) (justify left)))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR873605028") (unit 1)))))
+(symbol (lib_id "JLCImport:VJ0805Y104KXACW1BC") (at 152.4 219.71 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "71caa65e-b52c-5bac-a218-5374968639bd") (property "Reference" "C31" (at 152.4 213.36 0) (effects (font (size 1.0 1.0)))) (property "Value" "100nF / 50V" (at 152.4 215.9 0) (effects (font (size 1.0 1.0)))) (property "Footprint" "JLCImport:VJ0805Y104KXACW1BC" (at 152.4 219.71 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b4e71ba9b0e2ba14489b95c712957996.pdf?productCode=C3000849" (at 152.4 219.71 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Vishay" (at 152.4 219.71 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "VJ0805Y104KXACW1BC" (at 152.4 219.71 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer Part" "VJ0805Y104KXACW1BC" (at 152.4 219.71 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C3000849" (at 152.4 219.71 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Package" "0805" (at 152.4 219.71 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Rating" "100 nF, 10%, 50 V, X7R" (at 152.4 219.71 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C2169721" (at 152.4 219.71 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "C31") (unit 1)))))
+(wire (pts (xy 147.32 219.71) (xy 137.16 219.71)) (stroke (width 0) (type default)) (uuid "23bb7591-403e-5c62-bc6c-7c27729375f9"))
+(label "MAIN_BOOT" (at 137.16 219.71 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "8aa83b4a-cf57-5f40-b4d6-7b73c579ffd9"))
+(wire (pts (xy 157.48 219.71) (xy 167.64 219.71)) (stroke (width 0) (type default)) (uuid "7300fd3c-9a6f-5b99-b8c1-e4535b0ba4a8"))
+(label "MAIN_SW" (at 167.64 219.71 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "dbbc3fc5-29f5-59c7-af64-9308d0728a4a"))
+(symbol (lib_id "JLCImport:VJ0805Y104KXACW1BC") (at 137.16 248.92 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "3e72adbf-a34c-52d4-8ac9-16df1349efbc") (property "Reference" "C32" (at 143.51 247.64999999999998 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "100nF / 50V" (at 143.51 250.19 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "JLCImport:VJ0805Y104KXACW1BC" (at 137.16 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b4e71ba9b0e2ba14489b95c712957996.pdf?productCode=C3000849" (at 137.16 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Vishay" (at 137.16 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "VJ0805Y104KXACW1BC" (at 137.16 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer Part" "VJ0805Y104KXACW1BC" (at 137.16 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C3000849" (at 137.16 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Package" "0805" (at 137.16 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Rating" "100 nF, 10%, 50 V, X7R" (at 137.16 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C2169721" (at 137.16 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "C32") (unit 1)))))
+(wire (pts (xy 137.16 243.84) (xy 137.16 238.76)) (stroke (width 0) (type default)) (uuid "77660b65-9b64-5867-84ce-0d95a0275927"))
+(label "MAIN_SS" (at 137.16 238.76 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "0b8b3c42-5ee3-5083-b664-18d467954c3e"))
+(wire (pts (xy 137.16 254.0) (xy 137.16 259.08)) (stroke (width 0) (type default)) (uuid "dc86877a-68f5-5fc1-8158-d20d98652523"))
+(symbol (lib_id "power:GND") (at 137.16 259.08 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "11cf9007-47f3-5065-b91d-54ac2ae3e9ff") (property "Reference" "#PWR474185887" (at 137.16 259.08 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 137.16 263.525 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR474185887") (unit 1)))))
+(symbol (lib_id "JLCImport:RC0805FR-07200KL") (at 76.2 248.92 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2224de00-dd3d-52a5-aa4d-02ffd4254516") (property "Reference" "R50" (at 82.55 247.64999999999998 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "200k 1%" (at 82.55 250.19 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "JLCImport:RC0805FR-07200KL" (at 76.2 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/product-detail/C114562.html" (at 76.2 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Yageo" (at 76.2 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "RC0805FR-07200KL" (at 76.2 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C114562" (at 76.2 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C114562" (at 76.2 248.92 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "R50") (unit 1)))))
+(wire (pts (xy 76.2 243.84) (xy 76.2 238.76)) (stroke (width 0) (type default)) (uuid "a7bc692c-1308-5715-a7de-6d44cd1541cc"))
+(label "MAIN_RT" (at 76.2 238.76 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "bd6e2d94-5003-59a0-897b-4817931391f7"))
+(wire (pts (xy 76.2 254.0) (xy 76.2 259.08)) (stroke (width 0) (type default)) (uuid "254b5166-5c9b-562b-94ac-d80352d6f0e8"))
+(symbol (lib_id "power:GND") (at 76.2 259.08 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "4b5e989a-c817-572b-b68f-a001a1e764b0") (property "Reference" "#PWR99438672" (at 76.2 259.08 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 76.2 263.525 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR99438672") (unit 1)))))
+(symbol (lib_id "JLCImport:GRM32EC72A106KE05L") (at 220.98 195.58 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1bc1c340-9319-54bd-940e-1291d1216a8a") (property "Reference" "C27" (at 226.06 194.31 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "10uF / 100V" (at 226.06 196.85000000000002 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "JLCImport:GRM32EC72A106KE05L" (at 220.98 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/product-detail/C576517.html" (at 220.98 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Murata" (at 220.98 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "GRM32EC72A106KE05L" (at 220.98 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C576517" (at 220.98 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C576517" (at 220.98 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "C27") (unit 1)))))
+(wire (pts (xy 220.98 190.5) (xy 220.98 185.42)) (stroke (width 0) (type default)) (uuid "6e34148d-2858-5198-b683-2b02d6bda8b8"))
+(symbol (lib_id "AlarmRetrofit:VRAW") (at 220.98 185.42 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "0598acc6-87c8-5558-aced-fb943bb22c51") (property "Reference" "#PWR216317425" (at 220.98 185.42 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "VRAW" (at 220.98 180.975 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR216317425") (unit 1)))))
+(wire (pts (xy 220.98 200.66) (xy 220.98 205.74)) (stroke (width 0) (type default)) (uuid "6df09fa5-e075-50af-a143-ad34d96ffa66"))
+(symbol (lib_id "power:GND") (at 220.98 205.74 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "f4d1ba58-d953-57b6-8b06-99fb7e8654dc") (property "Reference" "#PWR538913404" (at 220.98 205.74 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 220.98 210.185 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR538913404") (unit 1)))))
+(symbol (lib_id "JLCImport:GRM32EC72A106KE05L") (at 266.7 195.58 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b28d8e63-265b-55b1-8977-4e79f73c31c3") (property "Reference" "C28" (at 271.78 194.31 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "10uF / 100V" (at 271.78 196.85000000000002 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "JLCImport:GRM32EC72A106KE05L" (at 266.7 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/product-detail/C576517.html" (at 266.7 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Murata" (at 266.7 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "GRM32EC72A106KE05L" (at 266.7 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C576517" (at 266.7 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C576517" (at 266.7 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "C28") (unit 1)))))
+(wire (pts (xy 266.7 190.5) (xy 266.7 185.42)) (stroke (width 0) (type default)) (uuid "8ea03960-5227-511b-b239-11c3d0dd5015"))
+(symbol (lib_id "AlarmRetrofit:VRAW") (at 266.7 185.42 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "d32adcfa-bbba-5480-aaf2-1892aa6eb47d") (property "Reference" "#PWR215922205" (at 266.7 185.42 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "VRAW" (at 266.7 180.975 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR215922205") (unit 1)))))
+(wire (pts (xy 266.7 200.66) (xy 266.7 205.74)) (stroke (width 0) (type default)) (uuid "673d224b-1bb0-5df2-9b38-092908be557c"))
+(symbol (lib_id "power:GND") (at 266.7 205.74 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "57b0160d-73be-5a57-99e0-45841c2a5817") (property "Reference" "#PWR273377719" (at 266.7 205.74 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 266.7 210.185 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR273377719") (unit 1)))))
+(symbol (lib_id "JLCImport:GRM32EC72A106KE05L") (at 312.42 195.58 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "dda08449-f76f-5ed0-9c23-8c113d01c433") (property "Reference" "C29" (at 317.5 194.31 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "10uF / 100V" (at 317.5 196.85000000000002 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "JLCImport:GRM32EC72A106KE05L" (at 312.42 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/product-detail/C576517.html" (at 312.42 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Murata" (at 312.42 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "GRM32EC72A106KE05L" (at 312.42 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C576517" (at 312.42 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C576517" (at 312.42 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "C29") (unit 1)))))
+(wire (pts (xy 312.42 190.5) (xy 312.42 185.42)) (stroke (width 0) (type default)) (uuid "8b83b703-6a46-575f-8cc5-177e221e9abe"))
+(symbol (lib_id "AlarmRetrofit:VRAW") (at 312.42 185.42 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "ad22ff5b-5370-54ab-8d55-71042bd123c6") (property "Reference" "#PWR222984806" (at 312.42 185.42 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "VRAW" (at 312.42 180.975 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR222984806") (unit 1)))))
+(wire (pts (xy 312.42 200.66) (xy 312.42 205.74)) (stroke (width 0) (type default)) (uuid "c6bde3fa-fe86-50c3-a2e7-1f7c244b8b91"))
+(symbol (lib_id "power:GND") (at 312.42 205.74 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "c4abb1dd-cea6-51b0-89c6-662318b7c207") (property "Reference" "#PWR293860519" (at 312.42 205.74 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 312.42 210.185 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR293860519") (unit 1)))))
+(symbol (lib_id "Device:C") (at 358.14 195.58 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6c42bcbe-81c8-511f-828a-b5c096c8a4c1") (property "Reference" "C30" (at 363.21999999999997 194.31 0) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "100nF / 100V" (at 363.21999999999997 196.85000000000002 0) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 358.14 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/product-detail/C2171028.html" (at 358.14 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Rating" "100nF, 100V, X7R, 10%" (at 358.14 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Selection Status" "MPN assigned; standard KiCad footprint needs datasheet review" (at 358.14 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Vishay" (at 358.14 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "VJ1210Y104KXBAT" (at 358.14 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C2171028" (at 358.14 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Status" "No component found; standard KiCad symbol/footprint" (at 358.14 195.58 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "C30") (unit 1)))))
+(wire (pts (xy 358.14 191.77) (xy 358.14 185.42)) (stroke (width 0) (type default)) (uuid "ec6527fe-fadb-50a0-bac4-3bd68831f275"))
+(symbol (lib_id "AlarmRetrofit:VRAW") (at 358.14 185.42 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "d2155fe9-dcaa-54f5-b649-f40cf18f27a6") (property "Reference" "#PWR20899398" (at 358.14 185.42 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "VRAW" (at 358.14 180.975 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR20899398") (unit 1)))))
+(wire (pts (xy 358.14 199.39) (xy 358.14 205.74)) (stroke (width 0) (type default)) (uuid "6a856e6d-a502-5bd6-8b41-ea9fbb3a8046"))
+(symbol (lib_id "power:GND") (at 358.14 205.74 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "43bcbb0a-092c-50c4-84ed-bd8403d46021") (property "Reference" "#PWR90362305" (at 358.14 205.74 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 358.14 210.185 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR90362305") (unit 1)))))
+(symbol (lib_id "JLCImport:T55D107M025C0060") (at 220.98 238.76 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "a285e5a5-352c-503f-afb8-196cd6977a6a") (property "Reference" "C34" (at 226.06 237.49 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "100uF / 25V polymer" (at 226.06 240.03 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "JLCImport:T55D107M025C0060" (at 220.98 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.vishay.com/docs/40174/t55.pdf" (at 220.98 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Vishay" (at 220.98 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "T55D107M025C0060" (at 220.98 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C215892" (at 220.98 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C215892" (at 220.98 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "C34") (unit 1)))))
+(wire (pts (xy 220.98 233.68) (xy 220.98 228.6)) (stroke (width 0) (type default)) (uuid "19f4d1a8-6974-5fba-bc45-0be7adda47c1"))
+(symbol (lib_id "AlarmRetrofit:AC_13V8") (at 220.98 228.6 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "92efeeb2-5604-5281-8e22-117f90c532e0") (property "Reference" "#PWR94210432" (at 220.98 228.6 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "AC_13V8" (at 220.98 224.155 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR94210432") (unit 1)))))
+(wire (pts (xy 220.98 243.84) (xy 220.98 248.92)) (stroke (width 0) (type default)) (uuid "76d550c2-fdde-5019-b013-44a46a3485b5"))
+(symbol (lib_id "power:GND") (at 220.98 248.92 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "282ccd40-efa8-5047-92f5-96e1f6395a69") (property "Reference" "#PWR68943625" (at 220.98 248.92 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 220.98 253.365 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR68943625") (unit 1)))))
+(symbol (lib_id "JLCImport:GRM32ER71E226KE15L") (at 281.94 238.76 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f6142d54-1dee-5011-8e31-51cc389f1541") (property "Reference" "C35" (at 287.02 237.48999999999998 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "22uF / 25V" (at 287.02 240.03 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "JLCImport:GRM32ER71E226KE15L" (at 281.94 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/product-detail/C21397.html" (at 281.94 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Murata" (at 281.94 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "GRM32ER71E226KE15L" (at 281.94 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C21397" (at 281.94 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C21397" (at 281.94 238.76 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "C35") (unit 1)))))
+(wire (pts (xy 281.94 233.68) (xy 281.94 228.6)) (stroke (width 0) (type default)) (uuid "75f72c05-0f64-526f-95c2-5f064462df79"))
+(symbol (lib_id "AlarmRetrofit:AC_13V8") (at 281.94 228.6 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "81038fa5-dde1-5fa5-8cd8-1662c29b8be5") (property "Reference" "#PWR201729669" (at 281.94 228.6 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "AC_13V8" (at 281.94 224.155 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR201729669") (unit 1)))))
+(wire (pts (xy 281.94 243.84) (xy 281.94 248.92)) (stroke (width 0) (type default)) (uuid "60635dec-38fd-5acf-8e06-b0069790cec1"))
+(symbol (lib_id "power:GND") (at 281.94 248.92 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "ae30bab8-0c55-5d81-880a-5f90cf92beab") (property "Reference" "#PWR780847435" (at 281.94 248.92 0) (effects (font (size 1.0 1.0))) (hide yes))(property "Value" "GND" (at 281.94 253.365 0) (effects (font (size 1 1))))(instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR780847435") (unit 1)))))
+(symbol (lib_id "JLCImport:RC0805FR-07100KL") (at 342.9 210.82 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "177ad473-f04f-59ff-8d8b-01329d261548") (property "Reference" "R37" (at 349.25 209.55 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "100k 1%" (at 349.25 212.09 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "JLCImport:RC0805FR-07100KL" (at 342.9 210.82 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/product-detail/C96346.html" (at 342.9 210.82 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Yageo" (at 342.9 210.82 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "RC0805FR-07100KL" (at 342.9 210.82 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C96346" (at 342.9 210.82 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C96346" (at 342.9 210.82 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "R37") (unit 1)))))
+(wire (pts (xy 342.9 205.74) (xy 342.9 200.66)) (stroke (width 0) (type default)) (uuid "469b477e-f06a-5b7c-acc8-03075ae9444f"))
+(symbol (lib_id "AlarmRetrofit:AC_13V8") (at 342.9 200.66 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "82e1e228-0626-583b-b425-4042a90f79c8") (property "Reference" "#PWR711646824" (at 342.9 200.66 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Value" "AC_13V8" (at 342.9 196.215 0) (effects (font (size 1 1)))) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR711646824") (unit 1)))))
+(wire (pts (xy 342.9 215.9) (xy 342.9 220.98)) (stroke (width 0) (type default)) (uuid "6c8a979e-e907-5abc-8981-ae76062f133c"))
+(label "MAIN_FB" (at 342.9 220.98 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "47287a50-c943-5915-8c63-be174638bdc7"))
+(symbol (lib_id "JLCImport:RC0805FR-076K19L") (at 342.9 236.22 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0b3cb5c7-b949-5ed8-93f7-ffa035815d7e") (property "Reference" "R38" (at 349.25 234.95 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "6.19k 1%" (at 349.25 237.49 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "JLCImport:RC0805FR-076K19L" (at 342.9 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/product-detail/C273937.html" (at 342.9 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Yageo" (at 342.9 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "RC0805FR-076K19L" (at 342.9 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C273937" (at 342.9 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C273937" (at 342.9 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "R38") (unit 1)))))
+(wire (pts (xy 342.9 231.14) (xy 342.9 226.06)) (stroke (width 0) (type default)) (uuid "5d973b63-3ade-5165-b8f0-715b20c61d40"))
+(label "MAIN_FB" (at 342.9 226.06 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "8582f6a2-821f-542f-b10b-562c1d06edc1"))
+(wire (pts (xy 342.9 241.3) (xy 342.9 246.38)) (stroke (width 0) (type default)) (uuid "55073422-7ffc-5af1-8aed-56ed8a28f1f3"))
+(symbol (lib_id "power:GND") (at 342.9 246.38 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "3c015475-4fc3-5a8d-bd73-094cc910deae") (property "Reference" "#PWR627223374" (at 342.9 246.38 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Value" "GND" (at 342.9 250.825 0) (effects (font (size 1 1)))) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR627223374") (unit 1)))))
+(symbol (lib_id "JLCImport:RC0805FR-071ML") (at 381.0 236.22 270) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "36535af3-c824-5f88-8b82-1f30669fda5b") (property "Reference" "R39" (at 387.35 234.95 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Value" "1M 1%" (at 387.35 237.49 90) (effects (font (size 1.0 1.0)) (justify left))) (property "Footprint" "JLCImport:RC0805FR-071ML" (at 381.0 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Datasheet" "https://www.lcsc.com/product-detail/C107700.html" (at 381.0 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Manufacturer" "Yageo" (at 381.0 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "MPN" "RC0805FR-071ML" (at 381.0 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "LCSC" "C107700" (at 381.0 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "JLCImport Source" "C107700" (at 381.0 236.22 0) (effects (font (size 1.0 1.0))) (hide yes)) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "R39") (unit 1)))))
+(wire (pts (xy 381.0 231.14) (xy 381.0 226.06)) (stroke (width 0) (type default)) (uuid "36859997-d1b3-5099-bd61-245ab27ac386"))
+(label "MAIN_FB" (at 381.0 226.06 0) (effects (font (size 0.9 0.9)) (justify left bottom)) (uuid "6b52d378-48c8-5da9-b70e-27f79dce88e3"))
+(wire (pts (xy 381.0 241.3) (xy 381.0 246.38)) (stroke (width 0) (type default)) (uuid "d11a48d0-94ac-5396-bdbb-73cf6db1418f"))
+(symbol (lib_id "power:GND") (at 381.0 246.38 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid "b132a0ae-a1ca-5dd8-85c9-466ed4484170") (property "Reference" "#PWR568745488" (at 381.0 246.38 0) (effects (font (size 1.0 1.0))) (hide yes)) (property "Value" "GND" (at 381.0 250.825 0) (effects (font (size 1 1)))) (instances (project "alarm-retrofit" (path "/0c842db1-75e2-4063-a12d-0579a5356201/0e9dd7cc-c77d-578c-8805-55c35a10c44a" (reference "#PWR568745488") (unit 1)))))
+(text "R50: 200k -> 500 kHz. C32: 100 nF soft start (~27 ms by datasheet Eq.7). C31: 100 nF bootstrap.\nC33 BIAS bypass and C36 feed-forward removed. EP pin 9 to GND copper/thermal vias.\n3.5 A is the IC capability; transformer/load, stability and thermal qualification remain pending." (at 17.78 278.13 0) (effects (font (size 0.95 0.95)) (justify left)) (uuid "abd69d8d-0e4d-54fc-aa5e-fbcd37b1db2e"))
+)
